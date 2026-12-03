@@ -50,7 +50,7 @@ skills/
 ## Notes before sharing publicly
 
 - About 150 kit defaults hotlink stock photos (tagged `demo-images` in the catalog); they are demo-only.
-- Some component names reference real products or brands; review them before publishing the plugin.
+- Component names and default copy use fictional brands (Northwind, Halcyon, Orbit...). Keep it that way when adding components: no real product names or logos.
 
 ## Credits
 
