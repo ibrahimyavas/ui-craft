@@ -1,0 +1,11 @@
+{
+  "source": "ui-craft starter palettes for product UI. Stops run dark to light; the middle stop is the intended accent.",
+  "approximate": false,
+  "palettes": [
+    { "slug": "graphite",    "name": "Graphite",    "texture": "film-grain",    "direction": "Neutral SaaS, one blue accent",            "stops": ["#0B0D10", "#2A2F36", "#3B6EF5", "#C9CDD4", "#F7F7F8"] },
+    { "slug": "ink-paper",   "name": "Ink & paper", "texture": "engraving",     "direction": "Editorial, paper canvas, terracotta accent", "stops": ["#141210", "#3D3A35", "#C2410C", "#E6E0D4", "#FAF8F3"] },
+    { "slug": "terminal",    "name": "Terminal",    "texture": "crt-scanlines", "direction": "Developer tools, green terminal",            "stops": ["#07110C", "#123524", "#1F9D5C", "#9BE7B8", "#E9FBF0"] },
+    { "slug": "ocean-slate", "name": "Ocean slate", "texture": "hex-dots",      "direction": "Dashboards, calm blue-green, chart friendly", "stops": ["#0B1626", "#1D3557", "#2F7FB8", "#A8DADC", "#F1FAEE"] },
+    { "slug": "clay",        "name": "Clay",        "texture": "bayer-dither",  "direction": "Warm consumer product, earth tones",         "stops": ["#2B1D16", "#7A4A33", "#C46A3C", "#EBCFB6", "#FBF4EC"] }
+  ]
+}

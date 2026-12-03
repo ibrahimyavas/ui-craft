@@ -1,0 +1,3158 @@
+{
+  "base": {
+    "files": [
+      "lib/utils.ts",
+      "styles/tokens.css",
+      "hooks/use-reveal.ts"
+    ],
+    "packages": [
+      "@fontsource-variable/geist@^5.3.0",
+      "@fontsource-variable/geist-mono@^5.3.0",
+      "@fontsource/instrument-serif@^5.3.0",
+      "clsx@^2.1.1",
+      "tailwind-merge@^3.7.0",
+      "tailwindcss@^4.3.3"
+    ]
+  },
+  "items": {
+    "ui/accordion": {
+      "files": [
+        "components/ui/accordion.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-accordion@^1.2.21"
+      ]
+    },
+    "ui/alert": {
+      "files": [
+        "components/ui/alert.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "ui/avatar": {
+      "files": [
+        "components/ui/avatar.tsx"
+      ],
+      "packages": [
+        "@radix-ui/react-avatar@^1.2.7",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "ui/badge": {
+      "files": [
+        "components/ui/badge.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "ui/bento-grid": {
+      "files": [
+        "components/ui/bento-grid.tsx"
+      ],
+      "packages": [
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "ui/button": {
+      "files": [
+        "components/ui/button.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "ui/calendar": {
+      "files": [
+        "components/ui/calendar.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "ui/card": {
+      "files": [
+        "components/ui/card.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "ui/checkbox": {
+      "files": [
+        "components/ui/checkbox.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-checkbox@^1.3.12"
+      ]
+    },
+    "ui/command": {
+      "files": [
+        "components/ui/command.tsx",
+        "components/ui/dialog.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-dialog@^1.2.0",
+        "class-variance-authority@^0.7.1",
+        "cmdk@^1.1.1"
+      ]
+    },
+    "ui/container": {
+      "files": [
+        "components/ui/container.tsx"
+      ],
+      "packages": [
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "ui/date-picker": {
+      "files": [
+        "components/ui/calendar.tsx",
+        "components/ui/date-picker.tsx",
+        "components/ui/input.tsx",
+        "components/ui/popover.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-popover@^1.2.0"
+      ]
+    },
+    "ui/dialog": {
+      "files": [
+        "components/ui/dialog.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-dialog@^1.2.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "ui/dropdown-menu": {
+      "files": [
+        "components/ui/dropdown-menu.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-dropdown-menu@^2.1.25"
+      ]
+    },
+    "ui/dropzone": {
+      "files": [
+        "components/ui/dropzone.tsx",
+        "components/ui/progress.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "ui/empty-state": {
+      "files": [
+        "components/ui/empty-state.tsx"
+      ],
+      "packages": []
+    },
+    "ui/font-picker": {
+      "files": [
+        "components/ui/command.tsx",
+        "components/ui/dialog.tsx",
+        "components/ui/font-picker.tsx",
+        "components/ui/input.tsx",
+        "components/ui/popover.tsx",
+        "lib/fonts.ts"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-dialog@^1.2.0",
+        "@radix-ui/react-popover@^1.2.0",
+        "class-variance-authority@^0.7.1",
+        "cmdk@^1.1.1"
+      ]
+    },
+    "ui/input": {
+      "files": [
+        "components/ui/input.tsx"
+      ],
+      "packages": []
+    },
+    "ui/kbd": {
+      "files": [
+        "components/ui/kbd.tsx"
+      ],
+      "packages": []
+    },
+    "ui/label": {
+      "files": [
+        "components/ui/label.tsx"
+      ],
+      "packages": [
+        "@radix-ui/react-label@^2.1.16"
+      ]
+    },
+    "ui/multi-select": {
+      "files": [
+        "components/ui/command.tsx",
+        "components/ui/dialog.tsx",
+        "components/ui/input.tsx",
+        "components/ui/multi-select.tsx",
+        "components/ui/popover.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-dialog@^1.2.0",
+        "@radix-ui/react-popover@^1.2.0",
+        "class-variance-authority@^0.7.1",
+        "cmdk@^1.1.1"
+      ]
+    },
+    "ui/navbar": {
+      "files": [
+        "components/ui/navbar.tsx"
+      ],
+      "packages": [
+        "@radix-ui/react-slot@^1.4.0"
+      ]
+    },
+    "ui/otp-input": {
+      "files": [
+        "components/ui/otp-input.tsx"
+      ],
+      "packages": []
+    },
+    "ui/popover": {
+      "files": [
+        "components/ui/popover.tsx"
+      ],
+      "packages": [
+        "@radix-ui/react-popover@^1.2.0"
+      ]
+    },
+    "ui/progress": {
+      "files": [
+        "components/ui/progress.tsx"
+      ],
+      "packages": []
+    },
+    "ui/search-input": {
+      "files": [
+        "components/ui/input.tsx",
+        "components/ui/kbd.tsx",
+        "components/ui/search-input.tsx",
+        "components/ui/spinner.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "ui/segmented-control": {
+      "files": [
+        "components/ui/segmented-control.tsx"
+      ],
+      "packages": [
+        "@radix-ui/react-toggle-group@^1.1.20"
+      ]
+    },
+    "ui/select": {
+      "files": [
+        "components/ui/input.tsx",
+        "components/ui/select.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-select@^2.3.8"
+      ]
+    },
+    "ui/sidebar": {
+      "files": [
+        "components/ui/dialog.tsx",
+        "components/ui/sidebar.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-dialog@^1.2.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "ui/skeleton": {
+      "files": [
+        "components/ui/skeleton.tsx"
+      ],
+      "packages": []
+    },
+    "ui/slider": {
+      "files": [
+        "components/ui/slider.tsx"
+      ],
+      "packages": [
+        "@radix-ui/react-slider@^1.5.0"
+      ]
+    },
+    "ui/spinner": {
+      "files": [
+        "components/ui/spinner.tsx"
+      ],
+      "packages": []
+    },
+    "ui/stack": {
+      "files": [
+        "components/ui/stack.tsx"
+      ],
+      "packages": [
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "ui/stat-card": {
+      "files": [
+        "components/ui/stat-card.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "ui/stepper": {
+      "files": [
+        "components/ui/stepper.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "ui/switch": {
+      "files": [
+        "components/ui/switch.tsx"
+      ],
+      "packages": [
+        "@radix-ui/react-switch@^1.3.8"
+      ]
+    },
+    "ui/table": {
+      "files": [
+        "components/ui/table.tsx"
+      ],
+      "packages": []
+    },
+    "ui/tabs": {
+      "files": [
+        "components/ui/tabs.tsx"
+      ],
+      "packages": [
+        "@radix-ui/react-tabs@^1.1.22"
+      ]
+    },
+    "ui/textarea": {
+      "files": [
+        "components/ui/input.tsx",
+        "components/ui/textarea.tsx"
+      ],
+      "packages": []
+    },
+    "ui/timeline": {
+      "files": [
+        "components/ui/timeline.tsx"
+      ],
+      "packages": []
+    },
+    "ui/toast": {
+      "files": [
+        "components/ui/toast.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-toast@^1.2.24"
+      ]
+    },
+    "ui/tooltip": {
+      "files": [
+        "components/ui/tooltip.tsx"
+      ],
+      "packages": [
+        "@radix-ui/react-tooltip@^1.3.0"
+      ]
+    },
+    "elements/auth/hexta-dark-auth-card": {
+      "files": [
+        "components/elements/auth/hexta-dark-auth-card.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/auth/sign-in-auth-card": {
+      "files": [
+        "components/elements/auth/sign-in-auth-card.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/avatars/avatar-tag-pill-chip": {
+      "files": [
+        "components/elements/avatars/avatar-tag-pill-chip.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/avatars/sphere-avatar-stack": {
+      "files": [
+        "components/elements/avatars/sphere-avatar-stack.tsx"
+      ],
+      "packages": []
+    },
+    "elements/avatars/verified-ring-avatar": {
+      "files": [
+        "components/elements/avatars/verified-ring-avatar.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/badges/deployment-status-indicator": {
+      "files": [
+        "components/elements/badges/deployment-status-indicator.tsx"
+      ],
+      "packages": []
+    },
+    "elements/badges/multi-variant-pill-badge-matrix": {
+      "files": [
+        "components/elements/badges/multi-variant-pill-badge-matrix.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/badges/soft-status-pill-badge": {
+      "files": [
+        "components/elements/badges/soft-status-pill-badge.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/badges/trend-metric-pill-badge": {
+      "files": [
+        "components/elements/badges/trend-metric-pill-badge.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/buttons/captioned-action-button": {
+      "files": [
+        "components/elements/buttons/captioned-action-button.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/buttons/hero-ui-button-group": {
+      "files": [
+        "components/elements/buttons/hero-ui-button-group.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/buttons/orientation-split-toggle": {
+      "files": [
+        "components/elements/buttons/orientation-split-toggle.tsx"
+      ],
+      "packages": []
+    },
+    "elements/buttons/segmented-nav-button-group": {
+      "files": [
+        "components/elements/buttons/segmented-nav-button-group.tsx"
+      ],
+      "packages": []
+    },
+    "elements/buttons/soft-square-icon-button-row": {
+      "files": [
+        "components/elements/buttons/soft-square-icon-button-row.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/cards/empty-meetings-state-card": {
+      "files": [
+        "components/elements/cards/empty-meetings-state-card.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/cards/meeting-notes-attendees-card": {
+      "files": [
+        "components/elements/cards/meeting-notes-attendees-card.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/cards/notification-settings-group": {
+      "files": [
+        "components/elements/cards/notification-settings-group.tsx"
+      ],
+      "packages": []
+    },
+    "elements/cards/payment-details-checkout-card": {
+      "files": [
+        "components/elements/cards/payment-details-checkout-card.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/cards/stacked-section-panels": {
+      "files": [
+        "components/elements/cards/stacked-section-panels.tsx",
+        "components/ui/badge.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "elements/dates/date-picker-calendar": {
+      "files": [
+        "components/elements/dates/date-picker-calendar.tsx",
+        "lib/icons.tsx",
+        "lib/kit-config.ts"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/dates/date-range-popover-picker": {
+      "files": [
+        "components/elements/dates/date-range-popover-picker.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/dates/schedule-meeting-with-agenda": {
+      "files": [
+        "components/elements/dates/schedule-meeting-with-agenda.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/feedback/circular-progress-spinner": {
+      "files": [
+        "components/elements/feedback/circular-progress-spinner.tsx"
+      ],
+      "packages": []
+    },
+    "elements/feedback/interactive-toast-notification": {
+      "files": [
+        "components/elements/feedback/interactive-toast-notification.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/feedback/milestone-progress-bar": {
+      "files": [
+        "components/elements/feedback/milestone-progress-bar.tsx",
+        "components/ui/badge.tsx",
+        "components/ui/button.tsx",
+        "components/ui/dialog.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-dialog@^1.2.0",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "elements/feedback/minimal-callout-alert": {
+      "files": [
+        "components/elements/feedback/minimal-callout-alert.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/feedback/minimal-linear-progress-bar": {
+      "files": [
+        "components/elements/feedback/minimal-linear-progress-bar.tsx"
+      ],
+      "packages": []
+    },
+    "elements/feedback/storage-usage-progress-bar": {
+      "files": [
+        "components/elements/feedback/storage-usage-progress-bar.tsx"
+      ],
+      "packages": []
+    },
+    "elements/forms/dropdown-menu": {
+      "files": [
+        "components/elements/forms/dropdown-menu.tsx",
+        "components/ui/badge.tsx",
+        "lib/icons.tsx",
+        "lib/kit-config.ts"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "elements/forms/dual-range-slider": {
+      "files": [
+        "components/elements/forms/dual-range-slider.tsx"
+      ],
+      "packages": []
+    },
+    "elements/forms/hero-ui-dropdown-select": {
+      "files": [
+        "components/elements/forms/hero-ui-dropdown-select.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/forms/inline-toggle-notification": {
+      "files": [
+        "components/elements/forms/inline-toggle-notification.tsx"
+      ],
+      "packages": []
+    },
+    "elements/forms/multi-select": {
+      "files": [
+        "components/elements/forms/multi-select.tsx",
+        "components/ui/badge.tsx",
+        "lib/icons.tsx",
+        "lib/kit-config.ts"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "elements/forms/password-validation-input": {
+      "files": [
+        "components/elements/forms/password-validation-input.tsx",
+        "lib/icons.tsx",
+        "lib/kit-config.ts"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/forms/permissions-dropdown-select": {
+      "files": [
+        "components/elements/forms/permissions-dropdown-select.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/forms/search-bar": {
+      "files": [
+        "components/elements/forms/search-bar.tsx",
+        "components/ui/badge.tsx",
+        "lib/icons.tsx",
+        "lib/kit-config.ts"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "elements/forms/slider-stepper": {
+      "files": [
+        "components/elements/forms/slider-stepper.tsx",
+        "lib/icons.tsx",
+        "lib/kit-config.ts"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/modals/create-audio-show-modal": {
+      "files": [
+        "components/elements/modals/create-audio-show-modal.tsx",
+        "components/ui/badge.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "elements/modals/terms-and-conditions-modal": {
+      "files": [
+        "components/elements/modals/terms-and-conditions-modal.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/search/agent-command-palette": {
+      "files": [
+        "components/elements/search/agent-command-palette.tsx",
+        "lib/icons.tsx",
+        "lib/kit-config.ts"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/search/command-palette-modal": {
+      "files": [
+        "components/elements/search/command-palette-modal.tsx",
+        "lib/icons.tsx",
+        "lib/kit-config.ts"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/search/search-dropdown-menu": {
+      "files": [
+        "components/elements/search/search-dropdown-menu.tsx",
+        "components/elements/search/search.types.ts",
+        "components/ui/badge.tsx",
+        "lib/icons.tsx",
+        "lib/kit-config.ts"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "elements/search/search-filter-bar": {
+      "files": [
+        "components/elements/search/command-palette-modal.tsx",
+        "components/elements/search/search-dropdown-menu.tsx",
+        "components/elements/search/search-filter-bar.tsx",
+        "components/elements/search/search-filter-search-bar.tsx",
+        "components/elements/search/search-multi-select.tsx",
+        "components/elements/search/search.data.ts",
+        "components/elements/search/search.types.ts",
+        "components/ui/badge.tsx",
+        "components/ui/button.tsx",
+        "lib/icons.tsx",
+        "lib/kit-config.ts"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "elements/search/search-filter-search-bar": {
+      "files": [
+        "components/elements/search/search-filter-search-bar.tsx",
+        "components/elements/search/search.types.ts",
+        "components/ui/badge.tsx",
+        "lib/icons.tsx",
+        "lib/kit-config.ts"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "elements/search/search-multi-select": {
+      "files": [
+        "components/elements/search/search-multi-select.tsx",
+        "components/elements/search/search.types.ts",
+        "components/ui/badge.tsx",
+        "lib/icons.tsx",
+        "lib/kit-config.ts"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "elements/search/search-no-results-with-suggestions": {
+      "files": [
+        "components/elements/search/search-no-results-with-suggestions.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/steppers/icon-step-progress-bar": {
+      "files": [
+        "components/elements/steppers/icon-step-progress-bar.tsx",
+        "components/ui/badge.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "elements/steppers/minimal-step-progress-bar": {
+      "files": [
+        "components/elements/steppers/minimal-step-progress-bar.tsx"
+      ],
+      "packages": []
+    },
+    "elements/steppers/onboarding-step-wizard": {
+      "files": [
+        "components/elements/steppers/onboarding-step-wizard.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/steppers/segmented-horizontal-stepper": {
+      "files": [
+        "components/elements/steppers/segmented-horizontal-stepper.tsx"
+      ],
+      "packages": []
+    },
+    "elements/steppers/vertical-number-check-stepper": {
+      "files": [
+        "components/elements/steppers/vertical-number-check-stepper.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/steppers/vertical-pill-step-navigator": {
+      "files": [
+        "components/elements/steppers/vertical-pill-step-navigator.tsx"
+      ],
+      "packages": []
+    },
+    "elements/tabs/badge-pill-tab-bar": {
+      "files": [
+        "components/elements/tabs/badge-pill-tab-bar.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/tabs/dot-grid-canvas-tabs": {
+      "files": [
+        "components/elements/tabs/dot-grid-canvas-tabs.tsx"
+      ],
+      "packages": []
+    },
+    "elements/tabs/settings-tab-variants": {
+      "files": [
+        "components/elements/tabs/settings-tab-variants.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/timelines/dev-lifecycle-status-timeline": {
+      "files": [
+        "components/elements/timelines/dev-lifecycle-status-timeline.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/timelines/historic-milestone-timeline": {
+      "files": [
+        "components/elements/timelines/historic-milestone-timeline.tsx"
+      ],
+      "packages": []
+    },
+    "elements/timelines/vertical-order-timeline-stepper": {
+      "files": [
+        "components/elements/timelines/vertical-order-timeline-stepper.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/toolbars/floating-canvas-toolbar": {
+      "files": [
+        "components/elements/toolbars/floating-canvas-toolbar.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/toolbars/floating-document-toolbar": {
+      "files": [
+        "components/elements/toolbars/floating-document-toolbar.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/toolbars/minimal-action-toolbar": {
+      "files": [
+        "components/elements/toolbars/minimal-action-toolbar.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/typography/font-family-showcase-matrix": {
+      "files": [
+        "components/elements/typography/font-family-showcase-matrix.tsx",
+        "components/ui/button.tsx",
+        "lib/fonts.ts",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "elements/uploads/dark-dropzone-file-queue": {
+      "files": [
+        "components/elements/uploads/dark-dropzone-file-queue.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/uploads/file-type-icon-matrix": {
+      "files": [
+        "components/elements/uploads/file-type-icon-matrix.tsx"
+      ],
+      "packages": []
+    },
+    "elements/uploads/file-upload-status-cards": {
+      "files": [
+        "components/elements/uploads/file-upload-status-cards.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "elements/uploads/minimalist-dropzone-card": {
+      "files": [
+        "components/elements/uploads/minimalist-dropzone-card.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/about/founders-team-grid": {
+      "files": [
+        "components/blocks/about/founders-team-grid.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/about/tokyo-hq-showcase-card": {
+      "files": [
+        "components/blocks/about/tokyo-hq-showcase-card.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/auth/check-email-otp-modal": {
+      "files": [
+        "components/blocks/auth/check-email-otp-modal.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/auth/lumen-magic-link-auth-card": {
+      "files": [
+        "components/blocks/auth/lumen-magic-link-auth-card.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/auth/northstar-enterprise-sign-in": {
+      "files": [
+        "components/blocks/auth/northstar-enterprise-sign-in.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/auth/northwind-account-chooser-card": {
+      "files": [
+        "components/blocks/auth/northwind-account-chooser-card.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/auth/northwind-pick-workspace-card": {
+      "files": [
+        "components/blocks/auth/northwind-pick-workspace-card.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/auth/northwind-sign-in-card": {
+      "files": [
+        "components/blocks/auth/northwind-sign-in-card.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/auth/northwind-two-factor-verify-card": {
+      "files": [
+        "components/blocks/auth/northwind-two-factor-verify-card.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/auth-sign-in": {
+      "files": [
+        "components/blocks/auth-sign-in.tsx",
+        "components/ui/alert.tsx",
+        "components/ui/button.tsx",
+        "components/ui/checkbox.tsx",
+        "components/ui/input.tsx",
+        "components/ui/label.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-checkbox@^1.3.12",
+        "@radix-ui/react-label@^2.1.16",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/auth-verify": {
+      "files": [
+        "components/blocks/auth-verify.tsx",
+        "components/ui/button.tsx",
+        "components/ui/otp-input.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/block-shell": {
+      "files": [
+        "components/blocks/block-shell.tsx"
+      ],
+      "packages": []
+    },
+    "blocks/blog/categorized-blog-feed": {
+      "files": [
+        "components/blocks/blog/categorized-blog-feed.tsx"
+      ],
+      "packages": []
+    },
+    "blocks/blog/editorial-article-detail": {
+      "files": [
+        "components/blocks/blog/editorial-article-detail.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/blog/magazine-articles-grid": {
+      "files": [
+        "components/blocks/blog/magazine-articles-grid.tsx"
+      ],
+      "packages": []
+    },
+    "blocks/contact/desk-directory-contact-form": {
+      "files": [
+        "components/blocks/contact/desk-directory-contact-form.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/contact/insights-to-action-contact": {
+      "files": [
+        "components/blocks/contact/insights-to-action-contact.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/contact/quiet-way-contact-form": {
+      "files": [
+        "components/blocks/contact/quiet-way-contact-form.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/contact/split-studio-contact-form": {
+      "files": [
+        "components/blocks/contact/split-studio-contact-form.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/contact/walkthrough-booking-contact": {
+      "files": [
+        "components/blocks/contact/walkthrough-booking-contact.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/contact-split": {
+      "files": [
+        "components/blocks/block-shell.tsx",
+        "components/blocks/contact-split.tsx",
+        "components/ui/button.tsx",
+        "components/ui/input.tsx",
+        "components/ui/label.tsx",
+        "components/ui/segmented-control.tsx",
+        "components/ui/select.tsx",
+        "components/ui/textarea.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-label@^2.1.16",
+        "@radix-ui/react-select@^2.3.8",
+        "@radix-ui/react-slot@^1.4.0",
+        "@radix-ui/react-toggle-group@^1.1.20",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/cta-banner": {
+      "files": [
+        "components/blocks/block-shell.tsx",
+        "components/blocks/cta-banner.tsx",
+        "components/ui/button.tsx",
+        "components/ui/input.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/ecommerce/bicycle-filter-modal-sheet": {
+      "files": [
+        "components/blocks/ecommerce/bicycle-filter-modal-sheet.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/ecommerce/catalog-filter-product-grid": {
+      "files": [
+        "components/blocks/ecommerce/catalog-filter-product-grid.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/ecommerce/ceramics-studio-catalog-grid": {
+      "files": [
+        "components/blocks/ecommerce/ceramics-studio-catalog-grid.tsx"
+      ],
+      "packages": []
+    },
+    "blocks/ecommerce/luxury-editorial-product-detail": {
+      "files": [
+        "components/blocks/ecommerce/luxury-editorial-product-detail.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/ecommerce/rentals-listing-search-layout": {
+      "files": [
+        "components/blocks/ecommerce/rentals-listing-search-layout.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/ecommerce/sneaker-product-detail-view": {
+      "files": [
+        "components/blocks/ecommerce/sneaker-product-detail-view.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/errors/asterisk-wireframe404": {
+      "files": [
+        "components/blocks/errors/asterisk-wireframe404.tsx"
+      ],
+      "packages": []
+    },
+    "blocks/errors/cinematic404-studio": {
+      "files": [
+        "components/blocks/errors/cinematic404-studio.tsx",
+        "components/ui/badge.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/errors/luminous-blur-glow404": {
+      "files": [
+        "components/blocks/errors/luminous-blur-glow404.tsx"
+      ],
+      "packages": []
+    },
+    "blocks/errors/minimal-ghost404-error": {
+      "files": [
+        "components/blocks/errors/minimal-ghost404-error.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/errors/service-timeout-diagnostics-card": {
+      "files": [
+        "components/blocks/errors/service-timeout-diagnostics-card.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/faq/faq-accordion-section": {
+      "files": [
+        "components/blocks/_shared/homepage.data.ts",
+        "components/blocks/_shared/homepage.types.ts",
+        "components/blocks/faq/faq-accordion-section.tsx",
+        "components/ui/badge.tsx",
+        "lib/icons.tsx",
+        "lib/kit-config.ts"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/faq/retro-pixel-faq-grid": {
+      "files": [
+        "components/blocks/faq/retro-pixel-faq-grid.tsx"
+      ],
+      "packages": []
+    },
+    "blocks/faq/searchable-category-faq-section": {
+      "files": [
+        "components/blocks/faq/searchable-category-faq-section.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/faq-section": {
+      "files": [
+        "components/blocks/block-shell.tsx",
+        "components/blocks/faq-section.tsx",
+        "components/ui/accordion.tsx",
+        "components/ui/button.tsx",
+        "components/ui/input.tsx",
+        "components/ui/kbd.tsx",
+        "components/ui/search-input.tsx",
+        "components/ui/segmented-control.tsx",
+        "components/ui/spinner.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-accordion@^1.2.21",
+        "@radix-ui/react-slot@^1.4.0",
+        "@radix-ui/react-toggle-group@^1.1.20",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/feature-grid": {
+      "files": [
+        "components/blocks/block-shell.tsx",
+        "components/blocks/feature-grid.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/features/cinematic-expanding-gallery": {
+      "files": [
+        "components/blocks/features/cinematic-expanding-gallery.tsx",
+        "components/blocks/heroes/gallery-reel.data.ts",
+        "components/ui/button.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/features/clinic-moving-in-step-feature": {
+      "files": [
+        "components/blocks/features/clinic-moving-in-step-feature.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/features/creative-collaboration-feature": {
+      "files": [
+        "components/blocks/features/creative-collaboration-feature.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/features/diagonal-radar-feature-cards": {
+      "files": [
+        "components/blocks/features/diagonal-radar-feature-cards.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/features/feature-bento-grid": {
+      "files": [
+        "components/blocks/_shared/homepage.data.ts",
+        "components/blocks/_shared/homepage.types.ts",
+        "components/blocks/features/feature-bento-grid.tsx",
+        "components/ui/badge.tsx",
+        "lib/icons.tsx",
+        "lib/kit-config.ts"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/features/iridescent-fluid-bento": {
+      "files": [
+        "components/blocks/features/iridescent-fluid-bento.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/features/minimal-clean-ingredients-feature": {
+      "files": [
+        "components/blocks/features/minimal-clean-ingredients-feature.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/features/persona-workflow-feature": {
+      "files": [
+        "components/blocks/features/persona-workflow-feature.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/features/shader-feature-cards": {
+      "files": [
+        "components/blocks/features/shader-cards.data.ts",
+        "components/blocks/features/shader-feature-cards.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/features/tactile-canvas-cards": {
+      "files": [
+        "components/blocks/features/tactile-canvas-cards.tsx",
+        "components/ui/badge.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/features/wired-hub-integration-feature": {
+      "files": [
+        "components/blocks/features/wired-hub-integration-feature.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/footers/chainblk-decentralized-footer": {
+      "files": [
+        "components/blocks/footers/chainblk-decentralized-footer.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/footers/cyber-guard-assessment-footer": {
+      "files": [
+        "components/blocks/footers/cyber-guard-assessment-footer.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/footers/feather-dev-purple-card-footer": {
+      "files": [
+        "components/blocks/footers/feather-dev-purple-card-footer.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/footers/fitforge-watermark-footer": {
+      "files": [
+        "components/blocks/footers/fitforge-watermark-footer.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/footers/footer-section": {
+      "files": [
+        "components/blocks/footers/footer-section.tsx",
+        "lib/icons.tsx",
+        "lib/kit-config.ts"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/footers/frequency-notch-studio-footer": {
+      "files": [
+        "components/blocks/footers/frequency-notch-studio-footer.tsx"
+      ],
+      "packages": []
+    },
+    "blocks/footers/modern-newsletter-landscape-footer": {
+      "files": [
+        "components/blocks/footers/modern-newsletter-landscape-footer.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/footers/obsidian-scroll-reveal-footer": {
+      "files": [
+        "components/blocks/footers/obsidian-scroll-reveal-footer.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/footers/quotient-bicolor-split-footer": {
+      "files": [
+        "components/blocks/footers/quotient-bicolor-split-footer.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/footers/stay-connected-footer": {
+      "files": [
+        "components/blocks/footers/stay-connected-footer.tsx",
+        "lib/icons.tsx",
+        "lib/kit-config.ts"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/hero-editorial": {
+      "files": [
+        "components/blocks/block-shell.tsx",
+        "components/blocks/hero-editorial.tsx",
+        "components/ui/button.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/hero-split": {
+      "files": [
+        "components/blocks/block-shell.tsx",
+        "components/blocks/hero-split.tsx",
+        "components/ui/badge.tsx",
+        "components/ui/button.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/heroes/answers-not-dashboards-hero": {
+      "files": [
+        "components/blocks/heroes/answers-not-dashboards-hero.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/heroes/braid-sdk-multiplayer-hero": {
+      "files": [
+        "components/blocks/heroes/braid-sdk-multiplayer-hero.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/heroes/build-your-future-ai-hero": {
+      "files": [
+        "components/blocks/heroes/build-your-future-ai-hero.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/heroes/calm-intelligence-halo-hero": {
+      "files": [
+        "components/blocks/heroes/calm-intelligence-halo-hero.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/heroes/command-palette-hero": {
+      "files": [
+        "components/blocks/heroes/command-palette-hero.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/heroes/cosmic-cinematic-hero": {
+      "files": [
+        "components/blocks/heroes/cosmic-cinematic-hero.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/heroes/curated-gallery-hero": {
+      "files": [
+        "components/blocks/heroes/curated-gallery-hero.tsx",
+        "components/ui/badge.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/heroes/digital-vision-hero": {
+      "files": [
+        "components/blocks/heroes/digital-vision-hero.tsx",
+        "lib/icons.tsx",
+        "lib/kit-config.ts"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/heroes/dynamic-photo-slider-hero": {
+      "files": [
+        "components/blocks/heroes/dynamic-photo-slider-hero.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/heroes/editorial-architectural-hero": {
+      "files": [
+        "components/blocks/heroes/editorial-architectural-hero.tsx",
+        "components/ui/button.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/heroes/editorial-manifesto-header": {
+      "files": [
+        "components/blocks/heroes/editorial-manifesto-header.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/heroes/explore-the-unknown-hero": {
+      "files": [
+        "components/blocks/heroes/explore-the-unknown-hero.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/heroes/foreword-invite-hero": {
+      "files": [
+        "components/blocks/heroes/foreword-invite-hero.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/heroes/hero-section": {
+      "files": [
+        "components/blocks/_shared/homepage.types.ts",
+        "components/blocks/heroes/hero-section.tsx",
+        "components/dashboard/dashboard-shell.tsx",
+        "components/elements/search/command-palette-modal.tsx",
+        "components/elements/search/search-dropdown-menu.tsx",
+        "components/elements/search/search-filter-bar.tsx",
+        "components/elements/search/search-filter-search-bar.tsx",
+        "components/elements/search/search-multi-select.tsx",
+        "components/elements/search/search.data.ts",
+        "components/elements/search/search.types.ts",
+        "components/ui/avatar.tsx",
+        "components/ui/badge.tsx",
+        "components/ui/button.tsx",
+        "components/ui/dialog.tsx",
+        "components/ui/dropdown-menu.tsx",
+        "components/ui/popover.tsx",
+        "components/ui/sidebar.tsx",
+        "lib/icons.tsx",
+        "lib/kit-config.ts"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-avatar@^1.2.7",
+        "@radix-ui/react-dialog@^1.2.0",
+        "@radix-ui/react-dropdown-menu@^2.1.25",
+        "@radix-ui/react-popover@^1.2.0",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/heroes/motion-like-water-hero": {
+      "files": [
+        "components/blocks/heroes/motion-like-water-hero.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/heroes/northwind-serif-download-hero": {
+      "files": [
+        "components/blocks/heroes/northwind-serif-download-hero.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/heroes/organic-harvest-hero": {
+      "files": [
+        "components/blocks/heroes/organic-harvest-hero.tsx"
+      ],
+      "packages": []
+    },
+    "blocks/heroes/perspective-corridor-hero": {
+      "files": [
+        "components/blocks/heroes/corridor.data.ts",
+        "components/blocks/heroes/perspective-corridor-hero.tsx",
+        "components/ui/button.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/heroes/realtime-inference-hero": {
+      "files": [
+        "components/blocks/heroes/realtime-inference-hero.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/heroes/tailark-dark-hero": {
+      "files": [
+        "components/blocks/heroes/tailark-dark-hero.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/heroes/warm-horizon-hero": {
+      "files": [
+        "components/blocks/heroes/warm-horizon-hero.tsx"
+      ],
+      "packages": []
+    },
+    "blocks/heroes/work-smarter-ship-faster-hero": {
+      "files": [
+        "components/blocks/heroes/work-smarter-ship-faster-hero.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/logo-cloud": {
+      "files": [
+        "components/blocks/block-shell.tsx",
+        "components/blocks/logo-cloud.tsx"
+      ],
+      "packages": []
+    },
+    "blocks/marketing/cta-banner-section": {
+      "files": [
+        "components/blocks/marketing/cta-banner-section.tsx",
+        "components/ui/button.tsx",
+        "lib/icons.tsx",
+        "lib/kit-config.ts"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/marketing/social-proof-logos": {
+      "files": [
+        "components/blocks/_shared/homepage.data.ts",
+        "components/blocks/_shared/homepage.types.ts",
+        "components/blocks/marketing/social-proof-logos.tsx"
+      ],
+      "packages": []
+    },
+    "blocks/marketing/stats-counter-section": {
+      "files": [
+        "components/blocks/marketing/stats-counter-section.tsx",
+        "lib/kit-config.ts"
+      ],
+      "packages": []
+    },
+    "blocks/marketing/testimonials-section": {
+      "files": [
+        "components/blocks/_shared/homepage.data.ts",
+        "components/blocks/_shared/homepage.types.ts",
+        "components/blocks/marketing/testimonials-section.tsx",
+        "components/ui/badge.tsx",
+        "lib/icons.tsx",
+        "lib/kit-config.ts"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/navigation/alder-studio-editorial-navbar": {
+      "files": [
+        "components/blocks/navigation/alder-studio-editorial-navbar.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/navigation/build-better-vertical-sidebar": {
+      "files": [
+        "components/blocks/navigation/build-better-vertical-sidebar.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/navigation/dual-tier-automations-sidebar": {
+      "files": [
+        "components/blocks/navigation/dual-tier-automations-sidebar.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/navigation/flowbase-floating-navbar": {
+      "files": [
+        "components/blocks/navigation/flowbase-floating-navbar.tsx"
+      ],
+      "packages": []
+    },
+    "blocks/navigation/halcyon-pill-floating-navbar": {
+      "files": [
+        "components/blocks/navigation/halcyon-pill-floating-navbar.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/navigation/halcyon-saa-s-navbar-header": {
+      "files": [
+        "components/blocks/navigation/halcyon-saa-s-navbar-header.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/navigation/homepage-header": {
+      "files": [
+        "components/blocks/navigation/homepage-header.tsx",
+        "components/ui/button.tsx",
+        "lib/icons.tsx",
+        "lib/kit-config.ts"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/navigation/mega-menu-navbar": {
+      "files": [
+        "components/blocks/navigation/mega-menu-navbar.tsx",
+        "components/ui/button.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/navigation/meridian-workspace-sidebar": {
+      "files": [
+        "components/blocks/navigation/meridian-workspace-sidebar.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/navigation/northwind-pill-navbar": {
+      "files": [
+        "components/blocks/navigation/northwind-pill-navbar.tsx"
+      ],
+      "packages": []
+    },
+    "blocks/navigation/plainform-editorial-navbar": {
+      "files": [
+        "components/blocks/navigation/plainform-editorial-navbar.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/navigation/spherule-minimal-navbar": {
+      "files": [
+        "components/blocks/navigation/spherule-minimal-navbar.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/not-found": {
+      "files": [
+        "components/blocks/not-found.tsx",
+        "components/ui/button.tsx",
+        "components/ui/input.tsx",
+        "components/ui/kbd.tsx",
+        "components/ui/search-input.tsx",
+        "components/ui/spinner.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/pricing/dot-grid-matrix-pricing": {
+      "files": [
+        "components/blocks/pricing/dot-grid-matrix-pricing.tsx",
+        "components/ui/button.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/pricing/dual-success-dark-pricing": {
+      "files": [
+        "components/blocks/pricing/dual-success-dark-pricing.tsx",
+        "components/ui/button.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/pricing/elevated-center-pricing": {
+      "files": [
+        "components/blocks/pricing/elevated-center-pricing.tsx",
+        "components/ui/button.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/pricing/four-column-tier-pricing": {
+      "files": [
+        "components/blocks/pricing/four-column-tier-pricing.tsx",
+        "components/ui/button.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/pricing/obsidian-glow-pricing": {
+      "files": [
+        "components/blocks/pricing/obsidian-glow-pricing.tsx",
+        "components/ui/button.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/pricing/pricing-comparison-matrix": {
+      "files": [
+        "components/blocks/pricing/pricing-comparison-matrix.tsx",
+        "components/blocks/pricing/pricing-matrix.data.ts",
+        "components/ui/button.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/pricing/pricing-section": {
+      "files": [
+        "components/blocks/_shared/homepage.data.ts",
+        "components/blocks/_shared/homepage.types.ts",
+        "components/blocks/pricing/pricing-section.tsx",
+        "components/ui/badge.tsx",
+        "components/ui/button.tsx",
+        "lib/icons.tsx",
+        "lib/kit-config.ts"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/pricing-comparison": {
+      "files": [
+        "components/blocks/block-shell.tsx",
+        "components/blocks/pricing-comparison.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/pricing-tiers": {
+      "files": [
+        "components/blocks/block-shell.tsx",
+        "components/blocks/pricing-tiers.tsx",
+        "components/ui/badge.tsx",
+        "components/ui/button.tsx",
+        "components/ui/segmented-control.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-slot@^1.4.0",
+        "@radix-ui/react-toggle-group@^1.1.20",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/profile/dark-minimal-bio-link-profile-card": {
+      "files": [
+        "components/blocks/profile/dark-minimal-bio-link-profile-card.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/profile/developer-social-profile-card": {
+      "files": [
+        "components/blocks/profile/developer-social-profile-card.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "blocks/site-footer": {
+      "files": [
+        "components/blocks/site-footer.tsx",
+        "components/ui/button.tsx",
+        "components/ui/input.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/site-header": {
+      "files": [
+        "components/blocks/site-header.tsx",
+        "components/ui/button.tsx",
+        "components/ui/dialog.tsx",
+        "components/ui/popover.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-dialog@^1.2.0",
+        "@radix-ui/react-popover@^1.2.0",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "blocks/stats-band": {
+      "files": [
+        "components/blocks/block-shell.tsx",
+        "components/blocks/stats-band.tsx"
+      ],
+      "packages": []
+    },
+    "blocks/testimonials": {
+      "files": [
+        "components/blocks/block-shell.tsx",
+        "components/blocks/testimonials.tsx",
+        "components/ui/avatar.tsx"
+      ],
+      "packages": [
+        "@radix-ui/react-avatar@^1.2.7",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "dashboard/activity-feed": {
+      "files": [
+        "components/dashboard/activity-feed.tsx",
+        "components/ui/avatar.tsx",
+        "components/ui/segmented-control.tsx"
+      ],
+      "packages": [
+        "@radix-ui/react-avatar@^1.2.7",
+        "@radix-ui/react-toggle-group@^1.1.20",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "dashboard/activity-heatmap": {
+      "files": [
+        "components/dashboard/activity-heatmap.tsx"
+      ],
+      "packages": []
+    },
+    "dashboard/area-chart-card": {
+      "files": [
+        "components/dashboard/area-chart-card.tsx",
+        "components/dashboard/chart.tsx"
+      ],
+      "packages": [
+        "recharts@^3.10.1"
+      ]
+    },
+    "dashboard/bar-chart-card": {
+      "files": [
+        "components/dashboard/bar-chart-card.tsx",
+        "components/dashboard/chart.tsx"
+      ],
+      "packages": [
+        "recharts@^3.10.1"
+      ]
+    },
+    "dashboard/chart": {
+      "files": [
+        "components/dashboard/chart.tsx"
+      ],
+      "packages": []
+    },
+    "dashboard/charts/conversion-donut-chart": {
+      "files": [
+        "components/dashboard/_shared/dashboard.data.ts",
+        "components/dashboard/_shared/dashboard.types.ts",
+        "components/dashboard/charts/conversion-donut-chart.tsx",
+        "components/ui/badge.tsx",
+        "components/ui/card.tsx",
+        "lib/format.ts",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "class-variance-authority@^0.7.1",
+        "recharts@^3.10.1"
+      ]
+    },
+    "dashboard/charts/deployment-heatmap-activity-matrix": {
+      "files": [
+        "components/dashboard/charts/deployment-heatmap-activity-matrix.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/charts/infrastructure-spend-breakdown-card": {
+      "files": [
+        "components/dashboard/charts/infrastructure-spend-breakdown-card.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/charts/kpi-stat-card": {
+      "files": [
+        "components/dashboard/_shared/dashboard.types.ts",
+        "components/dashboard/charts/kpi-stat-card.tsx",
+        "components/ui/badge.tsx",
+        "components/ui/card.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "dashboard/charts/neon-curve-financial-chart": {
+      "files": [
+        "components/dashboard/charts/neon-curve-financial-chart.tsx"
+      ],
+      "packages": []
+    },
+    "dashboard/charts/net-revenue-performance-card": {
+      "files": [
+        "components/dashboard/charts/net-revenue-performance-card.tsx"
+      ],
+      "packages": []
+    },
+    "dashboard/charts/performance-metrics": {
+      "files": [
+        "components/dashboard/_shared/dashboard.data.ts",
+        "components/dashboard/_shared/dashboard.types.ts",
+        "components/dashboard/charts/performance-metrics.tsx",
+        "components/ui/badge.tsx",
+        "components/ui/card.tsx",
+        "components/ui/progress.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "dashboard/charts/quarterly-goals-donut-matrix": {
+      "files": [
+        "components/dashboard/charts/quarterly-goals-donut-matrix.tsx"
+      ],
+      "packages": []
+    },
+    "dashboard/charts/response-times-latency-histogram": {
+      "files": [
+        "components/dashboard/charts/response-times-latency-histogram.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/charts/revenue-chart": {
+      "files": [
+        "components/dashboard/_shared/dashboard.data.ts",
+        "components/dashboard/_shared/dashboard.types.ts",
+        "components/dashboard/charts/revenue-chart.tsx",
+        "components/ui/badge.tsx",
+        "components/ui/card.tsx",
+        "components/ui/segmented-control.tsx",
+        "lib/format.ts",
+        "lib/icons.tsx",
+        "lib/kit-config.ts"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-toggle-group@^1.1.20",
+        "class-variance-authority@^0.7.1",
+        "recharts@^3.10.1"
+      ]
+    },
+    "dashboard/charts/roadmap-gantt-timeline": {
+      "files": [
+        "components/dashboard/charts/roadmap-gantt-timeline.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/charts/service-uptime-history-matrix": {
+      "files": [
+        "components/dashboard/charts/service-uptime-history-matrix.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/charts/traffic-by-channel-donut-card": {
+      "files": [
+        "components/dashboard/charts/traffic-by-channel-donut-card.tsx"
+      ],
+      "packages": []
+    },
+    "dashboard/chat/channel-team-discussion-thread": {
+      "files": [
+        "components/dashboard/chat/channel-team-discussion-thread.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/chat/direct-messaging-chat-workspace": {
+      "files": [
+        "components/dashboard/chat/direct-messaging-chat-workspace.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/chat/interactive-dialogue-thread": {
+      "files": [
+        "components/dashboard/chat/interactive-dialogue-thread.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/chat/minimal-dot-grid-chat-bubble": {
+      "files": [
+        "components/dashboard/chat/minimal-dot-grid-chat-bubble.tsx"
+      ],
+      "packages": []
+    },
+    "dashboard/chat/minimalist-ai-chat-dialogue": {
+      "files": [
+        "components/dashboard/chat/minimalist-ai-chat-dialogue.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/chat/modern-chat-workspace": {
+      "files": [
+        "components/dashboard/chat/modern-chat-workspace.tsx",
+        "components/ui/badge.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "dashboard/chat/voice-message-bubble": {
+      "files": [
+        "components/dashboard/chat/voice-message-bubble.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/dashboard-shell": {
+      "files": [
+        "components/dashboard/dashboard-shell.tsx",
+        "components/ui/avatar.tsx",
+        "components/ui/button.tsx",
+        "components/ui/dialog.tsx",
+        "components/ui/dropdown-menu.tsx",
+        "components/ui/popover.tsx",
+        "components/ui/sidebar.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-avatar@^1.2.7",
+        "@radix-ui/react-dialog@^1.2.0",
+        "@radix-ui/react-dropdown-menu@^2.1.25",
+        "@radix-ui/react-popover@^1.2.0",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "dashboard/data-table": {
+      "files": [
+        "components/dashboard/data-table.tsx",
+        "components/ui/button.tsx",
+        "components/ui/checkbox.tsx",
+        "components/ui/dropdown-menu.tsx",
+        "components/ui/input.tsx",
+        "components/ui/kbd.tsx",
+        "components/ui/search-input.tsx",
+        "components/ui/select.tsx",
+        "components/ui/spinner.tsx",
+        "components/ui/table.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-checkbox@^1.3.12",
+        "@radix-ui/react-dropdown-menu@^2.1.25",
+        "@radix-ui/react-select@^2.3.8",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "dashboard/donut-card": {
+      "files": [
+        "components/dashboard/chart.tsx",
+        "components/dashboard/donut-card.tsx"
+      ],
+      "packages": [
+        "recharts@^3.10.1"
+      ]
+    },
+    "dashboard/files/cloud-drive-file-manager-layout": {
+      "files": [
+        "components/dashboard/files/cloud-drive-file-manager-layout.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/files/drive-folder-assets-grid": {
+      "files": [
+        "components/dashboard/files/drive-folder-assets-grid.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/files/empty-folder-upload-dropzone": {
+      "files": [
+        "components/dashboard/files/empty-folder-upload-dropzone.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/files/file-details-inspector-pane": {
+      "files": [
+        "components/dashboard/files/file-details-inspector-pane.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/files/file-upload-queue-modal": {
+      "files": [
+        "components/dashboard/files/file-upload-queue-modal.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/kanban/checkout-flow-kanban-board": {
+      "files": [
+        "components/dashboard/kanban/checkout-flow-kanban-board.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/kanban/issue-tracker-backlog-list": {
+      "files": [
+        "components/dashboard/kanban/issue-tracker-backlog-list.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/kanban/linear-platform-kanban-board": {
+      "files": [
+        "components/dashboard/kanban/linear-platform-kanban-board.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/kanban/sprint-capacity-kanban-board": {
+      "files": [
+        "components/dashboard/kanban/sprint-capacity-kanban-board.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/kanban/workstreams-swimlane-board": {
+      "files": [
+        "components/dashboard/kanban/workstreams-swimlane-board.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/kanban-board": {
+      "files": [
+        "components/dashboard/kanban-board.tsx",
+        "components/ui/avatar.tsx",
+        "components/ui/badge.tsx",
+        "components/ui/button.tsx",
+        "components/ui/dropdown-menu.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-avatar@^1.2.7",
+        "@radix-ui/react-dropdown-menu@^2.1.25",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "dashboard/layouts/clean-sidebar-layout": {
+      "files": [
+        "components/dashboard/layouts/clean-sidebar-layout.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/layouts/dark-tiered-sidebar": {
+      "files": [
+        "components/dashboard/layouts/dark-tiered-sidebar.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/layouts/dashboard-header": {
+      "files": [
+        "components/dashboard/layouts/dashboard-header.tsx",
+        "components/ui/badge.tsx",
+        "components/ui/button.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "dashboard/layouts/light-crm-dashboard": {
+      "files": [
+        "components/dashboard/layouts/light-crm-dashboard.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/layouts/matte-workspace-dashboard": {
+      "files": [
+        "components/dashboard/layouts/matte-workspace-dashboard.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/layouts/texture-lab-studio-workspace": {
+      "files": [
+        "components/dashboard/layouts/texture-lab-studio-workspace.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/layouts/workspace-settings-layout": {
+      "files": [
+        "components/dashboard/layouts/workspace-settings-layout.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/mobile/meridian-mobile-activity-feed": {
+      "files": [
+        "components/dashboard/mobile/meridian-mobile-activity-feed.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/mobile/mobile-cards-feed-with-floating-dock": {
+      "files": [
+        "components/dashboard/mobile/mobile-cards-feed-with-floating-dock.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/mobile/mobile-inbox-task-checklist": {
+      "files": [
+        "components/dashboard/mobile/mobile-inbox-task-checklist.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/mobile/northwind-supply-orders-mobile-feed": {
+      "files": [
+        "components/dashboard/mobile/northwind-supply-orders-mobile-feed.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/monitoring/overnight-audit-checks-list": {
+      "files": [
+        "components/dashboard/monitoring/overnight-audit-checks-list.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/monitoring/plan-usage-burn-down-dashboard": {
+      "files": [
+        "components/dashboard/monitoring/plan-usage-burn-down-dashboard.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/monitoring/realtime-live-stream-telemetry-card": {
+      "files": [
+        "components/dashboard/monitoring/realtime-live-stream-telemetry-card.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/monitoring/service-health-telemetry-grid": {
+      "files": [
+        "components/dashboard/monitoring/service-health-telemetry-grid.tsx"
+      ],
+      "packages": []
+    },
+    "dashboard/monitoring/system-status-monitoring-dashboard": {
+      "files": [
+        "components/dashboard/monitoring/system-status-monitoring-dashboard.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/scheduling/calendar-mini-month-agenda-view": {
+      "files": [
+        "components/dashboard/scheduling/calendar-mini-month-agenda-view.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/scheduling/time-slot-duration-picker-modal": {
+      "files": [
+        "components/dashboard/scheduling/time-slot-duration-picker-modal.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/scheduling/weekly-time-grid-calendar": {
+      "files": [
+        "components/dashboard/scheduling/weekly-time-grid-calendar.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/sparkline": {
+      "files": [
+        "components/dashboard/sparkline.tsx"
+      ],
+      "packages": []
+    },
+    "dashboard/tables/accounts-data-table": {
+      "files": [
+        "components/dashboard/tables/accounts-data-table.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/tables/customer-transactions-table": {
+      "files": [
+        "components/dashboard/tables/customer-transactions-table.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/tables/deal-pipeline-crm-table": {
+      "files": [
+        "components/dashboard/tables/deal-pipeline-crm-table.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/tables/fleet-node-telemetry-table": {
+      "files": [
+        "components/dashboard/tables/fleet-node-telemetry-table.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/tables/outgoing-payments-batch-table": {
+      "files": [
+        "components/dashboard/tables/outgoing-payments-batch-table.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/tables/recent-orders-table": {
+      "files": [
+        "components/dashboard/_shared/dashboard.data.ts",
+        "components/dashboard/_shared/dashboard.types.ts",
+        "components/dashboard/tables/recent-orders-table.tsx",
+        "components/ui/badge.tsx",
+        "components/ui/button.tsx",
+        "components/ui/card.tsx",
+        "components/ui/input.tsx",
+        "lib/format.ts",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "dashboard/tables/staff-directory-table": {
+      "files": [
+        "components/dashboard/tables/staff-directory-table.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/tables/suppliers-directory-table": {
+      "files": [
+        "components/dashboard/tables/suppliers-directory-table.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/tables/user-directory-data-table": {
+      "files": [
+        "components/dashboard/tables/user-directory-data-table.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/usage-card": {
+      "files": [
+        "components/dashboard/usage-card.tsx",
+        "components/ui/button.tsx",
+        "components/ui/progress.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-slot@^1.4.0",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "dashboard/widgets/dispatch-logistics-board": {
+      "files": [
+        "components/dashboard/widgets/dispatch-logistics-board.tsx"
+      ],
+      "packages": []
+    },
+    "dashboard/widgets/edit-alert-rule-flyout-sheet": {
+      "files": [
+        "components/dashboard/widgets/edit-alert-rule-flyout-sheet.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/widgets/notification-preferences-matrix": {
+      "files": [
+        "components/dashboard/widgets/notification-preferences-matrix.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/widgets/publishing-queue-reorder-list": {
+      "files": [
+        "components/dashboard/widgets/publishing-queue-reorder-list.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/widgets/quick-actions": {
+      "files": [
+        "components/dashboard/widgets/quick-actions.tsx",
+        "components/ui/badge.tsx",
+        "components/ui/card.tsx",
+        "lib/icons.tsx",
+        "lib/kit-config.ts"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "dashboard/widgets/recent-activity-feed": {
+      "files": [
+        "components/dashboard/_shared/dashboard.data.ts",
+        "components/dashboard/_shared/dashboard.types.ts",
+        "components/dashboard/widgets/recent-activity-feed.tsx",
+        "components/ui/badge.tsx",
+        "components/ui/card.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "dashboard/widgets/toast-notification-trigger-hub": {
+      "files": [
+        "components/dashboard/widgets/toast-notification-trigger-hub.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "dashboard/widgets/widget-manager-modal": {
+      "files": [
+        "components/dashboard/_shared/dashboard.types.ts",
+        "components/dashboard/widgets/widget-manager-modal.tsx",
+        "components/ui/button.tsx",
+        "components/ui/dialog.tsx",
+        "components/ui/switch.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@radix-ui/react-dialog@^1.2.0",
+        "@radix-ui/react-slot@^1.4.0",
+        "@radix-ui/react-switch@^1.3.8",
+        "class-variance-authority@^0.7.1"
+      ]
+    },
+    "expressive/ascii-waves": {
+      "files": [
+        "components/expressive/ascii-waves.tsx",
+        "components/expressive/use-canvas-loop.ts"
+      ],
+      "packages": []
+    },
+    "expressive/aurora-background": {
+      "files": [
+        "components/expressive/aurora-background.tsx",
+        "components/expressive/expressive.css"
+      ],
+      "packages": []
+    },
+    "expressive/backgrounds/ascii-tiles-background": {
+      "files": [
+        "components/expressive/backgrounds/ascii-tiles-background.tsx",
+        "components/expressive/backgrounds/backgrounds.types.ts"
+      ],
+      "packages": []
+    },
+    "expressive/backgrounds/aurora-beam-background": {
+      "files": [
+        "components/expressive/backgrounds/aurora-beam-background.tsx",
+        "components/expressive/backgrounds/backgrounds.types.ts"
+      ],
+      "packages": []
+    },
+    "expressive/backgrounds/chroma-waves-background": {
+      "files": [
+        "components/expressive/backgrounds/backgrounds.types.ts",
+        "components/expressive/backgrounds/chroma-waves-background.tsx"
+      ],
+      "packages": []
+    },
+    "expressive/backgrounds/gradient-texture-background": {
+      "files": [
+        "components/expressive/backgrounds/gradient-texture-background.tsx",
+        "components/expressive/hero-motion.css"
+      ],
+      "packages": []
+    },
+    "expressive/backgrounds/minimal-dark-canvas-background": {
+      "files": [
+        "components/expressive/backgrounds/backgrounds.types.ts",
+        "components/expressive/backgrounds/minimal-dark-canvas-background.tsx",
+        "lib/kit-config.ts"
+      ],
+      "packages": []
+    },
+    "expressive/backgrounds/mosaic-background": {
+      "files": [
+        "components/expressive/backgrounds/backgrounds.types.ts",
+        "components/expressive/backgrounds/mosaic-background.tsx"
+      ],
+      "packages": []
+    },
+    "expressive/backgrounds/pastel-sunset-mesh-background": {
+      "files": [
+        "components/expressive/backgrounds/backgrounds.types.ts",
+        "components/expressive/backgrounds/pastel-sunset-mesh-background.tsx"
+      ],
+      "packages": []
+    },
+    "expressive/backgrounds/vortex-background": {
+      "files": [
+        "components/expressive/backgrounds/backgrounds.types.ts",
+        "components/expressive/backgrounds/vortex-background.tsx"
+      ],
+      "packages": []
+    },
+    "expressive/backgrounds/warp-twister-background": {
+      "files": [
+        "components/expressive/backgrounds/backgrounds.types.ts",
+        "components/expressive/backgrounds/warp-twister-background.tsx"
+      ],
+      "packages": []
+    },
+    "expressive/backgrounds/watercolor-background": {
+      "files": [
+        "components/expressive/backgrounds/backgrounds.types.ts",
+        "components/expressive/backgrounds/watercolor-background.tsx"
+      ],
+      "packages": []
+    },
+    "expressive/circular-text": {
+      "files": [
+        "components/expressive/circular-text.tsx",
+        "components/expressive/expressive.css"
+      ],
+      "packages": []
+    },
+    "expressive/dither-wave": {
+      "files": [
+        "components/expressive/dither-wave.tsx",
+        "components/expressive/use-canvas-loop.ts"
+      ],
+      "packages": []
+    },
+    "expressive/fancy-buttons": {
+      "files": [
+        "components/expressive/fancy-buttons.tsx",
+        "components/ui/spinner.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "expressive/gradient-text": {
+      "files": [
+        "components/expressive/expressive.css",
+        "components/expressive/gradient-text.tsx"
+      ],
+      "packages": []
+    },
+    "expressive/highlight-text": {
+      "files": [
+        "components/expressive/highlight-text.tsx"
+      ],
+      "packages": []
+    },
+    "expressive/loaders": {
+      "files": [
+        "components/expressive/expressive.css",
+        "components/expressive/loaders.tsx"
+      ],
+      "packages": []
+    },
+    "expressive/mesh-gradient": {
+      "files": [
+        "components/expressive/mesh-gradient.tsx"
+      ],
+      "packages": []
+    },
+    "expressive/rotating-text": {
+      "files": [
+        "components/expressive/expressive.css",
+        "components/expressive/rotating-text.tsx"
+      ],
+      "packages": []
+    },
+    "expressive/scroll-reveal-text": {
+      "files": [
+        "components/expressive/scroll-reveal-text.tsx"
+      ],
+      "packages": []
+    },
+    "expressive/skeletons/base-skeleton": {
+      "files": [
+        "components/expressive/skeletons/base-skeleton.tsx",
+        "components/expressive/skeletons/loading.types.ts"
+      ],
+      "packages": []
+    },
+    "expressive/skeletons/card-grid-skeleton": {
+      "files": [
+        "components/expressive/skeletons/base-skeleton.tsx",
+        "components/expressive/skeletons/card-grid-skeleton.tsx",
+        "components/expressive/skeletons/loading.types.ts"
+      ],
+      "packages": []
+    },
+    "expressive/skeletons/content-skeletons": {
+      "files": [
+        "components/expressive/skeletons/base-skeleton.tsx",
+        "components/expressive/skeletons/content-skeletons.tsx",
+        "components/expressive/skeletons/loading.types.ts"
+      ],
+      "packages": []
+    },
+    "expressive/skeletons/dashboard-skeleton": {
+      "files": [
+        "components/expressive/skeletons/base-skeleton.tsx",
+        "components/expressive/skeletons/dashboard-skeleton.tsx",
+        "components/expressive/skeletons/loading.types.ts"
+      ],
+      "packages": []
+    },
+    "expressive/skeletons/hero-skeletons": {
+      "files": [
+        "components/expressive/skeletons/base-skeleton.tsx",
+        "components/expressive/skeletons/hero-skeletons.tsx",
+        "components/expressive/skeletons/loading.types.ts"
+      ],
+      "packages": []
+    },
+    "expressive/spotlight-background": {
+      "files": [
+        "components/expressive/spotlight-background.tsx"
+      ],
+      "packages": []
+    },
+    "expressive/staggered-text": {
+      "files": [
+        "components/expressive/expressive.css",
+        "components/expressive/staggered-text.tsx"
+      ],
+      "packages": []
+    },
+    "expressive/text/curved-looping-text-ribbon": {
+      "files": [
+        "components/expressive/text/curved-looping-text-ribbon.tsx",
+        "lib/icons.tsx",
+        "lib/kit-config.ts"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "expressive/text/halftone-reveal": {
+      "files": [
+        "components/expressive/text/halftone-reveal.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "expressive/text/media-masked-heading": {
+      "files": [
+        "components/expressive/text/media-masked-heading.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "expressive/text/particle-text-canvas": {
+      "files": [
+        "components/expressive/text/particle-text-canvas.tsx",
+        "lib/icons.tsx",
+        "lib/kit-config.ts"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
+    "expressive/text/split-headline": {
+      "files": [
+        "components/expressive/hero-motion.css",
+        "components/expressive/text/split-headline.tsx"
+      ],
+      "packages": []
+    },
+    "expressive/text/variable-font-hover-text": {
+      "files": [
+        "components/expressive/text/variable-font-hover-text.tsx",
+        "lib/icons.tsx",
+        "lib/kit-config.ts"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    }
+  }
+}

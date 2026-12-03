@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ui-craft Hareket</title>
+<link rel="stylesheet" href="../../../kit/src/components/expressive/hero-motion.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono&family=Instrument+Serif&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f6f4;--surface:#fff;--fg:#17171a;--muted:#6b6b72;--line:rgba(20,20,30,.1);--accent:#2f5bea;--shadow:0 1px 2px rgba(0,0,0,.05),0 4px 16px rgba(0,0,0,.05)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e0e10;--surface:#17171b;--fg:#ececef;--muted:#9a9aa3;--line:rgba(255,255,255,.09);--accent:#7c9bff;--shadow:0 1px 2px rgba(0,0,0,.4)}}
+:root[data-theme="dark"]{--bg:#0e0e10;--surface:#17171b;--fg:#ececef;--muted:#9a9aa3;--line:rgba(255,255,255,.09);--accent:#7c9bff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Geist,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1240px;margin:0 auto;padding:32px 16px 80px}
+h1{font-size:28px;letter-spacing:-.02em;margin:0;font-weight:600}
+h2{font-size:20px;margin:56px 0 4px;font-weight:600;letter-spacing:-.01em}
+.sub,.hint{color:var(--muted);max-width:72ch;margin:6px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px}
+.card{background:var(--surface);border-radius:14px;box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
+.stage{position:relative;height:260px;overflow:hidden;isolation:isolate}
+.meta{padding:12px 14px;display:flex;justify-content:space-between;gap:8px;align-items:center;border-top:1px solid var(--line)}
+.meta b{font-size:14px}.meta span{font-size:12px;color:var(--muted)}
+button,select{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:8px;padding:6px 10px;cursor:pointer;transition:transform 140ms cubic-bezier(.23,1,.32,1)}
+button:active{transform:scale(.97)}
+.serif{font-family:'Instrument Serif',Georgia,serif}
+/* hero 1 */
+.h-text{display:flex;flex-direction:column;justify-content:center;padding:28px;background:#faf8f3;color:#141210;height:100%}
+.h-text .t{font-size:38px;line-height:1.05;letter-spacing:-.02em;margin:0}
+.h-text .t>span{display:inline-block;overflow:hidden;padding-bottom:.1em;vertical-align:bottom}
+.h-text .t .hero-word{display:inline-block}
+.h-text p{margin:12px 0 0;color:#6b665c;font-size:14px}
+.h-text .cta{margin-top:16px;display:flex;gap:8px}
+.h-text .cta i{font-style:normal;background:#141210;color:#faf8f3;padding:7px 12px;border-radius:6px;font-size:13px}
+.h-text .cta i+i{background:transparent;color:#141210;border:1px solid #d9d2c3}
+/* hero 2 */
+.h-tex .copy{position:absolute;left:24px;bottom:22px;color:#fff}
+.h-tex .copy .t{font-size:34px;margin:0;line-height:1.05}
+.h-tex .ctl{position:absolute;right:10px;top:10px;display:flex;gap:6px}
+.h-tex select{background:rgba(0,0,0,.35);color:#fff;border-color:rgba(255,255,255,.2);backdrop-filter:blur(6px)}
+/* hero 3 */
+.h-media .slide{position:absolute;inset:0}
+.h-media .lab{position:absolute;left:14px;top:12px;font:11px 'Geist Mono',monospace;color:#fff;background:rgba(0,0,0,.35);padding:2px 8px;border-radius:99px;z-index:2}
+.h-media .copy{position:absolute;left:24px;bottom:22px;color:#fff;z-index:2}
+.h-media .copy .t{font-size:32px;margin:0}
+/* hero 4 */
+.h-demo{display:grid;place-items:center;height:100%;background:linear-gradient(180deg,#0b1626,#1d3557)}
+.palette{width:78%;background:#fff;border-radius:12px;box-shadow:0 20px 40px -12px rgba(0,0,0,.5);overflow:hidden;font-size:13px;color:#17171a}
+.palette .q{padding:12px 14px;border-bottom:1px solid #eee;display:flex;gap:8px;align-items:center}
+.palette .q .caret{width:1px;height:16px;background:#2f7fb8;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.palette .row{padding:9px 14px;display:flex;justify-content:space-between;transition:background-color 150ms ease}
+.palette .row.on{background:#eaf3fa}
+.palette .row kbd{font:11px 'Geist Mono',monospace;color:#888}
+.palette .done{padding:10px 14px;color:#1f9d5c;font-weight:500;opacity:0;transform:translateY(6px);transition:opacity 240ms cubic-bezier(.23,1,.32,1),transform 240ms cubic-bezier(.23,1,.32,1)}
+.palette .done.show{opacity:1;transform:none}
+/* presets */
+.lane{display:grid;grid-template-columns:130px 1fr;gap:12px;align-items:center;padding:10px 14px;border-top:1px solid var(--line)}
+.lane:first-child{border-top:0}
+.lane code{font:12px 'Geist Mono',monospace;color:var(--muted)}
+.track{position:relative;height:30px;background:color-mix(in srgb,var(--fg) 5%,transparent);border-radius:8px}
+.dot{position:absolute;left:4px;top:4px;width:22px;height:22px;border-radius:6px;background:var(--accent)}
+/* textures */
+.tex{position:relative;height:150px;overflow:hidden;isolation:isolate;border-radius:12px}
+.tex .name{position:absolute;left:10px;bottom:8px;color:#fff;font-size:13px;font-weight:600;text-shadow:0 1px 6px rgba(0,0,0,.4)}
+.tex .fx{position:absolute;right:8px;top:8px;font:11px 'Geist Mono',monospace;color:#fff;background:rgba(0,0,0,.3);padding:1px 7px;border-radius:99px}
+.texgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+.layer{position:absolute;inset:-8%;z-index:-1}
+.note{font-size:12px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>ui-craft · hareket önizlemesi</h1>
+  <p class="sub">Dört hero türü, isimli hareket presetleri ve 20 doku. Her şey kitteki <code>hero-motion.css</code> ve <code>lib/motion.ts</code> değerleriyle çalışıyor. "Tekrar oynat" ile girişleri yeniden izleyebilirsin.</p>
+
+  <h2>1 · Hero türleri</h2>
+  <p class="hint">Bir sayfada tek bir hero anı olur. Türler yalnızca "ana + dekor" olarak birleşir; örneğin doku üzerinde metin koreografisi.</p>
+  <div class="grid">
+    <div class="card"><div class="stage" id="hero-text"></div>
+      <div class="meta"><div><b>Metin koreografisi</b><br><span>Kelimeler maskeden yükselir, alt metin ve CTA takip eder · 1,0 sn</span></div><button data-replay="text">Tekrar oynat</button></div></div>
+    <div class="card"><div class="stage h-tex" id="hero-tex"></div>
+      <div class="meta"><div><b>Gradyan / doku</b><br><span>Paletin 5 durağı + dokusu; doku yavaşça kayar, ekran dışında durur</span></div><button data-replay="tex">Tekrar oynat</button></div></div>
+    <div class="card"><div class="stage h-media" id="hero-media"></div>
+      <div class="meta"><div><b>Görsel / medya</b><br><span>Çapraz geçiş + yavaş yakınlaşma (Ken Burns) · 3 sn'de bir</span></div><button data-replay="media">Tekrar oynat</button></div></div>
+    <div class="card"><div class="stage" id="hero-demo"></div>
+      <div class="meta"><div><b>Ürün / arayüz demosu</b><br><span>Zaman çizelgesiyle oynayan mini komut paleti · 6 sn döngü</span></div><button data-replay="demo">Tekrar oynat</button></div></div>
+  </div>
+
+  <h2>2 · Hareket presetleri</h2>
+  <p class="hint">Bileşenlerde rastgele easing ya da süre yazılmaz, hepsi bu adlardan gelir. Spring'ler burada <code>linear()</code> ile yaklaşık çiziliyor.</p>
+  <div class="card" id="presets"></div>
+  <p style="margin-top:10px"><button id="playAll">Hepsini oynat</button></p>
+
+  <h2>3 · 20 doku</h2>
+  <p class="hint">Her doku, geldiği paletin gradyanı üzerinde gösteriliyor. Kenar değerleri fotoğraftan okunduğu için yaklaşık.</p>
+  <div class="texgrid" id="textures"></div>
+</div>
+
+<script>
+const EASE={out:"cubic-bezier(0.23, 1, 0.32, 1)",inOut:"cubic-bezier(0.77, 0, 0.175, 1)",drawer:"cubic-bezier(0.32, 0.72, 0, 1)",expo:"cubic-bezier(0.16, 1, 0.3, 1)"};
+const SPRING={snappy:{duration:.3,bounce:.1},smooth:{duration:.5,bounce:.15},gentle:{duration:.8,bounce:.2}};
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const FALLBACK=[["indigo-hour","Indigo hour","hatching",["#1E2A5A","#4A3F8A","#8A6FC0","#D8A0B8","#F6D9C8"]],["kyoto-dusk","Kyoto dusk","digits",["#0F1B3D","#2B4C8C","#7FA0C8","#E8A070","#E8641E"]]];
+let PALS=FALLBACK.map(([slug,name,texture,stops])=>({slug,name,texture,stops}));
+
+/* spring -> CSS linear() (approximation of a damped spring) */
+function springEasing({duration,bounce}){const z=1-bounce,w=2*Math.PI/duration,wd=w*Math.sqrt(1-z*z),n=48,pts=[];
+  for(let i=0;i<=n;i++){const t=duration*i/n;const x=1-Math.exp(-z*w*t)*(Math.cos(wd*t)+(z*w/wd)*Math.sin(wd*t));pts.push((i===n?1:x).toFixed(4))}
+  return `linear(${pts.join(',')})`}
+const grad=s=>`linear-gradient(180deg,${s.map((c,i)=>`${c} ${i*25}%`).join(',')})`;
+const restart=el=>{const c=el.cloneNode(true);el.replaceWith(c);return c};
+
+/* hero 1 */
+function heroText(){const host=document.getElementById('hero-text');
+  const words="Tasarımı bir kere kur, her yerde kullan".split(' ');
+  host.innerHTML=`<div class="h-text"><h3 class="t serif" aria-label="${words.join(' ')}">${words.map((w,i)=>`<span aria-hidden="true"><span class="hero-word" style="animation-delay:${i*70}ms">${w}${i<words.length-1?'&nbsp;':''}</span></span>`).join('')}</h3>
+  <p class="hero-rise" style="--delay:${(words.length-1)*70}ms">Kendi kitin, kendi paletin; her sayfada aynı dil.</p>
+  <div class="cta hero-rise" style="--delay:${(words.length-1)*70+120}ms"><i>Başla</i><i>Demoyu izle</i></div></div>`}
+
+/* hero 2 */
+let texState={pal:1,tex:null};
+function heroTex(){const host=document.getElementById('hero-tex');const p=PALS[texState.pal]||PALS[0];const tex=texState.tex||p.texture;
+  host.innerHTML=`<div class="layer" style="inset:0;z-index:-2;background:${grad(p.stops)}"></div><div class="tex-layer tex-${tex} tex-drift layer"></div>
+  <div class="copy"><h3 class="t serif">${p.name}</h3><div class="hero-rise" style="--delay:200ms;font-size:13px;opacity:.85">doku: ${tex}</div></div>
+  <div class="ctl"><select id="selPal" aria-label="Palet">${PALS.map((x,i)=>`<option value="${i}" ${i===texState.pal?'selected':''}>${x.name}</option>`).join('')}</select>
+  <select id="selTex" aria-label="Doku">${[...new Set(PALS.map(x=>x.texture))].map(t=>`<option ${t===tex?'selected':''}>${t}</option>`).join('')}</select></div>`;
+  host.querySelector('#selPal').onchange=e=>{texState={pal:+e.target.value,tex:null};heroTex()};
+  host.querySelector('#selTex').onchange=e=>{texState.tex=e.target.value;heroTex()};
+  pauseOffscreen(host)}
+
+/* hero 3 */
+let mediaTimer;
+function heroMedia(){const host=document.getElementById('hero-media');clearInterval(mediaTimer);
+  const shots=[PALS[15]||PALS[0],PALS[10]||PALS[1],PALS[4]||PALS[0]].map(p=>grad(p.stops));
+  host.innerHTML=`<span class="lab">proje görselleri buraya</span><div class="copy"><h3 class="t serif">Mekânı göster</h3></div>`;
+  let i=0;const show=()=>{const s=document.createElement('div');s.className='slide';s.style.background=shots[i++%shots.length];host.prepend(s);
+    if(!reduced){s.animate([{opacity:0,transform:'scale(1.04)'},{opacity:1,transform:'scale(1.02)',offset:.08},{opacity:1,transform:'scale(1)'}],{duration:3600,easing:'linear',fill:'forwards'})}
+    const old=[...host.querySelectorAll('.slide')].slice(1);old.forEach(o=>o.animate([{opacity:1},{opacity:0}],{duration:160,easing:EASE.out,fill:'forwards'}).finished.then(()=>o.remove()))};
+  show();mediaTimer=setInterval(show,3000)}
+
+/* hero 4 */
+let demoTimers=[];
+function heroDemo(){const host=document.getElementById('hero-demo');demoTimers.forEach(clearTimeout);demoTimers=[];
+  host.innerHTML=`<div class="h-demo"><div class="palette"><div class="q">⌘K <span id="qtext"></span><span class="caret"></span></div>
+  <div class="row" data-i="0"><span>Fatura oluştur</span><kbd>F</kbd></div><div class="row" data-i="1"><span>Faturaları dışa aktar</span><kbd>E</kbd></div><div class="row" data-i="2"><span>Müşteri ekle</span><kbd>M</kbd></div>
+  <div class="done" id="done">✓ 12 fatura dışa aktarıldı</div></div></div>`;
+  const q=host.querySelector('#qtext'),rows=host.querySelectorAll('.row'),done=host.querySelector('#done');
+  const final=()=>{q.textContent='fatura';rows[1].classList.add('on');done.classList.add('show')};
+  if(reduced){final();return}
+  const STEPS=[[400,()=>q.textContent='f'],[550,()=>q.textContent='fat'],[700,()=>q.textContent='fatura'],[1100,()=>rows[0].classList.add('on')],[1500,()=>{rows[0].classList.remove('on');rows[1].classList.add('on')}],[2100,()=>done.classList.add('show')]];
+  const run=()=>{q.textContent='';rows.forEach(r=>r.classList.remove('on'));done.classList.remove('show');
+    STEPS.forEach(([t,f])=>demoTimers.push(setTimeout(f,t)));demoTimers.push(setTimeout(run,6000))};
+  run()}
+
+function pauseOffscreen(el){if(!('IntersectionObserver' in window))return;new IntersectionObserver(([e])=>el.toggleAttribute('data-paused',!e.isIntersecting)).observe(el)}
+
+/* presets */
+function presets(){const box=document.getElementById('presets');
+  const lanes=[["EASE.out · 240ms","enter / exit",{duration:240,easing:EASE.out}],["EASE.inOut · 350ms","ekranda taşıma",{duration:350,easing:EASE.inOut}],["EASE.drawer · 420ms","çekmece / sheet",{duration:420,easing:EASE.drawer}],
+    ["SPRING.snappy","buton, toggle",{duration:300,easing:springEasing(SPRING.snappy)}],["SPRING.smooth","panel, layout",{duration:500,easing:springEasing(SPRING.smooth)}],["SPRING.gentle","hero öğeleri",{duration:800,easing:springEasing(SPRING.gentle)}]];
+  box.innerHTML=lanes.map(([n,u],i)=>`<div class="lane"><div><code>${n}</code><div class="note">${u}</div></div><div class="track"><div class="dot" id="dot${i}"></div></div></div>`).join('');
+  const play=()=>lanes.forEach(([, ,o],i)=>{const d=document.getElementById('dot'+i),w=d.parentElement.clientWidth-30;d.animate([{transform:'translateX(0)'},{transform:`translateX(${w}px)`}],{...o,fill:'forwards'})});
+  document.getElementById('playAll').onclick=play;setTimeout(play,300)}
+
+/* textures */
+function textures(){const box=document.getElementById('textures');
+  box.innerHTML=PALS.map(p=>`<div class="tex" style="background:${grad(p.stops)}"><div class="tex-layer tex-${p.texture} tex-drift layer"></div><span class="fx">${p.texture}</span><span class="name">${p.name}</span></div>`).join('');
+  box.querySelectorAll('.tex').forEach(pauseOffscreen)}
+
+document.querySelectorAll('[data-replay]').forEach(b=>b.onclick=()=>({text:heroText,tex:heroTex,media:heroMedia,demo:heroDemo})[b.dataset.replay]());
+
+async function init(){
+  try{const r=await fetch('../../ui-build/palettes/user/gradients.json');if(r.ok){PALS=(await r.json()).palettes}}catch(e){}
+  heroText();heroTex();heroMedia();heroDemo();presets();textures();
+  if(!document.styleSheets[0]?.cssRules?.length){document.querySelector('.sub').insertAdjacentHTML('afterend','<p class="hint" style="color:#b4173d">hero-motion.css yüklenemedi: sayfayı <code>node scripts/serve.mjs</code> ile http üzerinden aç.</p>')}
+}
+init();
+</script>
+</body>
+</html>

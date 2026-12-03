@@ -1,0 +1,11 @@
+{
+  "name": "ui-craft",
+  "owner": { "name": "ui-craft" },
+  "plugins": [
+    {
+      "name": "ui-craft",
+      "source": "./",
+      "description": "React + Tailwind UI skills on a personal component kit: build, motion, review, style extraction."
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+/*
+ * Optional theme layer. Import after tokens.css:
+ *   @import "./styles/tokens.css";
+ *   @import "./styles/themes.css";
+ * Then set attributes on <html> (lib/theme.ts does this for you):
+ *   data-accent="ink|blue|green|terracotta|violet"
+ *   data-font="editorial|classic|grotesk|soft"
+ *   data-radius="sharp|default|round"
+ *   data-canvas="warm|paper|cool"
+ * Font faces are declared here but files only download when a pair is used.
+ */
+@import "@fontsource-variable/newsreader";
+@import "@fontsource-variable/fraunces";
+@import "@fontsource-variable/space-grotesk";
+@import "@fontsource-variable/dm-sans";
+
+/* ---------- Accent: recolors the primary action, focus ring and selection ---------- */
+:root[data-accent="blue"] {
+  --primary: #1f5f9e;
+  --primary-hover: #174a7c;
+  --primary-fg: #ffffff;
+  --ring: rgb(31 95 158 / 0.22);
+}
+:root[data-accent="green"] {
+  --primary: #2f6b3a;
+  --primary-hover: #24552d;
+  --primary-fg: #ffffff;
+  --ring: rgb(47 107 58 / 0.22);
+}
+:root[data-accent="terracotta"] {
+  --primary: #b04f27;
+  --primary-hover: #8f3f1e;
+  --primary-fg: #ffffff;
+  --ring: rgb(176 79 39 / 0.22);
+}
+:root[data-accent="violet"] {
+  --primary: #5646b0;
+  --primary-hover: #453792;
+  --primary-fg: #ffffff;
+  --ring: rgb(86 70 176 / 0.22);
+}
+
+:root[data-theme="dark"][data-accent="blue"] {
+  --primary: #8cc4ea;
+  --primary-hover: #a9d3f0;
+  --primary-fg: #0f1a22;
+  --ring: rgb(140 196 234 / 0.25);
+}
+:root[data-theme="dark"][data-accent="green"] {
+  --primary: #9fcb9a;
+  --primary-hover: #b6d8b2;
+  --primary-fg: #122013;
+  --ring: rgb(159 203 154 / 0.25);
+}
+:root[data-theme="dark"][data-accent="terracotta"] {
+  --primary: #eaa17f;
+  --primary-hover: #f0b79c;
+  --primary-fg: #2a140b;
+  --ring: rgb(234 161 127 / 0.25);
+}
+:root[data-theme="dark"][data-accent="violet"] {
+  --primary: #b3a8f0;
+  --primary-hover: #c6bdf4;
+  --primary-fg: #1b1636;
+  --ring: rgb(179 168 240 / 0.25);
+}
+
+/* ---------- Font pairs: body (--font-body) + display (--font-display) ---------- */
+:root[data-font="classic"] {
+  --font-body: "Geist Variable", "Helvetica Neue", sans-serif;
+  --font-display: "Newsreader Variable", "Newsreader", Georgia, serif;
+}
+:root[data-font="grotesk"] {
+  --font-body: "Geist Variable", "Helvetica Neue", sans-serif;
+  --font-display: "Space Grotesk Variable", "Space Grotesk", sans-serif;
+}
+:root[data-font="soft"] {
+  --font-body: "DM Sans Variable", "DM Sans", sans-serif;
+  --font-display: "Fraunces Variable", "Fraunces", Georgia, serif;
+}
+
+/* ---------- Radius: Tailwind's rounded-* utilities read these ---------- */
+:root[data-radius="sharp"] {
+  --radius-sm: 1px;
+  --radius-md: 2px;
+  --radius-lg: 3px;
+  --radius-xl: 4px;
+  --radius-2xl: 6px;
+}
+:root[data-radius="round"] {
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 0.875rem;
+  --radius-xl: 1.25rem;
+  --radius-2xl: 1.75rem;
+}
+
+/* ---------- Canvas tone ---------- */
+:root[data-canvas="paper"] {
+  --canvas: #ffffff;
+  --canvas-subtle: #f6f6f6;
+  --surface: #ffffff;
+  --surface-muted: #fafafa;
+  --surface-hover: #f2f2f2;
+  --line: #e8e8e8;
+  --line-strong: #d6d6d6;
+  --fg-muted: #737373;
+  --fg-subtle: #a3a3a3;
+}
+:root[data-canvas="cool"] {
+  --canvas: #f8f9fb;
+  --canvas-subtle: #f1f3f6;
+  --surface: #ffffff;
+  --surface-muted: #f9fafb;
+  --surface-hover: #eef1f5;
+  --line: #e4e7ec;
+  --line-strong: #d0d5dd;
+  --fg-body: #2c3340;
+  --fg-muted: #6b7280;
+  --fg-subtle: #9ca3af;
+}
+:root[data-theme="dark"][data-canvas="paper"] {
+  --canvas: #141414;
+  --canvas-subtle: #1a1a1a;
+  --surface: #1c1c1c;
+  --surface-muted: #212121;
+  --surface-hover: #262626;
+  --line: #2b2b2b;
+  --line-strong: #383838;
+  --fg-muted: #8f8f8f;
+  --fg-subtle: #5f5f5f;
+}
+:root[data-theme="dark"][data-canvas="cool"] {
+  --canvas: #12151b;
+  --canvas-subtle: #171b22;
+  --surface: #1a1e26;
+  --surface-muted: #1f242d;
+  --surface-hover: #252b35;
+  --line: #2a303b;
+  --line-strong: #363d4a;
+  --fg-body: #d2d6de;
+  --fg-muted: #8a92a0;
+  --fg-subtle: #5d6573;
+}

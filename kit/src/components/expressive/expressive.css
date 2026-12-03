@@ -1,0 +1,40 @@
+/* Keyframes for the expressive set. Imported by the components that use them. */
+
+@keyframes xp-drift-a {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  33% { transform: translate3d(18%, -12%, 0) scale(1.15); }
+  66% { transform: translate3d(-10%, 14%, 0) scale(0.92); }
+}
+@keyframes xp-drift-b {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1.05); }
+  50% { transform: translate3d(-22%, 10%, 0) scale(0.9); }
+}
+@keyframes xp-drift-c {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(0.95); }
+  40% { transform: translate3d(14%, 16%, 0) scale(1.12); }
+  80% { transform: translate3d(-8%, -10%, 0) scale(1); }
+}
+@keyframes xp-gradient-pan {
+  from { background-position: 0% 50%; }
+  to { background-position: 200% 50%; }
+}
+@keyframes xp-gradient-yoyo {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+@keyframes xp-letter-in {
+  from { transform: translateY(100%); opacity: 0; }
+}
+@keyframes xp-spin {
+  to { transform: rotate(360deg); }
+}
+@keyframes xp-blur-in {
+  from { opacity: 0; filter: blur(var(--xp-blur, 10px)); transform: translateY(0.35em) scale(0.97); }
+  to { opacity: 1; filter: blur(0); transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [class*="xp-"], [style*="xp-"] {
+    animation: none !important;
+  }
+}

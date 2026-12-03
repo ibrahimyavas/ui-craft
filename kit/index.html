@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23111'/><text x='16' y='22' font-family='Georgia,serif' font-size='18' fill='%23fff' text-anchor='middle'>K</text></svg>" />
+    <title>Kit — personal UI library</title>
+    <script>
+      // Mirrors THEME_BOOT_SCRIPT in src/lib/theme.ts: restore the saved theme before first paint.
+      try {
+        var d = document,
+          r = d.documentElement,
+          s = JSON.parse(localStorage.getItem("kit-theme-settings") || "{}"),
+          m = s.mode || "system";
+        r.dataset.theme = m === "system" ? (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light") : m;
+        var c = localStorage.getItem("kit-theme-css");
+        if (c) {
+          var t = d.createElement("style");
+          t.id = "kit-theme";
+          t.textContent = c;
+          d.head.appendChild(t);
+        }
+        var f = localStorage.getItem("kit-theme-fonts");
+        if (f) {
+          var l = d.createElement("link");
+          l.rel = "stylesheet";
+          l.href = f;
+          d.head.appendChild(l);
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

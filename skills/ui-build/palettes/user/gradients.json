@@ -1,0 +1,26 @@
+{
+  "source": "User's gradient palette sheet (20 gradients, 5 stops at 0/25/50/75/100%). Hex values were read from photos and are approximate until the user confirms exact codes.",
+  "approximate": true,
+  "palettes": [
+    { "slug": "indigo-hour",    "name": "Indigo hour",    "texture": "hatching",      "stops": ["#1E2A5A", "#4A3F8A", "#8A6FC0", "#D8A0B8", "#F6D9C8"] },
+    { "slug": "cedar-smoke",    "name": "Cedar smoke",    "texture": "flow-lines",    "stops": ["#1E1A17", "#4A3E33", "#7D6E5E", "#B3A595", "#E3DCD2"] },
+    { "slug": "moon-haze",      "name": "Moon haze",      "texture": "film-grain",    "stops": ["#3C4350", "#8A8E96", "#E6E1D6", "#7A8296", "#1E2433"] },
+    { "slug": "kyoto-dusk",     "name": "Kyoto dusk",     "texture": "digits",        "stops": ["#0F1B3D", "#2B4C8C", "#7FA0C8", "#E8A070", "#E8641E"] },
+    { "slug": "harbor-dawn",    "name": "Harbor dawn",    "texture": "ring-halftone", "stops": ["#14213D", "#2F4A6E", "#6E7E9A", "#C49AA0", "#E8B8B0"] },
+    { "slug": "moss-light",     "name": "Moss light",     "texture": "engraving",     "stops": ["#EEF0DE", "#A8B898", "#5E7A5A", "#2C4030", "#0C1810"] },
+    { "slug": "yuzu-grove",     "name": "Yuzu grove",     "texture": "triangle-dots", "stops": ["#F4EEC0", "#E2D27A", "#B8B45A", "#5E7A3A", "#2A3E22"] },
+    { "slug": "aurora-field",   "name": "Aurora field",   "texture": "led-matrix",    "stops": ["#8AB4E8", "#9CD49C", "#5A9C5A", "#2A5A32", "#0A1A10"] },
+    { "slug": "sage-horizon",   "name": "Sage horizon",   "texture": "hex-dots",      "stops": ["#0E1B3A", "#3A5A8C", "#8AB4D8", "#C8DCA8", "#6E9A6A"] },
+    { "slug": "kelp-forest",    "name": "Kelp forest",    "texture": "fluted-glass",  "stops": ["#0A1E18", "#1E3A2C", "#4A6A3E", "#9A9A5A", "#E0D8A8"] },
+    { "slug": "low-tide",       "name": "Low tide",       "texture": "wave-lines",    "stops": ["#D8E8DE", "#8CC0B8", "#3E8C8C", "#1E5A62", "#0E2A34"] },
+    { "slug": "fuji-morning",   "name": "Fuji morning",   "texture": "contour-bands", "stops": ["#F8E8E0", "#E8B8A8", "#C8B8C8", "#8A8AB0", "#2E3A6A"] },
+    { "slug": "snow-country",   "name": "Snow country",   "texture": "ascii",         "stops": ["#EEF0F2", "#C8CDD4", "#9AA0AA", "#5E6470", "#2A2E36"] },
+    { "slug": "lantern-dusk",   "name": "Lantern dusk",   "texture": "braille",       "stops": ["#1E2A4A", "#5A5A7A", "#B8A8B8", "#F0D8A8", "#6A7EA0"] },
+    { "slug": "tottori-dunes",  "name": "Tottori dunes",  "texture": "mezzotint",     "stops": ["#1A2A4A", "#4A6A9A", "#C8C0B0", "#D8B078", "#A8783A"] },
+    { "slug": "autumn-ridge",   "name": "Autumn ridge",   "texture": "diamond-dots",  "stops": ["#2A1810", "#6A3220", "#B8603A", "#E0A070", "#F0D0A0"] },
+    { "slug": "persimmon-haze", "name": "Persimmon haze", "texture": "bayer-dither",  "stops": ["#E8E4E2", "#F0C8B8", "#F0A080", "#E87850", "#C8401E"] },
+    { "slug": "plum-ember",     "name": "Plum ember",     "texture": "pixel-dither",  "stops": ["#3A1020", "#A83A28", "#E08A50", "#8AC8C8", "#DCE4EC"] },
+    { "slug": "shrine-gate",    "name": "Shrine gate",    "texture": "crt-scanlines", "stops": ["#14101E", "#4A1820", "#A8281E", "#E85A3A", "#F0E0D0"] },
+    { "slug": "red-horizon",    "name": "Red horizon",    "texture": "halftone",      "stops": ["#0A0808", "#6A1010", "#E02828", "#F0A0B0", "#F8E8EC"] }
+  ]
+}

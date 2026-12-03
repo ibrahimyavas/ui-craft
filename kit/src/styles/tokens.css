@@ -1,0 +1,303 @@
+/*
+ * Kit design tokens.
+ * Import after Tailwind in your entry stylesheet:
+ *   @import "tailwindcss";
+ *   @import "./tokens.css";
+ */
+@import "@fontsource-variable/geist";
+@import "@fontsource-variable/geist-mono";
+@import "@fontsource/instrument-serif";
+@import "@fontsource/instrument-serif/400-italic.css";
+
+/* `dark:` utilities follow the data-theme attribute, not the OS setting. */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* ---------- Raw tokens: light ---------- */
+:root {
+  color-scheme: light;
+
+  --canvas: #fbfbfa;
+  --canvas-subtle: #f7f6f3;
+  --surface: #ffffff;
+  --surface-muted: #f9f9f8;
+  --surface-hover: #f4f3f0;
+
+  --fg: #111111;
+  --fg-body: #2f3437;
+  --fg-muted: #787774;
+  --fg-subtle: #a5a39d;
+
+  --line: #eaeaea;
+  --line-strong: #d9d8d4;
+
+  --primary: #111111;
+  --primary-hover: #333333;
+  --primary-fg: #ffffff;
+
+  /* A dark surface that stays dark in both themes (old "slate-900" cards). */
+  --inverse: #18181a;
+  --inverse-hover: #2a2a2d;
+  --inverse-fg: #fafaf9;
+
+  --tint-red: #fdebec;
+  --ink-red: #9f2f2d;
+  --tint-blue: #e1f3fe;
+  --ink-blue: #1f6c9f;
+  --tint-green: #edf3ec;
+  --ink-green: #346538;
+  --tint-yellow: #fbf3db;
+  --ink-yellow: #956400;
+  --tint-violet: #f0ecfd;
+  --ink-violet: #5b3fb8;
+
+  /* Chart series: validated categorical order (CVD-safe adjacent pairs).
+     Single-series charts use --chart-ink instead. */
+  /* Type: body, display (headlines) and code. themes.css can swap these. */
+  --font-body: "Geist Variable", "SF Pro Display", "Helvetica Neue", "Switzer", sans-serif;
+  --font-display: "Instrument Serif", "Newsreader", "Lyon Text", Georgia, serif;
+  --font-code: "Geist Mono Variable", "SF Mono", "JetBrains Mono", ui-monospace, monospace;
+
+  --chart-ink: #2f3437;
+  --chart-1: #2a78d6;
+  --chart-2: #eb6834;
+  --chart-3: #1baf7a;
+  --chart-4: #eda100;
+  --chart-5: #e87ba4;
+
+  --ring: rgb(17 17 17 / 0.16);
+  --overlay: rgb(25 25 24 / 0.28);
+  --shadow-soft: 0 2px 8px rgb(0 0 0 / 0.04);
+  --shadow-overlay: 0 12px 32px -8px rgb(0 0 0 / 0.045), 0 2px 6px rgb(0 0 0 / 0.03);
+}
+
+/* ---------- Raw tokens: warm dark ---------- */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --canvas: #191918;
+  --canvas-subtle: #1e1e1c;
+  --surface: #202020;
+  --surface-muted: #252524;
+  --surface-hover: #2a2a28;
+
+  --fg: #edebe6;
+  --fg-body: #d4d2cc;
+  --fg-muted: #8f8d86;
+  --fg-subtle: #64625d;
+
+  --line: #2e2d2b;
+  --line-strong: #3b3a37;
+
+  --primary: #edebe6;
+  --primary-hover: #d4d2cc;
+  --primary-fg: #141413;
+
+  --inverse: #2c2c2a;
+  --inverse-hover: #383835;
+  --inverse-fg: #f5f4f1;
+
+  --tint-red: #3a2324;
+  --ink-red: #f2a7a4;
+  --tint-blue: #1c2e3a;
+  --ink-blue: #8cc4ea;
+  --tint-green: #213020;
+  --ink-green: #9fcb9a;
+  --tint-yellow: #362d1c;
+  --ink-yellow: #e3be6e;
+  --tint-violet: #2a2340;
+  --ink-violet: #c2b5f5;
+
+  --chart-ink: #d4d2cc;
+  --chart-1: #3987e5;
+  --chart-2: #d95926;
+  --chart-3: #199e70;
+  --chart-4: #c98500;
+  --chart-5: #d55181;
+
+  --ring: rgb(237 235 230 / 0.2);
+  --overlay: rgb(0 0 0 / 0.5);
+  --shadow-soft: 0 2px 8px rgb(0 0 0 / 0.2);
+  --shadow-overlay: 0 12px 32px -8px rgb(0 0 0 / 0.4), 0 0 0 1px rgb(255 255 255 / 0.02);
+}
+
+/* ---------- Tailwind mapping ---------- */
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-canvas-subtle: var(--canvas-subtle);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-surface-hover: var(--surface-hover);
+
+  --color-fg: var(--fg);
+  --color-fg-body: var(--fg-body);
+  --color-fg-muted: var(--fg-muted);
+  --color-fg-subtle: var(--fg-subtle);
+
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-fg: var(--primary-fg);
+  --color-inverse: var(--inverse);
+  --color-inverse-hover: var(--inverse-hover);
+  --color-inverse-fg: var(--inverse-fg);
+
+  --color-tint-red: var(--tint-red);
+  --color-ink-red: var(--ink-red);
+  --color-tint-blue: var(--tint-blue);
+  --color-ink-blue: var(--ink-blue);
+  --color-tint-green: var(--tint-green);
+  --color-ink-green: var(--ink-green);
+  --color-tint-yellow: var(--tint-yellow);
+  --color-ink-yellow: var(--ink-yellow);
+  --color-tint-violet: var(--tint-violet);
+  --color-ink-violet: var(--ink-violet);
+
+  --color-chart-ink: var(--chart-ink);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --color-ring: var(--ring);
+  --color-overlay: var(--overlay);
+
+  --shadow-soft: var(--shadow-soft);
+  --shadow-overlay: var(--shadow-overlay);
+
+  --font-sans: var(--font-body);
+  --font-serif: var(--font-display);
+  --font-mono: var(--font-code);
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --animate-fade-in: kit-fade-in 180ms var(--ease-out-expo);
+  --animate-fade-out: kit-fade-out 120ms ease-in;
+  --animate-pop-in: kit-pop-in 220ms var(--ease-out-expo);
+  --animate-pop-out: kit-pop-out 120ms ease-in;
+  --animate-slide-in-right: kit-slide-in-right 320ms var(--ease-out-expo);
+  --animate-slide-out-right: kit-slide-out-right 180ms ease-in;
+  --animate-slide-in-left: kit-slide-in-left 320ms var(--ease-out-expo);
+  --animate-slide-out-left: kit-slide-out-left 180ms ease-in;
+  --animate-shimmer: kit-shimmer 1.6s ease-in-out infinite;
+  --animate-slide-up: kit-slide-up 400ms var(--ease-out-expo) both;
+  --animate-scale-in: kit-pop-in 300ms var(--ease-out-expo) both;
+  --animate-pulse-subtle: kit-shimmer 3s ease-in-out infinite;
+  --animate-spin-slow: spin 6s linear infinite;
+  --animate-indeterminate: kit-indeterminate 1.4s var(--ease-out-expo) infinite;
+  --animate-accordion-down: kit-accordion-down 260ms var(--ease-out-expo);
+  --animate-accordion-up: kit-accordion-up 200ms ease-in;
+
+  @keyframes kit-fade-in {
+    from { opacity: 0; }
+  }
+  @keyframes kit-fade-out {
+    to { opacity: 0; }
+  }
+  @keyframes kit-pop-in {
+    from { opacity: 0; transform: translateY(4px) scale(0.98); }
+  }
+  @keyframes kit-pop-out {
+    to { opacity: 0; transform: scale(0.98); }
+  }
+  @keyframes kit-slide-in-right {
+    from { transform: translateX(100%); }
+  }
+  @keyframes kit-slide-out-right {
+    to { transform: translateX(100%); }
+  }
+  @keyframes kit-slide-in-left {
+    from { transform: translateX(-100%); }
+  }
+  @keyframes kit-slide-out-left {
+    to { transform: translateX(-100%); }
+  }
+  @keyframes kit-shimmer {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.45; }
+  }
+  @keyframes kit-slide-up {
+    from { opacity: 0; transform: translateY(12px); }
+  }
+  @keyframes kit-indeterminate {
+    from { transform: translateX(-100%) scaleX(0.4); }
+    to { transform: translateX(100%) scaleX(0.4); }
+  }
+  /* Height animation is the one exception to transform/opacity-only:
+     Radix exposes the measured height, and accordions need it. */
+  @keyframes kit-accordion-down {
+    from { height: 0; opacity: 0; }
+    to { height: var(--radix-accordion-content-height); opacity: 1; }
+  }
+  @keyframes kit-accordion-up {
+    from { height: var(--radix-accordion-content-height); opacity: 1; }
+    to { height: 0; opacity: 0; }
+  }
+}
+
+/* ---------- Base ---------- */
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    background: var(--canvas);
+    color: var(--fg-body);
+    font-family: var(--font-body);
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4 {
+    color: var(--fg);
+  }
+
+  ::selection {
+    background: var(--tint-yellow);
+    color: var(--fg);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+
+  code, kbd, samp, pre {
+    font-family: var(--font-code);
+  }
+}
+
+/* ---------- Scroll reveal (pairs with hooks/use-reveal.ts) ---------- */
+@layer components {
+  [data-reveal] {
+    opacity: 0;
+    transform: translateY(12px);
+    transition:
+      opacity 600ms var(--ease-out-expo),
+      transform 600ms var(--ease-out-expo);
+    transition-delay: calc(var(--index, 0) * 80ms);
+  }
+
+  [data-reveal][data-revealed] {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+    transition-delay: 0ms !important;
+  }
+
+  [data-reveal] {
+    opacity: 1;
+    transform: none;
+  }
+}

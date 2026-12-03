@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ui-craft Kararlar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,400;9..144,600&family=DM+Sans:wght@400;500;700&family=Manrope:wght@400;500;700&family=JetBrains+Mono:wght@400;500&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f6f4;--surface:#ffffff;--fg:#17171a;--muted:#6b6b72;--line:rgba(20,20,30,.10);
+  --accent:#2f5bea;--shadow:0 1px 2px rgba(0,0,0,.05),0 4px 16px rgba(0,0,0,.05);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0e0e10;--surface:#17171b;--fg:#ececef;--muted:#9a9aa3;--line:rgba(255,255,255,.09);--accent:#7c9bff;--shadow:0 1px 2px rgba(0,0,0,.4)}}
+:root[data-theme="dark"]{--bg:#0e0e10;--surface:#17171b;--fg:#ececef;--muted:#9a9aa3;--line:rgba(255,255,255,.09);--accent:#7c9bff;--shadow:0 1px 2px rgba(0,0,0,.4)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Geist,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1240px;margin:0 auto;padding:32px 16px 120px}
+header.top{display:flex;gap:16px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;margin-bottom:8px}
+h1{font-size:28px;letter-spacing:-.02em;margin:0;font-weight:600}
+.sub{color:var(--muted);margin:6px 0 0;max-width:68ch}
+h2{font-size:20px;letter-spacing:-.01em;margin:56px 0 4px;font-weight:600;display:flex;gap:10px;align-items:baseline}
+h2 .n{font-family:'Geist Mono',monospace;font-size:13px;color:var(--muted);font-weight:400}
+.hint{color:var(--muted);font-size:14px;margin:0 0 18px;max-width:72ch}
+button,.chip{font:inherit;cursor:pointer}
+.seg{display:inline-flex;background:var(--surface);border-radius:10px;padding:3px;box-shadow:var(--shadow)}
+.seg button{border:0;background:transparent;color:var(--muted);padding:6px 12px;border-radius:7px;font-size:13px}
+.seg button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.card{background:var(--surface);border-radius:14px;box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;outline:2px solid transparent;transition:outline-color .15s}
+.card.on{outline-color:var(--accent)}
+.card.def{outline-color:var(--accent);outline-width:3px}
+.strip{height:84px;position:relative}
+.strip .tex{position:absolute;inset:0;opacity:.55;mix-blend-mode:overlay}
+.strip .lab{position:absolute;left:12px;bottom:10px;color:#fff;font-weight:600;font-size:17px;letter-spacing:-.01em;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+.strip .fx{position:absolute;right:10px;top:10px;font:11px 'Geist Mono',monospace;color:#fff;background:rgba(0,0,0,.28);padding:2px 7px;border-radius:999px;backdrop-filter:blur(4px)}
+.hexes{display:flex}
+.hexes button{flex:1;border:0;height:30px;font:10px 'Geist Mono',monospace;padding:0}
+.duo{display:grid;grid-template-columns:1fr 1fr}
+.ui{padding:14px;display:flex;flex-direction:column;gap:10px;background:var(--t-bg);color:var(--t-fg)}
+.ui .row{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.ui .b1{background:var(--t-pri);color:var(--t-pri-fg);border:0;border-radius:var(--r,8px);padding:6px 10px;font-size:12px;font-weight:500}
+.ui .b2{background:transparent;color:var(--t-fg);border:1px solid var(--t-border);border-radius:var(--r,8px);padding:5px 9px;font-size:12px}
+.ui .in{border:1px solid var(--t-border);background:var(--t-surface);border-radius:var(--r,8px);padding:5px 8px;font-size:12px;color:var(--t-muted)}
+.ui .kpi{font-size:20px;font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.ui .cap{font-size:11px;color:var(--t-muted)}
+.ui .bars{display:flex;align-items:flex-end;gap:4px;height:38px}
+.ui .bars span{flex:1;border-radius:3px 3px 0 0}
+.ui .badge{font-size:10px;padding:1px 6px;border-radius:999px;background:color-mix(in srgb,var(--t-pri) 16%,transparent);color:var(--t-fg)}
+.ctl{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--line);align-items:center;justify-content:space-between;font-size:13px}
+.ctl label{display:flex;gap:6px;align-items:center;cursor:pointer}
+.ctl input{accent-color:var(--accent)}
+.contrast{font:11px 'Geist Mono',monospace;color:var(--muted)}
+/* fonts */
+.fcard{padding:20px;gap:10px}
+.fcard .h{font-size:30px;line-height:1.1;letter-spacing:-.02em}
+.fcard p{margin:0;color:var(--muted);font-size:14px;max-width:60ch}
+.fcard .num{font-variant-numeric:tabular-nums;font-size:13px;display:flex;gap:16px}
+.fcard .meta{font:11px 'Geist Mono',monospace;color:var(--muted)}
+/* radius */
+.rcard{padding:18px;gap:12px}
+.rcard .demo{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.rcard .bx{background:var(--fg);color:var(--bg);padding:8px 14px;font-size:13px}
+.rcard .ip{border:1px solid var(--line);padding:7px 10px;font-size:13px;color:var(--muted);flex:1;min-width:120px}
+.rcard .cd{border:1px solid var(--line);padding:14px;height:64px;width:100%}
+/* dashboards */
+.dash{aspect-ratio:16/10;background:var(--t-bg);display:grid;gap:6px;padding:8px;color:var(--t-fg)}
+.dash .p{background:var(--t-surface);border:1px solid var(--t-border);border-radius:calc(var(--r,8px)*.6)}
+.dash .acc{background:var(--t-pri)}
+.dash .ln{height:5px;border-radius:3px;background:var(--t-border);margin:6px}
+.dcard .meta{padding:12px 14px 0;font-size:14px;font-weight:600}
+.dcard .d{padding:2px 14px 12px;font-size:13px;color:var(--muted)}
+.bar{position:fixed;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:10px 16px}
+.bar .in{max-width:1240px;margin:0 auto;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.bar code{font:12px 'Geist Mono',monospace;color:var(--muted);white-space:normal}
+.bar button{border:0;background:var(--fg);color:var(--bg);padding:8px 14px;border-radius:9px;font-size:13px;font-weight:500}
+.bar button:active,.seg button:active{transform:scale(.97)}
+.note{font-size:12px;color:var(--muted)}
+@media (max-width:520px){.duo{grid-template-columns:1fr}h1{font-size:24px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>ui-craft · karar önizlemesi</h1>
+      <p class="sub">Her bölümde seçimini yap: paletlerde "dahil" ve tek bir "varsayılan", fontta bir çift, köşede bir skala, dashboard'da istediğin düzenler. Alttaki çubuk seçimlerini özetler; "Kopyala" ile bana yapıştırabilirsin.</p>
+    </div>
+    <div class="seg" role="group" aria-label="Sayfa teması">
+      <button data-th="auto" aria-pressed="true">Otomatik</button><button data-th="light" aria-pressed="false">Açık</button><button data-th="dark" aria-pressed="false">Koyu</button>
+    </div>
+  </header>
+
+  <h2>Renk paletleri <span class="n">01</span></h2>
+  <p class="hint">Gradyan durakları UI token'larına otomatik çevrildi: zemin, metin, birincil (en doygun ve kontrastı yeterli durak), kenarlık, grafik serisi. Her kartta solda açık, sağda koyu tema var. Dokular CSS yaklaşımıdır. <b>Senin paletlerindeki hex'ler görselden okunan yaklaşık değerler</b>; kesin kodları gönderirsen düzeltirim.</p>
+  <div class="seg" role="group" aria-label="Palet grubu" id="pgTabs" style="margin-bottom:16px">
+    <button data-g="all" aria-pressed="true">Hepsi</button><button data-g="user" aria-pressed="false">Senin (20)</button><button data-g="mine" aria-pressed="false">Önerilerim (5)</button>
+  </div>
+  <div class="grid" id="palettes"></div>
+
+  <h2>Font eşleşmeleri <span class="n">02</span></h2>
+  <p class="hint">Başlık + gövde (+ rakam/mono) çiftleri. Seçili varsayılan paletin birincil rengiyle gösterilir.</p>
+  <div class="grid" id="fonts"></div>
+
+  <h2>Köşe yumuşatma <span class="n">03</span></h2>
+  <p class="hint">Skala: buton / input / kart. Seçim tüm önizlemelere anında uygulanır.</p>
+  <div class="grid" id="radii"></div>
+
+  <h2>Dashboard düzenleri <span class="n">04</span></h2>
+  <p class="hint">Plugin'e girecek düzenleri işaretle (birden fazla olabilir). Varsayılan palet ve köşe ile çizilir.</p>
+  <div class="grid" id="dashes"></div>
+</div>
+
+<div class="bar"><div class="in"><code id="summary"></code><button id="copy">Kopyala</button></div></div>
+
+<script>
+/* ---------- data ---------- */
+const USER=[
+ ["Indigo hour","hatching",["#1E2A5A","#4A3F8A","#8A6FC0","#D8A0B8","#F6D9C8"]],
+ ["Cedar smoke","flow lines",["#1E1A17","#4A3E33","#7D6E5E","#B3A595","#E3DCD2"]],
+ ["Moon haze","film grain",["#3C4350","#8A8E96","#E6E1D6","#7A8296","#1E2433"]],
+ ["Kyoto dusk","digits",["#0F1B3D","#2B4C8C","#7FA0C8","#E8A070","#E8641E"]],
+ ["Harbor dawn","ring halftone",["#14213D","#2F4A6E","#6E7E9A","#C49AA0","#E8B8B0"]],
+ ["Moss light","engraving",["#EEF0DE","#A8B898","#5E7A5A","#2C4030","#0C1810"]],
+ ["Yuzu grove","triangle dots",["#F4EEC0","#E2D27A","#B8B45A","#5E7A3A","#2A3E22"]],
+ ["Aurora field","LED matrix",["#8AB4E8","#9CD49C","#5A9C5A","#2A5A32","#0A1A10"]],
+ ["Sage horizon","hex dots",["#0E1B3A","#3A5A8C","#8AB4D8","#C8DCA8","#6E9A6A"]],
+ ["Kelp forest","fluted glass",["#0A1E18","#1E3A2C","#4A6A3E","#9A9A5A","#E0D8A8"]],
+ ["Low tide","wave lines",["#D8E8DE","#8CC0B8","#3E8C8C","#1E5A62","#0E2A34"]],
+ ["Fuji morning","contour bands",["#F8E8E0","#E8B8A8","#C8B8C8","#8A8AB0","#2E3A6A"]],
+ ["Snow country","ascii",["#EEF0F2","#C8CDD4","#9AA0AA","#5E6470","#2A2E36"]],
+ ["Lantern dusk","braille",["#1E2A4A","#5A5A7A","#B8A8B8","#F0D8A8","#6A7EA0"]],
+ ["Tottori dunes","mezzotint",["#1A2A4A","#4A6A9A","#C8C0B0","#D8B078","#A8783A"]],
+ ["Autumn ridge","diamond dots",["#2A1810","#6A3220","#B8603A","#E0A070","#F0D0A0"]],
+ ["Persimmon haze","Bayer dither",["#E8E4E2","#F0C8B8","#F0A080","#E87850","#C8401E"]],
+ ["Plum ember","pixel dither",["#3A1020","#A83A28","#E08A50","#8AC8C8","#DCE4EC"]],
+ ["Shrine gate","CRT scanlines",["#14101E","#4A1820","#A8281E","#E85A3A","#F0E0D0"]],
+ ["Red horizon","halftone",["#0A0808","#6A1010","#E02828","#F0A0B0","#F8E8EC"]],
+];
+const MINE=[
+ ["Graphite","film grain",["#0B0D10","#2A2F36","#3B6EF5","#C9CDD4","#F7F7F8"],"Nötr SaaS; tek mavi vurgu"],
+ ["Ink & paper","engraving",["#141210","#3D3A35","#C2410C","#E6E0D4","#FAF8F3"],"Editoryal; kâğıt zemin, kiremit vurgu"],
+ ["Terminal","CRT scanlines",["#07110C","#123524","#1F9D5C","#9BE7B8","#E9FBF0"],"Teknik/dev araçları; yeşil terminal"],
+ ["Ocean slate","hex dots",["#0B1626","#1D3557","#2F7FB8","#A8DADC","#F1FAEE"],"Dashboard; sakin mavi-yeşil, grafik dostu"],
+ ["Clay","Bayer dither",["#2B1D16","#7A4A33","#C46A3C","#EBCFB6","#FBF4EC"],"Sıcak ve samimi; toprak tonları"],
+];
+const FONTS=[
+ ["Geist","Geist","Geist Mono","SaaS / ürün arayüzü","Net, nötr ve modern; dashboard'larda da rahat."],
+ ["Instrument Serif","Inter","Geist Mono","Editoryal","İnce serif başlık, sade gövde; blog ve portföy."],
+ ["Space Grotesk","Space Grotesk","IBM Plex Mono","Teknik","Geometrik ve hafif tuhaf; dev araçları, veri."],
+ ["Fraunces","DM Sans","DM Sans","Sıcak","Yumuşak serif başlık, yuvarlak gövde; tüketici ürünleri."],
+ ["Manrope","Manrope","JetBrains Mono","Yoğun veri","Dar ve okunaklı; tablolar ve KPI'lar."],
+ ["Bricolage Grotesque","Figtree","Geist Mono","Oyunbaz","Karakterli başlık, dostça gövde; pazarlama sayfaları."],
+];
+const RADII=[["Keskin","0",0],["Hafif","4px",4],["Dengeli","8px",8],["Yumuşak","12px",12],["Çok yumuşak","16px + pill buton",16]];
+const DASH=[
+ ["Sidebar + topbar","Klasik yönetim paneli; çok sayfalı uygulamalar.","side"],
+ ["Sadece topbar","Az sayfalı, geniş içerik; analitik özetleri.","top"],
+ ["Bento KPI grid","Farklı boyutta kartlar; yönetici özeti, landing içi demo.","bento"],
+ ["Yoğun tablo","Filtre çubuğu + büyük tablo; operasyon/CRM ekranları.","table"],
+];
+
+/* ---------- color utils ---------- */
+const hx=h=>{h=h.replace('#','');return[0,2,4].map(i=>parseInt(h.slice(i,i+2),16))};
+const toHex=a=>'#'+a.map(v=>Math.round(Math.max(0,Math.min(255,v))).toString(16).padStart(2,'0')).join('');
+const mix=(a,b,t)=>{const x=hx(a),y=hx(b);return toHex(x.map((v,i)=>v+(y[i]-v)*t))};
+const lum=h=>{const c=hx(h).map(v=>{v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)});return .2126*c[0]+.7152*c[1]+.0722*c[2]};
+const cr=(a,b)=>{const x=lum(a),y=lum(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05)};
+/* chroma, not HSL saturation (HSL ranks pale pastels as saturated); same rule as scripts/palette-to-theme.mjs */
+const sat=h=>{const [r,g,b]=hx(h).map(v=>v/255);return Math.max(r,g,b)-Math.min(r,g,b)};
+function theme(stops,mode){
+  const s=[...stops].sort((a,b)=>lum(a)-lum(b)),dk=s[0],lt=s[4];
+  const bg=mode==='light'?mix(lt,'#ffffff',.55):mix(dk,'#000000',.35);
+  const fg=mode==='light'?mix(dk,'#000000',.25):mix(lt,'#ffffff',.55);
+  const cands=[...stops].sort((a,b)=>sat(b)-sat(a));
+  let pri=cands.find(c=>cr(c,bg)>=3)||(mode==='light'?dk:lt);
+  const priFg=cr(pri,'#ffffff')>=cr(pri,'#111111')?'#ffffff':'#111111';
+  return{bg,fg,pri,priFg,surface:mix(bg,fg,mode==='light'?.0:.05),border:mix(bg,fg,.16),muted:mix(bg,fg,.58),chart:stops,
+    ok:{text:cr(fg,bg).toFixed(1),pri:cr(pri,bg).toFixed(1)}};
+}
+const vars=t=>`--t-bg:${t.bg};--t-fg:${t.fg};--t-pri:${t.pri};--t-pri-fg:${t.priFg};--t-surface:${t.surface};--t-border:${t.border};--t-muted:${t.muted}`;
+
+/* ---------- textures (CSS approximations) ---------- */
+const svg=s=>`url("data:image/svg+xml;utf8,${encodeURIComponent(s)}")`;
+const grain=svg('<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2"/></filter><rect width="100%" height="100%" filter="url(#n)" opacity=".9"/></svg>');
+const txt=(ch,sz)=>svg(`<svg xmlns="http://www.w3.org/2000/svg" width="${sz*2}" height="${sz*1.6}"><text x="1" y="${sz}" font-family="monospace" font-size="${sz}" fill="white">${ch}</text></svg>`);
+const W='rgba(255,255,255,.7)';
+const TEX={
+ 'hatching':`repeating-linear-gradient(45deg,${W} 0 1px,transparent 1px 6px)`,
+ 'flow lines':`repeating-linear-gradient(0deg,${W} 0 1px,transparent 1px 5px)`,
+ 'film grain':grain,'mezzotint':grain,
+ 'digits':txt('07',9),'ascii':txt('#;',9),'braille':txt('⠿⠇',9),
+ 'ring halftone':`radial-gradient(circle,transparent 2px,${W} 2.5px 3px,transparent 3.5px) 0 0/9px 9px`,
+ 'engraving':`repeating-linear-gradient(90deg,${W} 0 1px,transparent 1px 3px)`,
+ 'triangle dots':`conic-gradient(from 150deg at 50% 30%,${W} 0 60deg,transparent 0) 0 0/8px 8px`,
+ 'LED matrix':`radial-gradient(${W} 1.6px,transparent 2px) 0 0/6px 6px`,
+ 'hex dots':`radial-gradient(${W} 1.5px,transparent 2px) 0 0/8px 8px,radial-gradient(${W} 1.5px,transparent 2px) 4px 4px/8px 8px`,
+ 'fluted glass':`repeating-linear-gradient(90deg,rgba(255,255,255,.0) 0,rgba(255,255,255,.6) 6px,rgba(255,255,255,0) 9px)`,
+ 'wave lines':svg('<svg xmlns="http://www.w3.org/2000/svg" width="40" height="8"><path d="M0 4 Q10 0 20 4 T40 4" stroke="white" fill="none"/></svg>'),
+ 'contour bands':svg('<svg xmlns="http://www.w3.org/2000/svg" width="120" height="28"><path d="M0 18 Q30 6 60 16 T120 12" stroke="white" stroke-width="1.5" fill="none"/></svg>'),
+ 'diamond dots':`conic-gradient(from 45deg,${W} 0 25%,transparent 0 50%,${W} 0 75%,transparent 0) 0 0/5px 5px`,
+ 'Bayer dither':`conic-gradient(${W} 0 25%,transparent 0 50%,${W} 0 75%,transparent 0) 0 0/4px 4px`,
+ 'pixel dither':`conic-gradient(${W} 0 25%,transparent 0 50%,${W} 0 75%,transparent 0) 0 0/6px 6px`,
+ 'CRT scanlines':`repeating-linear-gradient(0deg,rgba(0,0,0,.6) 0 1px,transparent 1px 3px)`,
+ 'halftone':`radial-gradient(${W} 2px,transparent 2.5px) 0 0/7px 7px`,
+};
+
+/* ---------- state ---------- */
+const S={inc:new Set(),def:null,font:null,radius:null,dash:new Set(),group:'all'};
+/* Deliberately not persisted: every site starts a fresh decision round. */
+try{localStorage.removeItem('ui-craft-preview-v1')}catch(e){}
+const save=()=>{};
+const ALL=[...USER.map(p=>({n:p[0],fx:p[1],c:p[2],g:'user'})),...MINE.map(p=>({n:p[0],fx:p[1],c:p[2],g:'mine',d:p[3]}))];
+const defPal=()=>ALL.find(p=>p.n===S.def)||ALL.find(p=>p.n==='Graphite');
+
+/* ---------- render ---------- */
+const el=(h)=>{const d=document.createElement('div');d.innerHTML=h.trim();return d.firstChild};
+function uiSample(t){return `<div class="ui" style="${vars(t)}">
+  <div class="row" style="justify-content:space-between"><span class="cap">Gelir · 30 gün</span><span class="badge">+12%</span></div>
+  <div class="kpi">₺248.310</div>
+  <div class="bars">${t.chart.map((c,i)=>`<span style="background:${c};height:${[45,70,55,90,65][i]}%"></span>`).join('')}</div>
+  <div class="row"><button class="b1">Kaydet</button><button class="b2">İptal</button></div>
+  <div class="in">e-posta@ornek.com</div></div>`}
+function renderPalettes(){
+  const box=document.getElementById('palettes');box.innerHTML='';
+  ALL.filter(p=>S.group==='all'||p.g===S.group).forEach(p=>{
+    const L=theme(p.c,'light'),D=theme(p.c,'dark');
+    const grad=`linear-gradient(180deg,${p.c.join(',')})`;
+    const c=el(`<div class="card ${S.inc.has(p.n)?'on':''} ${S.def===p.n?'def':''}">
+      <div class="strip" style="background:linear-gradient(90deg,${p.c.join(',')})"><div class="tex" style="background:${TEX[p.fx]||'none'}"></div>
+        <span class="fx">${p.fx}</span><span class="lab">${p.n}</span></div>
+      <div class="hexes">${p.c.map(h=>`<button title="Kopyala ${h}" style="background:${h};color:${cr(h,'#fff')>cr(h,'#000')?'#fff':'#000'}">${h.slice(1)}</button>`).join('')}</div>
+      <div class="duo" style="--r:${S.radius??8}px">${uiSample(L)}${uiSample(D)}</div>
+      <div class="ctl"><label><input type="checkbox" ${S.inc.has(p.n)?'checked':''} data-a="inc"> Dahil</label>
+        <label><input type="radio" name="def" ${S.def===p.n?'checked':''} data-a="def"> Varsayılan</label>
+        <span class="contrast" title="Metin / birincil kontrastı (açık · koyu)">${L.ok.text}·${D.ok.text} / ${L.ok.pri}·${D.ok.pri}</span></div>
+      ${p.d?`<div class="note" style="padding:0 12px 10px">${p.d}</div>`:''}</div>`);
+    c.querySelectorAll('.hexes button').forEach((b,i)=>b.onclick=()=>{try{navigator.clipboard.writeText(p.c[i])}catch(e){}});
+    c.querySelector('[data-a=inc]').onchange=e=>{e.target.checked?S.inc.add(p.n):S.inc.delete(p.n);update()};
+    c.querySelector('[data-a=def]').onchange=()=>{S.def=p.n;S.inc.add(p.n);update()};
+    box.appendChild(c);
+  });
+}
+function renderFonts(){
+  const t=theme(defPal().c,document.documentElement.dataset.resolved==='dark'?'dark':'light');
+  const box=document.getElementById('fonts');box.innerHTML='';
+  FONTS.forEach(([h,b,m,tag,desc])=>{
+    const id=`${h} / ${b}`;
+    const c=el(`<label class="card fcard ${S.font===id?'def':''}" style="cursor:pointer">
+      <span class="meta">${tag} · ${h} + ${b}${m!==b?' + '+m:''}</span>
+      <div class="h" style="font-family:'${h}',serif">Ölçülü tasarım, <span style="color:${t.pri}">hızlı</span> ürün.</div>
+      <p style="font-family:'${b}',sans-serif">${desc} Gövde metni bu fontla dizilir; satır uzunluğu 65 karakter civarında tutulur. Ğ ü ş ı ö ç.</p>
+      <div class="num" style="font-family:'${m}',monospace"><span>1.284.903</span><span>%38,4</span><span>12:45</span></div>
+      <span class="ctl" style="padding:8px 0 0;border:0"><span><input type="radio" name="font" ${S.font===id?'checked':''}> Bunu seç</span></span></label>`);
+    c.querySelector('input').onchange=()=>{S.font=id;update()};
+    box.appendChild(c);
+  });
+}
+function renderRadii(){
+  const box=document.getElementById('radii');box.innerHTML='';
+  RADII.forEach(([n,lab,r])=>{
+    const c=el(`<label class="card rcard ${S.radius===r?'def':''}" style="cursor:pointer">
+      <div style="display:flex;justify-content:space-between"><b>${n}</b><span class="contrast">${lab}</span></div>
+      <div class="demo"><span class="bx" style="border-radius:${r===16?999:r}px">Devam et</span><span class="ip" style="border-radius:${r}px">Ara…</span></div>
+      <div class="cd" style="border-radius:${r}px"><span class="note">Kart · ${r}px</span></div>
+      <span><input type="radio" name="rad" ${S.radius===r?'checked':''}> Bunu seç</span></label>`);
+    c.querySelector('input').onchange=()=>{S.radius=r;update()};
+    box.appendChild(c);
+  });
+}
+function dashHTML(k,t){
+  const kp=n=>Array.from({length:n},(_,i)=>`<div class="p" style="display:flex;flex-direction:column;justify-content:center;padding:4px 6px"><div style="font-size:8px;color:var(--t-muted)">KPI ${i+1}</div><div style="font-size:12px;font-weight:600">${[482,'1,2K','%7',96][i%4]}</div></div>`).join('');
+  const chart=`<div class="p" style="display:flex;align-items:flex-end;gap:3px;padding:8px">${t.chart.concat(t.chart).map((c,i)=>`<span style="flex:1;background:${c};height:${[40,65,50,85,60,72,45,90,55,68][i]}%;border-radius:2px 2px 0 0"></span>`).join('')}</div>`;
+  const rows=n=>`<div class="p">${Array.from({length:n},()=>'<div class="ln"></div>').join('')}</div>`;
+  if(k==='side')return `<div class="dash" style="${vars(t)};grid-template-columns:18% 1fr;grid-template-rows:14% 22% 1fr">
+    <div class="p" style="grid-row:1/4;padding:4px"><div class="ln acc" style="width:50%"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div></div>
+    <div class="p"></div><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px">${kp(4)}</div>${chart}</div>`;
+  if(k==='top')return `<div class="dash" style="${vars(t)};grid-template-rows:12% 20% 1fr">
+    <div class="p" style="display:flex;align-items:center;gap:6px;padding:0 8px"><span class="acc" style="width:14px;height:14px;border-radius:4px"></span><span class="ln" style="width:20%;margin:0"></span></div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px">${kp(4)}</div><div style="display:grid;grid-template-columns:2fr 1fr;gap:6px">${chart}${rows(5)}</div></div>`;
+  if(k==='bento')return `<div class="dash" style="${vars(t)};grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(3,1fr)">
+    <div style="grid-column:1/3;grid-row:1/3;display:grid">${chart}</div>${kp(2)}<div class="p acc" style="grid-column:3/5;opacity:.9"></div>${rows(3)}<div style="grid-column:2/5;display:grid">${rows(3)}</div></div>`;
+  return `<div class="dash" style="${vars(t)};grid-template-rows:12% 10% 1fr">
+    <div class="p"></div><div style="display:flex;gap:6px">${['','',''].map(()=>'<div class="p" style="flex:0 0 18%"></div>').join('')}<div class="p acc" style="flex:0 0 12%;margin-left:auto"></div></div>
+    <div class="p">${Array.from({length:9},(_,i)=>`<div style="display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:6px;padding:3px 6px;border-bottom:1px solid var(--t-border)">${'<div class="ln" style="margin:2px 0"></div>'.repeat(4)}</div>`).join('')}</div></div>`;
+}
+function renderDash(){
+  const t=theme(defPal().c,document.documentElement.dataset.resolved==='dark'?'dark':'light');
+  const box=document.getElementById('dashes');box.innerHTML='';
+  DASH.forEach(([n,d,k])=>{
+    const c=el(`<label class="card dcard ${S.dash.has(n)?'on':''}" style="cursor:pointer;--r:${S.radius??8}px">${dashHTML(k,t)}
+      <div class="meta"><input type="checkbox" ${S.dash.has(n)?'checked':''}> ${n}</div><div class="d">${d}</div></label>`);
+    c.querySelector('input').onchange=e=>{e.target.checked?S.dash.add(n):S.dash.delete(n);update()};
+    box.appendChild(c);
+  });
+}
+function summary(){
+  return `Paletler (dahil): ${[...S.inc].join(', ')||'—'} | Varsayılan: ${S.def||'—'} | Font: ${S.font||'—'} | Köşe: ${S.radius==null?"—":S.radius+"px"} | Dashboard: ${[...S.dash].join(', ')||'—'}`;
+}
+function update(){save();renderPalettes();renderFonts();renderRadii();renderDash();document.getElementById('summary').textContent=summary()}
+document.getElementById('copy').onclick=()=>{try{navigator.clipboard.writeText(summary())}catch(e){}};
+document.querySelectorAll('#pgTabs button').forEach(b=>b.onclick=()=>{S.group=b.dataset.g;document.querySelectorAll('#pgTabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderPalettes()});
+function resolveTheme(){const a=document.documentElement.dataset.theme;document.documentElement.dataset.resolved=a||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}
+document.querySelectorAll('[data-th]').forEach(b=>b.onclick=()=>{const v=b.dataset.th;v==='auto'?delete document.documentElement.dataset.theme:document.documentElement.dataset.theme=v;
+  document.querySelectorAll('[data-th]').forEach(x=>x.setAttribute('aria-pressed',x===b));resolveTheme();update()});
+resolveTheme();update();
+</script>
+</body>
+</html>
