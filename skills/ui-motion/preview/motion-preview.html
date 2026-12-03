@@ -100,15 +100,15 @@ button:active{transform:scale(.97)}
 
 <script>
 const EASE={out:"cubic-bezier(0.23, 1, 0.32, 1)",inOut:"cubic-bezier(0.77, 0, 0.175, 1)",drawer:"cubic-bezier(0.32, 0.72, 0, 1)",expo:"cubic-bezier(0.16, 1, 0.3, 1)"};
-const SPRING={snappy:{duration:.3,bounce:.1},smooth:{duration:.5,bounce:.15},gentle:{duration:.8,bounce:.2}};
+const SPRING={snappy:{duration:.3,bounce:0},smooth:{duration:.5,bounce:0},gentle:{duration:.8,bounce:.08}};
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const FALLBACK=[["indigo-hour","Indigo hour","hatching",["#1E2A5A","#4A3F8A","#8A6FC0","#D8A0B8","#F6D9C8"]],["kyoto-dusk","Kyoto dusk","digits",["#0F1B3D","#2B4C8C","#7FA0C8","#E8A070","#E8641E"]]];
 let PALS=FALLBACK.map(([slug,name,texture,stops])=>({slug,name,texture,stops}));
 
 /* spring -> CSS linear() (approximation of a damped spring) */
-function springEasing({duration,bounce}){const z=1-bounce,w=2*Math.PI/duration,wd=w*Math.sqrt(1-z*z),n=48,pts=[];
-  for(let i=0;i<=n;i++){const t=duration*i/n;const x=1-Math.exp(-z*w*t)*(Math.cos(wd*t)+(z*w/wd)*Math.sin(wd*t));pts.push((i===n?1:x).toFixed(4))}
-  return `linear(${pts.join(',')})`}
+function springEasing({duration,bounce}){const z=1-bounce,w=2*Math.PI/duration,n=48,pts=[];
+  for(let i=0;i<=n;i++){const t=duration*i/n;let x;if(z>=1){x=1-Math.exp(-w*t)*(1+w*t)}else{const wd=w*Math.sqrt(1-z*z);x=1-Math.exp(-z*w*t)*(Math.cos(wd*t)+(z*w/wd)*Math.sin(wd*t))}pts.push((i===n?1:x).toFixed(4))}
+  return `linear(${pts.join(",")})`}
 const grad=s=>`linear-gradient(180deg,${s.map((c,i)=>`${c} ${i*25}%`).join(',')})`;
 const restart=el=>{const c=el.cloneNode(true);el.replaceWith(c);return c};
 

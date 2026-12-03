@@ -9,6 +9,14 @@ Use when plan mode and the writing-plans skill are unavailable. Write it to the 
 - Who it is for, what they should do on this page, the one primary action.
 - Business type → visual intensity (calm / balanced / expressive).
 
+## Direction (five lines; see anti-slop.md §1)
+- Product:
+- Character: (2–3 concrete words; not clean/modern/sleek/minimal/premium)
+- World:
+- Moments: (the only places for rich colour, texture, motion)
+- Signature:
+- Template test: would this page still fit if the product name were swapped? (must be "no")
+
 ## Decisions (from the preview round)
 - Direction: <editorial | product SaaS | technical | warm | data dense | expressive dusk>
 - Palette: <slug> (approximate? yes/no) → `src/styles/theme.css` via palette-to-theme

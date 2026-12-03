@@ -15,7 +15,7 @@ Ask (or infer) which pages/components, and whether the project already uses the 
 
 ## 2. Look at it running
 
-Start the dev server, open the pages in the browser pane, and for each page check:
+Start the dev server, open the pages in the browser pane, and **take "before" screenshots** of each page at 1440px and 375px (light and dark) so the report can show before/after. For a live site with no code, review the URL in the browser pane the same way. For each page check:
 
 - Light and dark (`data-theme="dark"` on `<html>`); 375px, 768px, 1440px; horizontal scroll.
 - Keyboard pass: tab order, visible focus, Esc closes overlays, focus returns to the trigger.
@@ -33,13 +33,21 @@ Search, don't skim:
 - Content: stock-photo URLs (`unsplash`, `picsum`), "Lorem", fake names/logos/addresses.
 - Components re-implemented that exist in the kit (check `kit-catalog.md`).
 
-## 4. Report
+## 4. Audit for generated tells and pick a mode
 
-Group by severity, most severe first. Each item: where (file:line or page + element), what is wrong, why it matters, the concrete fix (kit id, token, preset).
+Go through every sign in `anti-slop.md` §2 (surfaces/colour, type, icons, spacing, copy, components, landing/hero, visuals, motion), one line per sign found with its location. Then choose the mode it describes:
+
+- **Heavy**: signs across colour, type, icons and copy → the fix is a restyle: write a five-line direction (§1) and run the nine passes (§3).
+- **Light**: a few signs on an otherwise designed UI → fix only those; keep brand, palette, type and layout.
+- **None**: say so plainly; offer at most three refinements with exact values.
+
+## 5. Report
+
+Lead with the mode and, for Heavy, the proposed direction. Then group findings by severity, most severe first. Each item: where (file:line or page + element), what is wrong, why it matters, the concrete fix (kit id, token, preset, exact value).
 
 1. **Broken**: errors, unusable at a width, keyboard trap, contrast fail on body text, layout shift on load.
 2. **Inconsistent**: off-system colours/radius/type, duplicate components, motion off-preset.
-3. **Clutter / generated tells**: items from `anti-slop.md`.
+3. **Generated tells**: the audit lines from step 4.
 4. **Polish**: spacing rhythm, alignment, tabular numbers, small motion improvements.
 
-End with a short "keep" list (what already works) and ask which groups to fix. Fix only on a yes; after fixing, re-run step 2 for the touched pages.
+End with a short "keep" list (what already works) and ask which groups to fix (for Heavy, also ask to approve the direction). Fix only on a yes, pass by pass in the §3 order. After fixing, re-run step 2 for the touched pages, take "after" screenshots at the same sizes, show them next to the "before" ones, and finish with the §4 final checklist.

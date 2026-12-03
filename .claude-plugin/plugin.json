@@ -1,7 +1,7 @@
 {
   "name": "ui-craft",
-  "version": "0.1.0",
-  "description": "Build React + Tailwind UI from a personal 335-component kit: palette/font/radius decision round with previews, plan-before-code, animated heroes and page/scroll transitions, UI review, and screenshot-to-system extraction.",
+  "version": "0.2.0",
+  "description": "Build React + Tailwind UI from a personal 341-component kit: per-site decision round with previews, anti-slop direction and passes, plan-before-code, animated heroes and transitions, UI review, screenshot-to-system extraction and SVG diagrams.",
   "license": "MIT",
   "keywords": ["ui", "react", "tailwind", "design-system", "motion", "components"]
 }

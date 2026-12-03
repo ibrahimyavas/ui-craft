@@ -47,7 +47,7 @@ All values live in `kit/src/lib/motion.ts` (`EASE`, `EASE_ARRAY`, `DUR`, `SPRING
 | One hero element | `DUR.heroItem` 600 | `EASE.out` / `SPRING.gentle` |
 | Whole hero sequence | ≤ `DUR.hero` 1200 | — |
 
-Exits are shorter than entries and leave the way they came. Springs (`SPRING.*`) for drag, interruptible gestures and "alive" elements; bounce stays ≤ 0.2.
+Exits are shorter than entries and leave the way they came. Springs (`SPRING.*`) for drag, interruptible gestures and layout changes. No visible overshoot: `snappy` and `smooth` have bounce 0; `gentle` has a 0.08 hint for hero elements only. Never `hover:scale` on cards (surface or colour step instead); press scale 0.97–0.98 on buttons only.
 
 ## Choreography
 
@@ -63,6 +63,16 @@ Relationships: *Together* (same object), *Overlap* (stagger: next starts before 
 Navigation direction: forward enters from the right, back from the left; exits are simultaneous and shorter.
 
 Idle loops (attention pulses, demo replays) start after ~2.5s, repeat ~every 6s, pause on interaction and when off-screen.
+
+## Intensity gates (from the site's motion intensity answer)
+
+| Intensity | Allowed |
+|---|---|
+| Sakin | One hero entrance, section reveals (`useReveal`), enter/exit on overlays. |
+| Dengeli | + one scroll moment (CSS scroll timeline: progress bar, section fade-in) and page transitions. |
+| İfadeli | + texture/demo hero, parallax (≤ 15%), pinned/stacked scroll story. Marketing pages only; never in app or dashboard screens. |
+
+Parallax and scroll-floating elements are a classic generated-UI tell (see ui-build `anti-slop.md`): use them only when the user picked İfadeli for this site.
 
 ## Reduced motion
 

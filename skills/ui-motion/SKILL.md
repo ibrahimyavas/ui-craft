@@ -13,7 +13,7 @@ Motion with a reason, on one vocabulary. Everything uses the presets in `kit/src
 
 1. **Hero type** (single): Metin koreografisi · Gradyan/doku arka plan · Görsel/medya · Ürün/arayüz demosu. Combinations allowed only as lead + decoration (e.g. text over texture).
 2. **Transitions** (multi): Sayfa/route · Kaydırmalı bölüm · Öğe giriş/çıkış · none.
-3. **Intensity** (single): Sakin (reveals + one hero moment) · Dengeli (+ one scroll moment) · İfadeli (texture/demo hero + pinned scroll story). Match the business: calm for services, finance, health; expressive allowed for software, gaming, launches.
+3. **Intensity** (single): Sakin (reveals + one hero moment) · Dengeli (+ one scroll moment, page transitions) · İfadeli (texture/demo hero, parallax, pinned scroll story; marketing pages only). Gates are enforced per `references/motion-presets.md`. Match the business: calm for services, finance, health; expressive allowed for software, gaming, launches.
 4. **Video** (single): MP4 de üretilsin mi? (Evet → `references/video-handoff.md` at the end.)
 
 Show `preview/motion-preview.html` so the user can see the four hero types, the presets and all 20 textures moving before choosing. Serve it with `node <plugin>/scripts/serve.mjs` and open `http://localhost:4319/skills/ui-motion/preview/motion-preview.html` (relative CSS needs http, not file://).

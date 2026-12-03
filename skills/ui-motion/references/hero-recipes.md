@@ -89,7 +89,7 @@ import { TWEEN } from "@/lib/motion";
 </div>
 ```
 
-Parallax (scroll-linked, keep it ≤ 15% of the element height):
+Parallax (İfadeli intensity only, marketing pages only; scroll-linked, keep it ≤ 15% of the element height):
 
 ```tsx
 import { motion, useScroll, useTransform } from "motion/react";

@@ -1,13 +1,14 @@
 # ui-craft
 
-A Claude Code plugin for building React + Tailwind interfaces on a personal component kit. Four skills:
+A Claude Code plugin for building React + Tailwind interfaces on a personal component kit. Five skills:
 
 | Skill | Does |
 |---|---|
-| `ui-build` | Decision round with live previews (palette, fonts, radius, dashboard layout) → plan and approval → kit-first build → browser verification |
-| `ui-motion` | Animated heroes (text choreography, gradient/texture, media, product demo), page/route, scroll and enter/exit transitions on named presets; optional MP4 via the `video` skill |
-| `ui-review` | Prioritised review against the system: tokens, a11y, motion rules, clutter, responsiveness, dark mode |
+| `ui-build` | Per-site decision round with live previews (palette, fonts, radius, dashboard layout) → five-line direction → plan and approval → kit-first build with the anti-slop passes → browser verification |
+| `ui-motion` | Animated heroes (text choreography, gradient/texture, media, product demo), page/route, scroll and enter/exit transitions on named presets, gated by motion intensity; optional MP4 via the `video` skill |
+| `ui-review` | Audit for generated-UI tells (heavy / light / none), prioritised fix list, before/after screenshots |
 | `ui-style-extract` | Screenshot/photo/URL → design language → mapped onto kit tokens and components (uses `taste-skill:image-to-code` when installed) |
+| `ui-diagram` | Architecture, flow, sequence, timeline, quadrant and more as accessible inline SVG in the site's own tokens, with a geometry/budget checker |
 
 ## Install
 
@@ -23,29 +24,33 @@ From a local clone: `/plugin marketplace add <path-to-clone>`, then the same ins
 ## What's inside
 
 ```
-kit/                     335 components (React 19, Tailwind 4, Radix, Phosphor) + tokens, theme engine, add script
+kit/                     341 components (React 19, Tailwind 4, Radix, Phosphor) + tokens, theme engine, add script
+  THIRD_PARTY_LICENSES.md
   src/lib/motion.ts      named motion presets (EASE, DUR, SPRING, TWEEN, FROM, stagger, reduce)
   src/hooks/use-view-transition.ts
-  src/components/expressive/text/split-headline.tsx
-  src/components/expressive/backgrounds/gradient-texture-background.tsx
-  src/components/expressive/hero-motion.css   hero keyframes + 20 textures
+  src/components/expressive/…   split-headline, gradient-texture-background, hero-motion.css (20 textures)
+  src/components/ui/…           combobox, number-field, tag-input, tree
+  src/components/dashboard/charts/…   bar-list, category-bar (ported from Tremor)
 scripts/
   palette-to-theme.mjs   5-stop palette → contrast-checked kit theme (light + dark, optional radius)
   build-catalog.mjs      kit registry → skills/ui-build/references/kit-catalog.md
+  check-diagram.mjs      accessibility, budget, grid and banned-effect checks for ui-diagram SVGs
   serve.mjs              serves the preview pages on http://localhost:4319
 skills/
-  ui-build/              SKILL.md, references/, palettes/, preview/preview.html
+  ui-build/              SKILL.md, references/ (anti-slop, tokens, components, external-sources, …), palettes/, preview/
   ui-motion/             SKILL.md, references/, preview/motion-preview.html
   ui-review/             SKILL.md
   ui-style-extract/      SKILL.md
+  ui-diagram/            SKILL.md, references/, assets/ (template + diagram.css)
 ```
 
 ## Maintenance
 
-- Added or removed a kit component: `node kit/scripts/registry.mjs && node kit/scripts/props-schema.mjs && node scripts/build-catalog.mjs` (props-schema needs the kit's dev dependencies installed).
+- Added or removed a kit component: `node kit/scripts/registry.mjs && node kit/scripts/props-schema.mjs && node scripts/build-catalog.mjs` (props-schema needs the kit's dev dependencies installed). Start the file with a `// ui-craft: …` or `// Ported from …` line so the catalog describes it.
+- Porting from another library: follow `skills/ui-build/references/external-sources.md` (licence tiers and checklist) and update `kit/THIRD_PARTY_LICENSES.md`.
 - New palette: add it to `skills/ui-build/palettes/user/*.json` (5 stops, dark → light, plus a texture name).
 - Palettes in `gradients.json` were read from photos and are marked approximate; replace with exact hex when available.
-- Preview kit components: `cd kit && npm install && npm run dev`, then `#/frame/<id>`.
+- Preview kit components: `cd kit && npm install && npm run dev`, then `#/frame/<id>`, or `#/smoke` to mount everything.
 
 ## Notes before sharing publicly
 
@@ -54,10 +59,14 @@ skills/
 
 ## Credits
 
-Principles were studied and rewritten in our own words from these MIT-licensed projects; no text or code is copied from them:
+Rules and patterns studied and rewritten in our own words (no text copied):
 
-- [shadcn-ui/ui](https://github.com/shadcn-ui/ui): token and component anatomy model
-- [motiondivision/motion](https://github.com/motiondivision/motion): animation API used by the recipes
-- [emilkowalski/skills](https://github.com/emilkowalski/skills): animation, choreography, performance and layout-shift rules
-- [leonxlnx/taste-skill](https://github.com/leonxlnx/taste-skill): anti-slop rules and browser verification loop
+- [shadcn-ui/ui](https://github.com/shadcn-ui/ui) (MIT): token and component anatomy model
+- [motiondivision/motion](https://github.com/motiondivision/motion) (MIT): animation API used by the recipes
+- [emilkowalski/skills](https://github.com/emilkowalski/skills) (MIT): animation, choreography, performance and layout-shift rules
+- [leonxlnx/taste-skill](https://github.com/leonxlnx/taste-skill) (MIT): anti-slop rules and browser verification loop
+- [heydamir/unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky (CC BY 4.0): the direction format, audit signs, nine passes and final checklist in `skills/ui-build/references/anti-slop.md` are adapted from it
+- [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) (MIT): geometry, connector, label and budget rules in `skills/ui-diagram`
 - Google AI Studio's guide "AI UI design: 8 ways to make vibe-coded apps look better": style extraction and decluttering ideas
+
+Code ported or adapted from other projects is listed with its licence in `kit/THIRD_PARTY_LICENSES.md` (Tremor, Apache-2.0; Origin UI / coss.com ui and shadcn/ui, MIT).

@@ -43,7 +43,7 @@ For progress bars, subtle parallax and per-section fades in browsers that suppor
 }
 ```
 
-## Tier 3: Motion scroll-linked sequences
+## Tier 3: Motion scroll-linked sequences (İfadeli intensity only)
 
 For sticky storytelling, panels that stack or swap while pinned, scale-on-scroll media. `npm i motion`.
 

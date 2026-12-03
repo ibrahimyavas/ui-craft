@@ -42,12 +42,20 @@ for (const id of Object.keys(registry.items).sort()) {
   const parts = id.split("/");
   const name = parts.at(-1);
   const group = parts.length > 2 ? parts.slice(0, -1).join("/") : parts[0];
-  const file = registry.items[id].files[0];
+  // registry lists files alphabetically (dependencies included), so pick the item's own file by name.
+  const files = registry.items[id].files;
+  const file = files.find((f) => f === `components/${id}.tsx` || f === `components/${id}.ts`) ?? files.find((f) => f.endsWith(`/${name}.tsx`)) ?? files[0];
   const code = fs.readFileSync(path.join(SRC, file), "utf8");
   const tags = TAGS.filter(([, re]) => re.test(code)).map(([t]) => t);
   const spec = props[id]?.[0];
   const propNames = (spec?.props ?? []).map((p) => p.name).slice(0, 6);
-  const what = descriptions[name] ?? humanize(name);
+  // Header comments: "// ui-craft: <what it is>." or "// Ported from <Lib> <ver> (<license>, <url>) onto kit tokens."
+  const own = /^\/\/ ui-craft: ([^\n]+?)(?:\.|$)/m.exec(code)?.[1];
+  const port = /^\/\/ Ported from ((?!MyUILibrary)[^(\n]+?) \(([^,)]+)/m.exec(code);
+  const what =
+    descriptions[name] ??
+    (own ? own.charAt(0).toUpperCase() + own.slice(1) : null) ??
+    (port ? `${humanize(name)} (port of ${port[1].trim()}, ${port[2].trim()})` : humanize(name));
   (groups[group] ??= []).push({ id, exp: spec?.export ?? "", what, propNames, tags });
 }
 

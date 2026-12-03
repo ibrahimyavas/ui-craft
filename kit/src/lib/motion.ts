@@ -53,14 +53,14 @@ export const DUR = {
   page: 320,
 } as const;
 
-/** Spring presets (Motion `transition`). Bounce stays low; UI rarely wants overshoot. */
+/** Spring presets (Motion `transition`). No visible overshoot in UI: bounce 0, a hint (0.08) only for hero elements. */
 export const SPRING = {
   /** Buttons, toggles, small UI that must feel immediate. */
-  snappy: { type: "spring", duration: 0.3, bounce: 0.1 },
+  snappy: { type: "spring", duration: 0.3, bounce: 0 },
   /** Panels, cards, layout changes. */
-  smooth: { type: "spring", duration: 0.5, bounce: 0.15 },
+  smooth: { type: "spring", duration: 0.5, bounce: 0 },
   /** Hero elements, marketing, "alive" decoration. */
-  gentle: { type: "spring", duration: 0.8, bounce: 0.2 },
+  gentle: { type: "spring", duration: 0.8, bounce: 0.08 },
   /** Drag release, sheets that follow the finger. */
   gesture: { type: "spring", stiffness: 400, damping: 40, mass: 1 },
 } as const;

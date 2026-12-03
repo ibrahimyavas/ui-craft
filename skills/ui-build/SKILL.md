@@ -1,6 +1,6 @@
 ---
 name: ui-build
-description: Build React + Tailwind interfaces (pages, sections, components, dashboards) from the user's own 333-component kit and a chosen palette, font pairing and radius. Runs a preview-and-decide round, writes a plan and waits for approval, then copies kit components, generates the theme and verifies in a browser. Use whenever the user asks to build, design, redesign or style a UI, landing page, website section, form, dashboard, admin panel or component library usage. Turkish triggers - arayüz yap, arayüz tasarla, sayfa yap, landing page, bileşen, komponent, dashboard, panel, tema, renk paleti, font seç, tasarım sistemi, UI kit.
+description: Build React + Tailwind interfaces (pages, sections, components, dashboards) from the user's own component kit (340+ parts) and a palette, font pairing and radius. Runs a preview-and-decide round, writes a plan and waits for approval, then copies kit components, generates the theme and verifies in a browser. Use whenever the user asks to build, design, redesign or style a UI, landing page, website section, form, dashboard, admin panel or component library usage. Turkish triggers - arayüz yap, arayüz tasarla, sayfa yap, landing page, bileşen, komponent, dashboard, panel, tema, renk paleti, font seç, tasarım sistemi, UI kit.
 ---
 
 # ui-build
@@ -36,9 +36,11 @@ Font pairing ids map to `FONT_PAIRINGS` in `kit/src/lib/theme.ts` (e.g. Fraunces
 :root { --font-display: "Fraunces Variable", Georgia, serif; --font-body: "DM Sans Variable", system-ui, sans-serif; }
 ```
 
-## 2. Plan, then wait
+## 2. Direction, plan, then wait
 
-Write the decisions, page/section list (with kit ids), motion moments and any new components into a plan:
+First write the site's five-line **direction** (Product, Character, World, Moments, Signature; rules and banned words in `references/anti-slop.md` §1) and run its template test. The direction decides where colour, texture and motion are allowed (only the Moments) and what the hero shows (from the World).
+
+Then write the direction, the decisions, page/section list (with kit ids), motion moments and any new components into a plan:
 - Preferred: enter plan mode (`EnterPlanMode`), write the plan, `ExitPlanMode` for approval.
 - Else, if the `writing-plans` skill is available, use it.
 - Else, write `ui-plan.md` from `references/plan-template.md` and ask for a yes.
@@ -48,8 +50,8 @@ Write the decisions, page/section list (with kit ids), motion moments and any ne
 ## 3. Build
 
 1. **Theme.** `node <plugin>/scripts/palette-to-theme.mjs <slug> --default --radius <m> > src/styles/theme.css`; import after `tokens.css`. Set the fonts (see `references/tokens.md`).
-2. **Components, kit first.** Search `references/kit-catalog.md`; copy with `node <plugin>/kit/scripts/add.mjs <ids> --to <project>/src`; run the printed `npm i` line. Write new components only when nothing fits, following `references/components.md`.
-3. **Content.** Real copy and real assets. Replace every `demo-images` default.
+2. **Components, kit first.** Search `references/kit-catalog.md`; copy with `node <plugin>/kit/scripts/add.mjs <ids> --to <project>/src`; run the printed `npm i` line. Nothing fits? Check `references/external-sources.md` (licensed libraries to port from) before writing from scratch; either way follow `references/components.md`.
+3. **Content.** Real copy and real assets. Replace every `demo-images` default. Apply the nine passes in `references/anti-slop.md` §3 as you build, not only at the end.
 4. **Motion.** Use ui-motion's presets and recipes; nothing ad hoc.
 5. **Dashboards.** Follow `references/dashboards.md`.
 
@@ -58,19 +60,21 @@ Write the decisions, page/section list (with kit ids), motion moments and any ne
 - Run the project's dev server and open it in the browser pane.
 - Check light and dark (`data-theme`), 375px and 1440px, keyboard focus, `prefers-reduced-motion`, console errors, layout shift.
 - Run `npx tsc --noEmit` (or the project's typecheck).
-- Go through `references/anti-slop.md`. Fix, re-check, up to three rounds; report anything left honestly.
+- Go through the final checklist in `references/anti-slop.md` §4. Fix, re-check, up to three rounds; report anything left honestly.
 
 ## 5. Give back to the kit (optional, ask first)
 
 If you wrote a reusable component, offer to add it to the kit: copy into `<plugin>/kit/src/components/<collection>/<group>/`, run `node <plugin>/kit/scripts/registry.mjs` and `node <plugin>/scripts/build-catalog.mjs`. If the user keeps a separate copy of the kit as its own repo, offer to add it there too (ask for its path).
 
 ## References
-- `references/kit-catalog.md` — all 333 kit components (id, export, props, tags)
+- `references/kit-catalog.md` — every kit component (id, export, props, tags)
+- `references/external-sources.md` — licensed libraries to port from when the kit has no match
+- Diagrams (architecture, flow, timeline, quadrant…) → the **ui-diagram** skill
 - `references/tokens.md` — token roles, palette → theme, type, radius, spacing
 - `references/components.md` — kit-first workflow, new-component conventions, interaction details
 - `references/style-directions.md` — six directions with palette/font/radius/motion budgets
 - `references/dashboards.md` — layouts and data-display rules
-- `references/anti-slop.md` — the done checklist
+- `references/anti-slop.md` — direction, audit signs, nine passes, final checklist
 - `references/plan-template.md` — fallback plan file
 - `palettes/user/gradients.json` (20 user gradients, approximate), `palettes/presets/presets.json` (5 starters)
 - `preview/preview.html` — the decision preview page

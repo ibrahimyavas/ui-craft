@@ -1,0 +1,44 @@
+/*
+ * ui-craft diagram classes. Import once after the kit tokens (and the site's theme.css).
+ * Every colour comes from kit tokens, so diagrams follow the site's palette and data-theme.
+ */
+.dg { display: block; max-width: 100%; height: auto; font-family: var(--font-body); }
+.dg-wrap { overflow-x: auto; }
+.dg-bg { fill: var(--canvas); }
+
+/* zones */
+.dg-zone { fill: color-mix(in srgb, var(--fg) 2%, transparent); stroke: var(--line); stroke-width: 0.8; }
+
+/* nodes: opaque under-rect + styled rect */
+.dg-under { fill: var(--canvas); }
+.dg-node { fill: var(--surface); stroke: var(--fg); stroke-width: 1; }
+.dg-node.is-focal { fill: color-mix(in srgb, var(--primary) 8%, var(--canvas)); stroke: var(--primary); }
+.dg-node.is-store { fill: color-mix(in srgb, var(--fg) 5%, var(--canvas)); stroke: var(--fg-muted); }
+.dg-node.is-external { fill: color-mix(in srgb, var(--fg) 3%, var(--canvas)); stroke: color-mix(in srgb, var(--fg) 30%, transparent); }
+.dg-node.is-optional { fill: color-mix(in srgb, var(--fg) 2%, var(--canvas)); stroke: color-mix(in srgb, var(--fg) 20%, transparent); stroke-dasharray: 4 3; }
+.dg-tag { fill: none; stroke: var(--fg); stroke-opacity: 0.4; stroke-width: 0.8; }
+
+/* text roles */
+.dg-name { fill: var(--fg); font-size: 12px; font-weight: 600; text-anchor: middle; }
+.dg-sub { fill: var(--fg-subtle); font-family: var(--font-code); font-size: 9px; text-anchor: middle; }
+.dg-eyebrow { fill: var(--fg-muted); font-family: var(--font-code); font-size: 8px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; }
+.dg-tag-text { fill: var(--fg-muted); font-family: var(--font-code); font-size: 7px; font-weight: 500; letter-spacing: 0.12em; text-anchor: middle; text-transform: uppercase; }
+.dg-label { fill: var(--fg-muted); font-family: var(--font-code); font-size: 8px; letter-spacing: 0.06em; text-anchor: middle; text-transform: uppercase; }
+.dg-callout { fill: var(--fg-body); font-family: var(--font-display); font-size: 14px; font-style: italic; }
+.dg-mask { fill: var(--canvas); }
+
+/* arrows */
+.dg-arrow { fill: none; stroke: var(--fg-muted); stroke-width: 1.2; }
+.dg-arrow.is-main { stroke: var(--primary); }
+.dg-arrow.is-link { stroke: var(--ink-blue); }
+.dg-arrow.is-async { stroke-width: 1; stroke-dasharray: 4 3; }
+.dg-head { fill: var(--fg-muted); }
+.dg-head.is-main { fill: var(--primary); }
+.dg-head.is-link { fill: var(--ink-blue); }
+.dg-head-open { fill: none; stroke: var(--fg-muted); stroke-width: 1.2; }
+
+/* axes, baselines, legend */
+.dg-rule { stroke: var(--line); stroke-width: 0.8; }
+.dg-axis { stroke: var(--line-strong); stroke-width: 1; }
+.dg-dot { fill: var(--fg-muted); }
+.dg-dot.is-focal { fill: var(--primary); }
