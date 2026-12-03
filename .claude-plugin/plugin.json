@@ -2,6 +2,19 @@
   "name": "ui-craft",
   "version": "0.2.0",
   "description": "Build React + Tailwind UI from a personal 341-component kit: per-site decision round with previews, anti-slop direction and passes, plan-before-code, animated heroes and transitions, UI review, screenshot-to-system extraction and SVG diagrams.",
+  "author": {
+    "name": "ibrahimyavas",
+    "url": "https://github.com/ibrahimyavas"
+  },
+  "homepage": "https://github.com/ibrahimyavas/ui-craft",
+  "repository": "https://github.com/ibrahimyavas/ui-craft",
   "license": "MIT",
-  "keywords": ["ui", "react", "tailwind", "design-system", "motion", "components"]
+  "keywords": [
+    "ui",
+    "react",
+    "tailwind",
+    "design-system",
+    "motion",
+    "components"
+  ]
 }

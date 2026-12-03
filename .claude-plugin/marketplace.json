@@ -1,6 +1,10 @@
 {
   "name": "ui-craft",
-  "owner": { "name": "ui-craft" },
+  "owner": {
+    "name": "ibrahimyavas",
+    "url": "https://github.com/ibrahimyavas"
+  },
+  "description": "ui-craft: React + Tailwind UI skills (build, motion, review, style extraction, diagrams) on a bundled component kit.",
   "plugins": [
     {
       "name": "ui-craft",
