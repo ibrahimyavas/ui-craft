@@ -13,6 +13,7 @@ Builds UI the way the user's kit is built: React 19, Tailwind 4, Radix, Phosphor
 - Hero animation, page/scroll transitions, enter/exit motion → **ui-motion** (call it from step 4 here too).
 - "Make this screenshot/photo/site into my system" → **ui-style-extract**.
 - "Review / audit / clean up this UI" → **ui-review**.
+- Change how an existing screen feels or behaves (bolder, calmer, simpler, production-ready, clearer copy, mobile, empty states, final polish) → **ui-refine**.
 
 ## 1. Decision round (every new site, never skip, never guess)
 

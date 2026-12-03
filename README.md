@@ -1,12 +1,13 @@
 # ui-craft
 
-A Claude Code plugin for building React + Tailwind interfaces on a personal component kit. Five skills:
+A Claude Code plugin for building React + Tailwind interfaces on a personal component kit. Six skills:
 
 | Skill | Does |
 |---|---|
 | `ui-build` | Per-site decision round with live previews (palette, fonts, radius, dashboard layout) → five-line direction → plan and approval → kit-first build with the anti-slop passes → browser verification |
 | `ui-motion` | Animated heroes (text choreography, gradient/texture, media, product demo), page/route, scroll and enter/exit transitions on named presets, gated by motion intensity; optional MP4 via the `video` skill |
-| `ui-review` | Audit for generated-UI tells (heavy / light / none), prioritised fix list, before/after screenshots |
+| `ui-review` | Audit for generated-UI tells (heavy / light / none), scored UX critique (/40) and technical audit (/20), P0–P3 findings, before/after screenshots |
+| `ui-refine` | Scoped verbs on an existing screen: bolder, quieter, distill, typeset, layout, colorize, harden, clarify, adapt, onboard, delight, extract, polish |
 | `ui-style-extract` | Screenshot/photo/URL → design language → mapped onto kit tokens and components (uses `taste-skill:image-to-code` when installed) |
 | `ui-diagram` | Architecture, flow, sequence, timeline, quadrant and more as accessible inline SVG in the site's own tokens, with a geometry/budget checker |
 
@@ -42,6 +43,7 @@ skills/
   ui-review/             SKILL.md
   ui-style-extract/      SKILL.md
   ui-diagram/            SKILL.md, references/, assets/ (template + diagram.css)
+  ui-refine/             SKILL.md, references/verbs.md
 ```
 
 ## Maintenance
@@ -66,6 +68,7 @@ Rules and patterns studied and rewritten in our own words (no text copied):
 - [emilkowalski/skills](https://github.com/emilkowalski/skills) (MIT): animation, choreography, performance and layout-shift rules
 - [leonxlnx/taste-skill](https://github.com/leonxlnx/taste-skill) (MIT): anti-slop rules and browser verification loop
 - [heydamir/unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky (CC BY 4.0): the direction format, audit signs, nine passes and final checklist in `skills/ui-build/references/anti-slop.md` are adapted from it
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable) by Paul Bakaus (Apache-2.0): the craft floor in `anti-slop.md` §5, the ui-refine verbs and the ui-review scoring rubric are adapted from its guidance (rewritten, no files copied)
 - [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) (MIT): geometry, connector, label and budget rules in `skills/ui-diagram`
 - Google AI Studio's guide "AI UI design: 8 ways to make vibe-coded apps look better": style extraction and decluttering ideas
 

@@ -252,12 +252,24 @@
     line-height: 1.6;
   }
 
+  /* Browser surfaces follow the site's palette instead of OS defaults. */
+  :root {
+    accent-color: var(--primary);
+    caret-color: var(--primary);
+    scrollbar-color: var(--line-strong) transparent;
+  }
+
   h1, h2, h3, h4 {
     color: var(--fg);
+    text-wrap: balance;
+  }
+
+  p, li, figcaption, blockquote {
+    text-wrap: pretty;
   }
 
   ::selection {
-    background: var(--tint-yellow);
+    background: color-mix(in srgb, var(--primary) 22%, var(--canvas));
     color: var(--fg);
   }
 

@@ -78,7 +78,7 @@ Uppercase tracked text is allowed here (eyebrow, arrow labels) because it is a d
 
 - Zones (tiers, trust boundaries): fill `--fg` at 2%, stroke `--line` 0.8, rx 8, eyebrow label on a mask at the top-left. Max 3 flat zones; no nesting beyond one level.
 - **Legend is a strip under the diagram**, never inside it: a hairline 8px above, eyebrow label, items ~160px apart; add ~60px to the viewBox height.
-- Page (standalone): eyebrow, title and optional one-line subtitle in HTML above the SVG; borderless by default. Framed variant: `--canvas-subtle`, 1px `--line` border, radius 8, padding 24. Wrapper `overflow-x: auto` with the SVG at its viewBox width minimum.
+- Page (standalone): title and optional one-line subtitle in HTML above the SVG (no eyebrow/kicker above the title: banned by the craft floor in ui-build anti-slop.md §5); borderless by default. Framed variant: `--canvas-subtle`, 1px `--line` border, radius 8, padding 24. Wrapper `overflow-x: auto` with the SVG at its viewBox width minimum.
 
 ## 8. SVG skeleton (accessibility contract)
 

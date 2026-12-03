@@ -25,6 +25,12 @@ Copyright (c) 2023 shadcn. https://github.com/shadcn-ui/ui
 
 Component anatomy (Radix + cva + `cn`) and the combobox pattern.
 
+## impeccable (Apache License 2.0)
+
+Copyright 2025 Paul Bakaus. https://github.com/pbakaus/impeccable
+
+Design guidance (not code) adapted and rewritten in ui-craft's skills: the craft floor in `skills/ui-build/references/anti-slop.md` §5, the verbs in `skills/ui-refine`, and the scoring rubric in `skills/ui-review`. No impeccable files are included. Changes: rewritten for the ui-craft kit and tokens, reconciled with per-site decisions (eyebrows only as a declared signature, textures only as the hero moment, per-site radius).
+
 ## MIT License text (applies to the MIT entries above)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:

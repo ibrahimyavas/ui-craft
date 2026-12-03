@@ -123,6 +123,57 @@ List one line per sign found, with where it is. Then choose a mode:
 - [ ] No looping/bouncy motion; no animated layout properties; reduced motion handled.
 - [ ] Light and dark checked; 375px and 1440px with no horizontal scroll; keyboard focus visible; no console errors; no layout shift.
 - [ ] Every `demo-images` default replaced with real assets.
+- [ ] Craft floor (§5): no banned structure tells; body ≥ 16px; every control has its states and names its action; errors say how to recover; touch targets ≥ 44px; 200% zoom works.
+
+## 5. Craft floor (minimum quality bar, every site)
+
+Adapted from pbakaus/impeccable (Apache-2.0, Paul Bakaus), rewritten for ui-craft. The site's direction overrides taste rules; it never overrides accessibility or the bans marked **ban**.
+
+**Structure tells**
+- **ban** Identical card grids (icon + heading + text × 3/6) as the default way to present anything → vary sizes, use a list, a table or one strong example.
+- **ban** Hero-metric template (big number + label + sparkline row under the hero) unless the numbers are the product.
+- Eyebrow / kicker labels above headings: not by default. **ui-craft reconciliation:** allowed only when the direction names it as the site's Signature, and then consistently, never on every section.
+- Section numbers (01 / 02 / 03) only when order matters (steps, chapters).
+- Modals only when the task needs interruption or protected focus (destructive confirm, short blocking form). Otherwise inline, a sheet, or its own page.
+- **ban** One-sided coloured border bars and inset/pseudo-element side stripes as decoration.
+- Hard offset shadows (`4px 4px 0`) only inside a declared neo-brutalist world.
+- Monospace is for code, tabular numbers and technical strings, not a "technical" costume for whole UIs.
+- **ban** System display faces (Impact, Arial Black) as the display voice; **ban** Unicode symbols or emoji as icons.
+- **ban** Geometric masks (hexagons, blobs) cutting organic photo edges.
+- Textures: hatching/stripes/grain only as the chosen World's hero moment, over the palette gradient; never as a generic page or section background. Grain only when the World is photographic/analog.
+
+**Typography**
+- Body text ≥ 16px on the web (14px only for genuinely secondary text; iOS zooms inputs under 16px).
+- Measure 45–75ch (aim ~65). Display sizes ≤ 6rem. Tracking never tighter than -0.04em (‑0.02 to ‑0.03em usually reads best).
+- Line height tuned to the face, not one ratio for everything. Light text on dark: slightly more line height, tracking and weight.
+- `text-wrap: balance` on headings, `text-wrap: pretty` on body (the kit base layer sets both).
+- More space above a heading than below it. Paragraph rhythm by spacing **or** indent, not both.
+- Load only the weights you use; give web fonts metric-compatible fallbacks (`size-adjust` / `ascent-override`) to avoid layout shift.
+
+**Colour**
+- On a coloured surface, secondary text is a darker/lighter shade of that hue, never plain grey.
+- Dark theme is designed, not a mechanical inversion of light (the theme generator already derives both; check them both).
+- Colour is never the only signal: pair status colours with an icon, label or shape.
+- Calming a loud design: saturation to ~70–85%, accent on ~10% of the surface, weights 900→600 / 700→500, motion distance 10–20px.
+
+**States and behaviour**
+- Every interactive element has hover, focus-visible, active, disabled and (where it applies) loading states; every data view has empty, loading and error states.
+- Browser surfaces are themed: selection, caret, scrollbar, focus ring, form `accent-color` (the kit base layer does this from tokens).
+- Touch targets 44×44px (never below WCAG's 24×24). Respect browser zoom (test 200%) and user font size.
+- Reduced motion gets an intentional alternative (fade instead of slide), not only the kit's global safety net.
+
+**Copy**
+- Use the product's own words. Controls name their action ("Siparişi iptal et", not "Evet"/"Tamam"/"Gönder").
+- Errors say what went wrong and how to recover; never blame the user; internal codes are secondary.
+- Placeholders are not labels. Don't change factual or legal copy, or add claims, without asking.
+
+**Resilience (harden)**
+- Long and short text, emoji, very large numbers, 1000+ items, empty data; translations 30–40% longer; Turkish `İ/ı` casing.
+- Offline, timeouts and status codes each have a state: 400 field errors, 401 to sign-in, 403 permission message, 404 not-found state, 429 rate-limit message, 500 generic error with a way to get help.
+- Debounce search ~300ms; 10 rapid clicks must not double-submit; one failing widget never blanks the whole page.
+
+**Optional detector**
+impeccable ships a deterministic detector (`npx impeccable detect <path|url> --json`). It downloads a binary and sends telemetry by default: run it only with the user's OK, with `DO_NOT_TRACK=1`, and treat its output as hints, never as proof of quality.
 
 ## Images (when the hero needs one and an image tool exists)
 
