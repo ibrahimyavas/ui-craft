@@ -1,4 +1,4 @@
-// Ported from MyUILibrary (LinearPlatformKanbanBoard) onto kit tokens.
+// Ported from MyUILibrary (platform kanban board) onto kit tokens.
 import * as React from "react";
 import { useState } from "react";
 import { Plus, GripVertical, MessageSquare, Paperclip } from "@/lib/icons";
@@ -22,7 +22,7 @@ export interface KanbanColumnDef {
   limit?: number;
 }
 
-export interface LinearPlatformKanbanBoardProps {
+export interface PlatformKanbanBoardProps {
   boardTitle?: string;
   boardSubtitle?: string;
   members?: string[];
@@ -142,7 +142,7 @@ export const DEFAULT_CARDS: KanbanCardItem[] = [
   },
 ];
 
-export const LinearPlatformKanbanBoard: React.FC<LinearPlatformKanbanBoardProps> = ({
+export const PlatformKanbanBoard: React.FC<PlatformKanbanBoardProps> = ({
   boardTitle = 'Platform board',
   boardSubtitle = '10 open items. Drag a card, or focus one and press space to move it with the arrow keys.',
   members = DEFAULT_MEMBERS,
@@ -375,8 +375,6 @@ export const LinearPlatformKanbanBoard: React.FC<LinearPlatformKanbanBoardProps>
 };
 
 // Convenient Export Aliases
-export const PlatformKanbanBoard = LinearPlatformKanbanBoard;
-export const LinearTaskBoard = LinearPlatformKanbanBoard;
-export const AgileSprintBoard = LinearPlatformKanbanBoard;
-export const ProjectKanbanBoard = LinearPlatformKanbanBoard;
+export const AgileSprintBoard = PlatformKanbanBoard;
+export const ProjectKanbanBoard = PlatformKanbanBoard;
 

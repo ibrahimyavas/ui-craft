@@ -30,7 +30,7 @@ Two more pages are available from the address bar but not linked in the navigati
 
 ```bash
 npm run add -- button dialog --to ../my-app/src
-npm run add -- blocks/heroes/tailark-dark-hero --to ../my-app/src
+npm run add -- blocks/heroes/dark-launch-hero --to ../my-app/src
 npm run add -- --list
 ```
 

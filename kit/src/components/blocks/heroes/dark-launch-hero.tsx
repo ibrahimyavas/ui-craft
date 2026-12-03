@@ -1,16 +1,16 @@
-// Ported from MyUILibrary (TailarkDarkHero) onto kit tokens.
+// Ported from MyUILibrary (dark launch hero) onto kit tokens.
 import * as React from "react";
 import { useState } from "react";
 import { Mail, ArrowRight, Music, Hash } from "@/lib/icons";
 
-export interface TailarkHeroCard {
+export interface LaunchHeroCard {
   id: string;
   image: string;
   title: string;
   subtitle: string;
 }
 
-export interface TailarkDarkHeroProps {
+export interface DarkLaunchHeroProps {
   brandName?: string;
   badgeLabel?: string;
   badgeText?: string;
@@ -21,12 +21,12 @@ export interface TailarkDarkHeroProps {
   emailPlaceholder?: string;
   ctaText?: string;
   bullets?: string[];
-  cards?: TailarkHeroCard[];
+  cards?: LaunchHeroCard[];
   onSubscribe?: (email: string) => void;
   className?: string;
 }
 
-export const DEFAULT_TAILARK_CARDS: TailarkHeroCard[] = [
+export const DEFAULT_LAUNCH_CARDS: LaunchHeroCard[] = [
   {
     id: '1',
     image: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500&auto=format&fit=crop&q=80',
@@ -47,10 +47,10 @@ export const DEFAULT_TAILARK_CARDS: TailarkHeroCard[] = [
   },
 ];
 
-export const TailarkDarkHero: React.FC<TailarkDarkHeroProps> = ({
-  brandName = 'tailark',
+export const DarkLaunchHero: React.FC<DarkLaunchHeroProps> = ({
+  brandName = 'orbit',
   badgeLabel = 'New',
-  badgeText = 'Introduction Tailark Html',
+  badgeText = 'Introducing Orbit UI',
   headlineLine1 = 'Production',
   headlineLine2 = 'Ready Digital',
   headlineLine3 = 'Marketing blocks',
@@ -58,7 +58,7 @@ export const TailarkDarkHero: React.FC<TailarkDarkHeroProps> = ({
   emailPlaceholder = 'Your mail address',
   ctaText = 'Get Started',
   bullets = ['Faster', 'Modern', '100% Customizable'],
-  cards = DEFAULT_TAILARK_CARDS,
+  cards = DEFAULT_LAUNCH_CARDS,
   onSubscribe,
   className = '',
 }) => {

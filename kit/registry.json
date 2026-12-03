@@ -1632,6 +1632,15 @@
         "class-variance-authority@^0.7.1"
       ]
     },
+    "blocks/heroes/dark-launch-hero": {
+      "files": [
+        "components/blocks/heroes/dark-launch-hero.tsx",
+        "lib/icons.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10"
+      ]
+    },
     "blocks/heroes/digital-vision-hero": {
       "files": [
         "components/blocks/heroes/digital-vision-hero.tsx",
@@ -1762,15 +1771,6 @@
     "blocks/heroes/realtime-inference-hero": {
       "files": [
         "components/blocks/heroes/realtime-inference-hero.tsx",
-        "lib/icons.tsx"
-      ],
-      "packages": [
-        "@phosphor-icons/react@^2.1.10"
-      ]
-    },
-    "blocks/heroes/tailark-dark-hero": {
-      "files": [
-        "components/blocks/heroes/tailark-dark-hero.tsx",
         "lib/icons.tsx"
       ],
       "packages": [
@@ -2491,9 +2491,9 @@
         "@phosphor-icons/react@^2.1.10"
       ]
     },
-    "dashboard/kanban/linear-platform-kanban-board": {
+    "dashboard/kanban/platform-kanban-board": {
       "files": [
-        "components/dashboard/kanban/linear-platform-kanban-board.tsx",
+        "components/dashboard/kanban/platform-kanban-board.tsx",
         "lib/icons.tsx"
       ],
       "packages": [

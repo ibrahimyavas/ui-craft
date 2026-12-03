@@ -139,6 +139,7 @@
 | `blocks/heroes/command-palette-hero` | CommandPaletteHero | command palette hero | badgeShortcut, badgeText, headlineLine1, headlineLine2, description, initialSearchQuery |  |
 | `blocks/heroes/cosmic-cinematic-hero` | CosmicCinematicHero | cosmic cinematic hero | initialPresetId, className | motion demo-images |
 | `blocks/heroes/curated-gallery-hero` | CuratedGalleryHero | curated gallery hero | initialPresetId, onStartGallery, onSeeExamples, className | motion demo-images |
+| `blocks/heroes/dark-launch-hero` | DarkLaunchHero | dark launch hero | brandName, badgeLabel, badgeText, headlineLine1, headlineLine2, headlineLine3 | demo-images |
 | `blocks/heroes/digital-vision-hero` | DigitalVisionHero | digital vision hero | badgeText, headlineLine1, headlineLine2, gradientWord1, gradientWord2, gradientWord3 | motion |
 | `blocks/heroes/dynamic-photo-slider-hero` | DynamicPhotoSliderHero | dynamic photo slider hero | slides, autoPlayInterval, title, subtitle, ctaText, onCtaClick | demo-images |
 | `blocks/heroes/editorial-architectural-hero` | EditorialArchitecturalHero | editorial architectural hero | topLabel, headline, description, ctaText, secondaryCtaText, paintingStyle |  |
@@ -151,7 +152,6 @@
 | `blocks/heroes/organic-harvest-hero` | OrganicHarvestHero | organic harvest hero | badgeText, title, titleAccent, description, ctaText, theme | demo-images |
 | `blocks/heroes/perspective-corridor-hero` | PerspectiveCorridorHero | perspective corridor hero | headlineTop, headlineBottom, subtitleTop, subtitleBottom, cards, autoplay |  |
 | `blocks/heroes/realtime-inference-hero` | RealtimeInferenceHero | realtime inference hero | badgeText, headlineLine1, headlineLine2, description, primaryBtnText, secondaryBtnText | motion |
-| `blocks/heroes/tailark-dark-hero` | TailarkDarkHero | tailark dark hero | brandName, badgeLabel, badgeText, headlineLine1, headlineLine2, headlineLine3 | demo-images |
 | `blocks/heroes/warm-horizon-hero` | WarmHorizonHero | warm horizon hero | bannerText, headline, subheadline, ctaText, onCtaClick, className |  |
 | `blocks/heroes/work-smarter-ship-faster-hero` | WorkSmarterShipFasterHero | work smarter ship faster hero | headlineWhite, headlineMuted, description, emailPlaceholder, ctaButtonText, imageUrl | demo-images |
 
@@ -262,7 +262,7 @@
 |---|---|---|---|---|
 | `dashboard/kanban/checkout-flow-kanban-board` | CheckoutFlowKanbanBoard | checkout flow kanban board | projectTitle, breadcrumb, initialTasks, className |  |
 | `dashboard/kanban/issue-tracker-backlog-list` | IssueTrackerBacklogList | issue tracker backlog list | initialItems, activeTab, className, onExportClick |  |
-| `dashboard/kanban/linear-platform-kanban-board` | LinearPlatformKanbanBoard | linear platform kanban board | boardTitle, boardSubtitle, members, initialCards, onCardMove, onCardClick |  |
+| `dashboard/kanban/platform-kanban-board` | PlatformKanbanBoard | platform kanban board | boardTitle, boardSubtitle, members, initialCards, onCardMove, onCardClick |  |
 | `dashboard/kanban/sprint-capacity-kanban-board` | SprintCapacityKanbanBoard | sprint capacity kanban board | sprintTitle, sprintSubtitle, initialCards, committedCapacity, buildingCapacity, verifyingCapacity | motion |
 | `dashboard/kanban/workstreams-swimlane-board` | WorkstreamsSwimlaneBoard | workstreams swimlane board | boardTitle, boardSubtitle, stages, swimlanes, initialCards, onCardMove |  |
 

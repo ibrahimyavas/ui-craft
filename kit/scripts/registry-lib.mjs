@@ -54,10 +54,10 @@ export function listItems() {
   return items;
 }
 
-/** Full id: "ui/button", "blocks/heroes/tailark-dark-hero". */
+/** Full id: "ui/button", "blocks/heroes/dark-launch-hero". */
 export const itemId = (i) => [i.collection, i.group, i.name].filter(Boolean).join("/");
 
-/** "button", "ui/button" or "blocks/heroes/tailark-dark-hero" -> src-relative file path. */
+/** "button", "ui/button" or "blocks/heroes/dark-launch-hero" -> src-relative file path. */
 export function findItem(name) {
   const special = { tokens: "styles/tokens.css", themes: "styles/themes.css", theme: "lib/theme.ts" };
   if (special[name]) return special[name];

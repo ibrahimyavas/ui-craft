@@ -22,7 +22,7 @@ export interface ComponentSpec {
 }
 
 export interface CatalogItem {
-  /** "blocks/heroes/tailark-dark-hero" */
+  /** "blocks/heroes/dark-launch-hero" */
   id: string;
   collection: string;
   /** "heroes", "" for top-level files */
