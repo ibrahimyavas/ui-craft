@@ -37,7 +37,7 @@ export interface CatalogItem {
 const schema = schemaJson as Record<string, ComponentSpec[]>;
 
 const modules = import.meta.glob<Record<string, unknown>>([
-  "/src/components/{ui,elements,blocks,dashboard,expressive}/**/*.tsx",
+  "/src/components/{ui,elements,blocks,dashboard,expressive,sdk}/**/*.tsx",
   "!/src/components/**/_*/**",
 ]);
 

@@ -23,6 +23,17 @@ Follow kit conventions so it can be added back to the kit:
 - Radix for anything with focus management (dialog, popover, menu, select, tabs, tooltip). Never hand-roll focus traps.
 - Motion respects `prefers-reduced-motion`; canvases pause off-screen (IntersectionObserver).
 - Realistic default props so it renders alone in the playground.
+- Wrapping a UI SDK component: never re-export the SDK root under the file's own PascalCase name (the playground renders that name as the main component); export it as `<Name>Root` and the styled composition under its own name.
+
+## Behaviour rules (adapted from the UI SDK `ui-sdk` skill, vercel-labs/ui, Apache-2.0)
+
+- **Never hand-roll a widget role.** If a kit, Radix or UI SDK component exists for a listbox, menu, dialog, combobox, tabs, slider, tree…, use it instead of writing `role="…"` and key handling yourself.
+- **Name every control**: a visible label (preferred) or `aria-label`. Icon-only buttons always get `aria-label`. Agents and screen readers find controls by these names.
+- **Contrast**: text 4.5:1; control edges, focus rings and selected/state fills 3:1 against what's next to them.
+- **Key lists by a stable id or value**, never by array index (reordering and removal break focus and state otherwise).
+- **State in the DOM**: style states through `data-*` / `aria-*` attributes (`data-[state=open]:`, `aria-selected:`, `data-[selected]:`) rather than duplicating them in React state and conditional classes.
+- **Value API**: `defaultValue` for uncontrolled, `value` + `onValueChange` for controlled; don't mix both on one instance.
+- **Import narrowly**: per-component entries (`@ui-sdk/react/select`, `@/components/ui/button`), never a library's internals.
 
 Adding it back to the kit (only with the user's OK): copy the file into `<plugin>/kit/src/components/...`, run `node <plugin>/kit/scripts/registry.mjs`, then `node <plugin>/scripts/build-catalog.mjs`. If the user keeps a separate kit repo, offer to copy it there too (ask for its path).
 

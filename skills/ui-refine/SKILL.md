@@ -1,6 +1,6 @@
 ---
 name: ui-refine
-description: Targeted refinement verbs for an existing React/Tailwind UI built on the ui-craft kit - bolder, quieter, distill, typeset, layout, colorize, harden, clarify, adapt, onboard, delight, extract and polish - each a scoped, reversible pass with its own rules, done in the site's tokens and kit components, previewed in the browser before and after. Use when the user wants to change how an existing screen feels or behaves rather than build a new one or get a review - make it bolder, calmer, simpler, more readable, production-ready, mobile-ready, clearer copy, better empty states, final polish. Turkish triggers - daha cesur yap, sakinleştir, sadeleştir, tipografiyi düzelt, boşlukları düzelt, renklendir, sağlamlaştır, metinleri netleştir, mobile uyarla, boş durumlar, onboarding, son rötuş, cilala, bileşenlere ayır.
+description: Targeted refinement verbs for an existing React/Tailwind UI built on the ui-craft kit - bolder, quieter, distill, typeset, layout, colorize, harden, clarify, adapt, onboard, delight, extract, tidy (code) and polish - each a scoped, reversible pass with its own rules, done in the site's tokens and kit components, previewed in the browser before and after. Use when the user wants to change how an existing screen feels or behaves rather than build a new one or get a review - make it bolder, calmer, simpler, more readable, production-ready, mobile-ready, clearer copy, better empty states, final polish. Turkish triggers - daha cesur yap, sakinleştir, sadeleştir, tipografiyi düzelt, boşlukları düzelt, renklendir, sağlamlaştır, metinleri netleştir, mobile uyarla, boş durumlar, onboarding, son rötuş, cilala, bileşenlere ayır, kodu temizle.
 ---
 
 # ui-refine
@@ -37,6 +37,7 @@ Rules and numbers for each are in `references/verbs.md`.
 | **onboard** | First run or empty states feel dead | Shortest path to the first success; five-part empty states |
 | **delight** | A rare, meaningful moment deserves character | Smallest mechanism, never blocks, never on frequent actions |
 | **extract** | Same pattern or hard-coded value repeated 3+ times | Move it into a kit component or token; migrate all uses |
+| **tidy** | Generated code is noisy: narrating comments, defensive checks, vague names | Code-level unslop on the changed files; behaviour and public names unchanged |
 | **polish** | Final pass before shipping | Fix drift, missing states and small defects; never a covert redesign |
 
 Animation verbs (animate, overdrive) belong to **ui-motion**; reviews and scores belong to **ui-review**.

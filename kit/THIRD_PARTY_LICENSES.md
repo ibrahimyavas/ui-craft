@@ -25,6 +25,12 @@ Copyright (c) 2023 shadcn. https://github.com/shadcn-ui/ui
 
 Component anatomy (Radix + cva + `cn`) and the combobox pattern.
 
+## UI SDK / vercel-labs/ui (Apache License 2.0)
+
+Copyright 2026 Vercel, Inc. https://github.com/vercel-labs/ui
+
+`@ui-sdk/react` and `@ui-sdk/core` (pinned 0.1.0-beta.24) are used as npm dependencies, not copied. The files in `src/components/sdk/` are ui-craft compositions that import them and add kit styling. Guidance adapted (rewritten) from its `ui-sdk` and `ui-sdk-unslop` skills: behaviour rules in `skills/ui-build/references/components.md` and the `tidy` verb in `skills/ui-refine`.
+
 ## impeccable (Apache License 2.0)
 
 Copyright 2025 Paul Bakaus. https://github.com/pbakaus/impeccable

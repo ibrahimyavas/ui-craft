@@ -1,6 +1,6 @@
 ---
 name: ui-build
-description: Build React + Tailwind interfaces (pages, sections, components, dashboards) from the user's own component kit (340+ parts) and a palette, font pairing and radius. Runs a preview-and-decide round, writes a plan and waits for approval, then copies kit components, generates the theme and verifies in a browser. Use whenever the user asks to build, design, redesign or style a UI, landing page, website section, form, dashboard, admin panel or component library usage. Turkish triggers - arayüz yap, arayüz tasarla, sayfa yap, landing page, bileşen, komponent, dashboard, panel, tema, renk paleti, font seç, tasarım sistemi, UI kit.
+description: Build React + Tailwind interfaces (pages, sections, components, dashboards) from the user's own component kit (348 parts) and a palette, font pairing and radius. Runs a preview-and-decide round, writes a plan and waits for approval, then copies kit components, generates the theme and verifies in a browser. Use whenever the user asks to build, design, redesign or style a UI, landing page, website section, form, dashboard, admin panel or component library usage. Turkish triggers - arayüz yap, arayüz tasarla, sayfa yap, landing page, bileşen, komponent, dashboard, panel, tema, renk paleti, font seç, tasarım sistemi, UI kit.
 ---
 
 # ui-build
@@ -41,7 +41,13 @@ Font pairing ids map to `FONT_PAIRINGS` in `kit/src/lib/theme.ts` (e.g. Fraunces
 
 First write the site's five-line **direction** (Product, Character, World, Moments, Signature; rules and banned words in `references/anti-slop.md` §1) and run its template test. The direction decides where colour, texture and motion are allowed (only the Moments) and what the hero shows (from the World).
 
-Then write the direction, the decisions, page/section list (with kit ids), motion moments and any new components into a plan:
+Then write the direction, the decisions, page/section list (with kit ids), motion moments and any new components into a plan.
+
+The plan must also **ask, not assume**, two things when they apply (see `references/sdk-components.md`):
+- **Beta components**: if a section needs a rating, colour picker, segmented date/time input, image crop, resizable panels, carousel or styled scroll area, list the UI SDK option (`sdk-beta` in the catalog, beta, pinned) next to its stable alternative and ask which to use. Never pick an `sdk-beta` item silently.
+- **Agent bridge**: if the site has forms or controls an AI assistant might operate, offer the optional UI SDK agent bridge, saying that it only reaches UI SDK components.
+
+Plan tooling:
 - Preferred: enter plan mode (`EnterPlanMode`), write the plan, `ExitPlanMode` for approval.
 - Else, if the `writing-plans` skill is available, use it.
 - Else, write `ui-plan.md` from `references/plan-template.md` and ask for a yes.
@@ -70,6 +76,7 @@ If you wrote a reusable component, offer to add it to the kit: copy into `<plugi
 ## References
 - `references/kit-catalog.md` — every kit component (id, export, props, tags)
 - `references/external-sources.md` — licensed libraries to port from when the kit has no match
+- `references/sdk-components.md` — UI SDK beta components (ask in the plan), setup, styling contract, agent bridge
 - Diagrams (architecture, flow, timeline, quadrant…) → the **ui-diagram** skill
 - `references/tokens.md` — token roles, palette → theme, type, radius, spacing
 - `references/components.md` — kit-first workflow, new-component conventions, interaction details

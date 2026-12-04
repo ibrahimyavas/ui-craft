@@ -34,6 +34,10 @@ Use when plan mode and the writing-plans skill are unavailable. Write it to the 
 - Hero: <recipe> — lead / support / still, total duration
 - Transitions: <page | scroll | enter-exit> — where and why
 
+## Questions for the user (answer before approval)
+- Beta components: <section> needs a <rating / colour picker / date input / cropper / resizable / carousel / scroll area>. A) UI SDK `sdk/<name>` (beta, pinned) or B) <stable alternative>?
+- Agent bridge (only if relevant): should an AI assistant be able to operate <these controls>? It reaches only UI SDK components.
+
 ## New components
 - <name>: why nothing in the kit fits; add back to kit? (ask)
 

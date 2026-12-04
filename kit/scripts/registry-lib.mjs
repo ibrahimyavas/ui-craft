@@ -8,7 +8,7 @@ export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "
 export const SRC = path.join(ROOT, "src");
 
 /** Folders whose files can be added by name. Order decides which wins on a name clash. */
-export const COLLECTIONS = ["ui", "elements", "blocks", "dashboard", "expressive"];
+export const COLLECTIONS = ["ui", "elements", "blocks", "dashboard", "expressive", "sdk"];
 
 /** Always copied: every component relies on these. */
 export const BASE_FILES = ["lib/utils.ts", "styles/tokens.css", "hooks/use-reveal.ts"];
@@ -117,6 +117,9 @@ export function resolve(names) {
     p.forEach((x) => packages.add(x));
     local.forEach((x) => !files.has(x) && queue.push(x));
   }
+  // Peer dependencies a package needs installed next to it (not visible in imports).
+  const COMPANIONS = { "@ui-sdk/react": ["@ui-sdk/core"] };
+  for (const [pkg, extra] of Object.entries(COMPANIONS)) if (packages.has(pkg)) extra.forEach((x) => packages.add(x));
 
   return {
     files: [...files].sort(),

@@ -3210,6 +3210,73 @@
       "packages": [
         "@phosphor-icons/react@^2.1.10"
       ]
+    },
+    "sdk/carousel": {
+      "files": [
+        "components/sdk/carousel.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@ui-sdk/core@0.1.0-beta.24",
+        "@ui-sdk/react@0.1.0-beta.24"
+      ]
+    },
+    "sdk/color-picker": {
+      "files": [
+        "components/sdk/color-picker.tsx",
+        "components/ui/input.tsx"
+      ],
+      "packages": [
+        "@ui-sdk/core@0.1.0-beta.24",
+        "@ui-sdk/react@0.1.0-beta.24"
+      ]
+    },
+    "sdk/date-input": {
+      "files": [
+        "components/sdk/date-input.tsx"
+      ],
+      "packages": [
+        "@ui-sdk/core@0.1.0-beta.24",
+        "@ui-sdk/react@0.1.0-beta.24"
+      ]
+    },
+    "sdk/image-cropper": {
+      "files": [
+        "components/sdk/image-cropper.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@ui-sdk/core@0.1.0-beta.24",
+        "@ui-sdk/react@0.1.0-beta.24"
+      ]
+    },
+    "sdk/rating": {
+      "files": [
+        "components/sdk/rating.tsx"
+      ],
+      "packages": [
+        "@phosphor-icons/react@^2.1.10",
+        "@ui-sdk/core@0.1.0-beta.24",
+        "@ui-sdk/react@0.1.0-beta.24"
+      ]
+    },
+    "sdk/resizable": {
+      "files": [
+        "components/sdk/resizable.tsx"
+      ],
+      "packages": [
+        "@ui-sdk/core@0.1.0-beta.24",
+        "@ui-sdk/react@0.1.0-beta.24"
+      ]
+    },
+    "sdk/scroll-area": {
+      "files": [
+        "components/sdk/scroll-area.tsx"
+      ],
+      "packages": [
+        "@ui-sdk/core@0.1.0-beta.24",
+        "@ui-sdk/react@0.1.0-beta.24"
+      ]
     }
   }
 }

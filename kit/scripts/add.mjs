@@ -74,9 +74,23 @@ for (const f of files) {
 }
 
 console.log(`\n${copied} ${dry ? "to copy" : "copied"}, ${skipped} skipped.`);
-if (packages.length) console.log(`\nInstall:\n  npm i ${packages.join(" ")}`);
+// Pre-release packages (e.g. the UI SDK beta) must stay pinned: npm would otherwise save "^x.y.z-beta.n",
+// which lets a later beta in. Print them on their own --save-exact line.
+const isPre = (p) => /@[^@]*\d+\.\d+\.\d+-/.test(p);
+const stable = packages.filter((p) => !isPre(p));
+const pinned = packages.filter(isPre).map((p) => p.replace(/@\^|@~/, "@"));
+if (packages.length) {
+  console.log(`\nInstall:`);
+  if (stable.length) console.log(`  npm i ${stable.join(" ")}`);
+  if (pinned.length) console.log(`  npm i --save-exact ${pinned.join(" ")}`);
+}
+const usesSdk = files.some((f) => f.startsWith("components/sdk/"));
 console.log(`
 Then, once per project:
   1. In your main CSS file:   @import "tailwindcss";  @import "./styles/tokens.css";
   2. Point "@/*" at src/* in tsconfig paths and your bundler alias.
   3. Wrap the app in <TooltipProvider> if you use tooltips, and mount <Toaster /> for toasts.`);
+if (usesSdk) {
+  console.log(`  4. UI SDK (beta) items: put  @import "@ui-sdk/core/layer.css";  as the FIRST line of that CSS file
+     (above tailwindcss), and keep the @ui-sdk versions pinned. React 19+ required.`);
+}

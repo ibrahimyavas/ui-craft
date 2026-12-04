@@ -7,7 +7,7 @@ A Claude Code plugin for building React + Tailwind interfaces on a personal comp
 | `ui-build` | Per-site decision round with live previews (palette, fonts, radius, dashboard layout) → five-line direction → plan and approval → kit-first build with the anti-slop passes → browser verification |
 | `ui-motion` | Animated heroes (text choreography, gradient/texture, media, product demo), page/route, scroll and enter/exit transitions on named presets, gated by motion intensity; optional MP4 via the `video` skill |
 | `ui-review` | Audit for generated-UI tells (heavy / light / none), scored UX critique (/40) and technical audit (/20), P0–P3 findings, before/after screenshots |
-| `ui-refine` | Scoped verbs on an existing screen: bolder, quieter, distill, typeset, layout, colorize, harden, clarify, adapt, onboard, delight, extract, polish |
+| `ui-refine` | Scoped verbs on an existing screen: bolder, quieter, distill, typeset, layout, colorize, harden, clarify, adapt, onboard, delight, extract, tidy (code), polish |
 | `ui-style-extract` | Screenshot/photo/URL → design language → mapped onto kit tokens and components (uses `taste-skill:image-to-code` when installed) |
 | `ui-diagram` | Architecture, flow, sequence, timeline, quadrant and more as accessible inline SVG in the site's own tokens, with a geometry/budget checker |
 
@@ -25,13 +25,15 @@ From a local clone: `/plugin marketplace add <path-to-clone>`, then the same ins
 ## What's inside
 
 ```
-kit/                     341 components (React 19, Tailwind 4, Radix, Phosphor) + tokens, theme engine, add script
+kit/                     348 components (React 19, Tailwind 4, Radix, Phosphor) + tokens, theme engine, add script
   THIRD_PARTY_LICENSES.md
   src/lib/motion.ts      named motion presets (EASE, DUR, SPRING, TWEEN, FROM, stagger, reduce)
   src/hooks/use-view-transition.ts
   src/components/expressive/…   split-headline, gradient-texture-background, hero-motion.css (20 textures)
   src/components/ui/…           combobox, number-field, tag-input, tree
   src/components/dashboard/charts/…   bar-list, category-bar (ported from Tremor)
+  src/components/sdk/…          rating, color-picker, date/time input, image-cropper, resizable, carousel, scroll-area
+                                on UI SDK (beta, pinned 0.1.0-beta.24); ui-build asks in the plan before using them
 scripts/
   palette-to-theme.mjs   5-stop palette → contrast-checked kit theme (light + dark, optional radius)
   build-catalog.mjs      kit registry → skills/ui-build/references/kit-catalog.md
@@ -69,6 +71,7 @@ Rules and patterns studied and rewritten in our own words (no text copied):
 - [leonxlnx/taste-skill](https://github.com/leonxlnx/taste-skill) (MIT): anti-slop rules and browser verification loop
 - [heydamir/unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky (CC BY 4.0): the direction format, audit signs, nine passes and final checklist in `skills/ui-build/references/anti-slop.md` are adapted from it
 - [pbakaus/impeccable](https://github.com/pbakaus/impeccable) by Paul Bakaus (Apache-2.0): the craft floor in `anti-slop.md` §5, the ui-refine verbs and the ui-review scoring rubric are adapted from its guidance (rewritten, no files copied)
+- [vercel-labs/ui](https://github.com/vercel-labs/ui) (UI SDK, Apache-2.0): `kit/src/components/sdk/*` wrap its React components as a pinned dependency; the behaviour rules in `components.md` and the ui-refine `tidy` verb are adapted from its skills
 - [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) (MIT): geometry, connector, label and budget rules in `skills/ui-diagram`
 - Google AI Studio's guide "AI UI design: 8 ways to make vibe-coded apps look better": style extraction and decluttering ideas
 

@@ -75,6 +75,14 @@ Adapted from pbakaus/impeccable (Apache-2.0), rewritten for ui-craft's kit, toke
 - Prefer an existing kit component or token; otherwise create one following `components.md`, migrate every instance, check visual parity, delete the old code. Offer to add new components back to the kit.
 - Must not: abstract one-offs or things that differ in intent; make components so generic they lose meaning; mint a token per value.
 
+## tidy (code, not visuals)
+Adapted from the UI SDK `ui-sdk-unslop` skill (vercel-labs/ui, Apache-2.0). Scope: the files this work changed (git diff) unless the user names others. Behaviour and public names do not change.
+- Comments: delete ones that restate the next line, the name or the type; cut design explanations to the one fact the code can't show; anything over 3 lines becomes its reason or goes. Delete history/task narration ("now we…", "fixed the bug where…", "as requested"), section banners (split the file instead), and hedge or sales words (robust, seamless, simply, just, ensure, leverage, utilize, note that).
+- Keep: a short *why* (browser bug, WAI-ARIA rule, trade-off, spec link), tool directives (`eslint-disable`, `@__PURE__`), JSDoc on exported props that says more than the name (default, unit, when it's called).
+- Code: delete defensive checks the types already rule out (`if (!items)` on `Item[]`, `?? []` on a value that can't be undefined, try/catch around code that can't throw); a cast or `!` needs a reason or a better type; inline one-caller helpers and pure rename wrappers; rename vague names (`data`, `result`, `temp`, `flag`, `item2`) to what they hold; delete options nobody passes and one-setting config objects; delete logs, probes and commented-out code.
+- Then: type-check, lint and format with the project's scripts and check their exit codes; reread each remaining comment and delete it if the code reads the same without it; revert any change that doesn't make the code clearer.
+- Must not: rename public exports or props, change behaviour, or strip the header comment that kit files use for the catalog (`// ui-craft: …` / `// Ported from …`).
+
 ## polish
 - Read the site's decisions; classify each drift: missing token, one-off implementation, conceptual mismatch, local defect.
 - Triage in order: broken or blocked tasks and inaccessible paths → missing states → flow and hierarchy drift → visual and motion detail → cleanup.
