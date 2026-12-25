@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Defterim · Fiyatlar</title>
+<style>
+:root{--bg:#ffffff;--surface:#ffffff;--text:#1c2b2a;--muted:#5d6e6c;--line:#e2e8e7;--primary:#0f766e;--primary-text:#ffffff;--accent:#f59e0b;--radius:14px}
+[data-theme="dark"]{--bg:#0c1413;--surface:#141f1e;--text:#e8f0ef;--muted:#9db0ad;--line:#243230;--primary:#2dd4bf;--primary-text:#06201d;--accent:#fbbf24}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 "Segoe UI",system-ui,sans-serif}
+.site-header{position:sticky;top:0;z-index:10;background:var(--surface);border-bottom:1px solid var(--line)}
+.bar{max-width:1080px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;gap:28px}
+.brand{font-weight:700;font-size:18px}
+.bar nav{display:flex;gap:20px;margin-left:auto}
+.bar a{color:var(--muted);text-decoration:none}
+main{max-width:1080px;margin:0 auto;padding:72px 24px}
+h1{font-size:44px;line-height:1.1;margin:0 0 12px;letter-spacing:-.02em}
+.lead{color:var(--muted);max-width:52ch;margin:0 0 28px}
+.period{display:flex;gap:8px;margin-bottom:28px}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.plan{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.plan h2{margin:0;font-size:20px}
+.price{font-size:36px;font-weight:700;margin:12px 0 4px}
+.note{color:var(--muted);font-size:14px;margin:0 0 20px}
+.plan ul{padding-left:18px;margin:0 0 24px}
+.btn{font:inherit;font-weight:600;padding:11px 18px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--text);cursor:pointer}
+.btn-primary{background:var(--primary);color:var(--primary-text);border-color:var(--primary)}
+.plan .btn{width:100%}
+table{width:100%;border-collapse:collapse;margin-top:64px}
+th,td{text-align:left;padding:12px;border-bottom:1px solid var(--line)}
+@media(max-width:800px){.plans{grid-template-columns:1fr}.bar nav{display:none}h1{font-size:34px}.bar{justify-content:space-between}}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="bar"><span class="brand">Defterim</span><nav><a href="#plans">Planlar</a><a href="#compare">Karşılaştır</a></nav><button class="btn" id="theme" type="button">Temayı değiştir</button></div></header>
+<main>
+<h1>İşine uygun planı seç</h1>
+<p class="lead">Fatura, gider ve tahsilat takibi tek yerde. İstediğin zaman plan değiştirebilirsin.</p>
+<div class="period"><button class="btn btn-primary" id="monthly" type="button" aria-pressed="true">Aylık</button><button class="btn" id="yearly" type="button" aria-pressed="false">Yıllık</button></div>
+<section class="plans" id="plans">
+<article class="plan"><h2>Başlangıç</h2><p class="price" data-m="0 ₺" data-y="0 ₺">0 ₺</p><p class="note">Tek kişi için</p><ul><li>Ayda 10 fatura</li><li>Gider takibi</li></ul><button class="btn" type="button">Ücretsiz başla</button></article>
+<article class="plan featured"><h2>Büyüyen</h2><p class="price" data-m="249 ₺" data-y="199 ₺">249 ₺</p><p class="note">Küçük ekipler için, aylık</p><ul><li>Sınırsız fatura</li><li>5 kullanıcı</li><li>Banka eşleştirme</li></ul><button class="btn btn-primary" type="button">Planı seç</button></article>
+<article class="plan"><h2>Kurumsal</h2><p class="price" data-m="899 ₺" data-y="749 ₺">899 ₺</p><p class="note">Çok şubeli işletmeler, aylık</p><ul><li>Sınırsız kullanıcı</li><li>Yetki yönetimi</li></ul><button class="btn" type="button" disabled>Yakında</button></article>
+</section>
+<table id="compare"><thead><tr><th>Özellik</th><th>Başlangıç</th><th>Büyüyen</th><th>Kurumsal</th></tr></thead><tbody><tr><td>Fatura</td><td>10</td><td>Sınırsız</td><td>Sınırsız</td></tr><tr><td>Kullanıcı</td><td>1</td><td>5</td><td>Sınırsız</td></tr><tr><td>Banka eşleştirme</td><td>Yok</td><td>Var</td><td>Var</td></tr></tbody></table>
+</main>
+<script>
+const root=document.documentElement;
+document.getElementById("theme").onclick=()=>{root.dataset.theme=root.dataset.theme==="dark"?"light":"dark"};
+if(location.hash==="#dark")root.dataset.theme="dark";
+const m=document.getElementById("monthly"),y=document.getElementById("yearly");
+function set(k){document.querySelectorAll(".price").forEach(p=>p.textContent=p.dataset[k]);m.classList.toggle("btn-primary",k==="m");y.classList.toggle("btn-primary",k==="y");m.setAttribute("aria-pressed",k==="m");y.setAttribute("aria-pressed",k==="y")}
+m.onclick=()=>set("m");y.onclick=()=>set("y");
+</script>
+</body></html>

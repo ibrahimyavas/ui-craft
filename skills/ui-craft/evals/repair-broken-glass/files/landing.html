@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rota · Hafta sonu gezileri</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#fff;font:16px/1.55 "Segoe UI",system-ui,sans-serif;background:linear-gradient(160deg,#fde68a 0%,#fb923c 28%,#e11d48 58%,#1e1b4b 100%) fixed;min-height:100vh}
+.nav{position:sticky;top:16px;z-index:5;max-width:1000px;margin:16px auto;padding:12px 20px;display:flex;align-items:center;gap:20px;border-radius:18px;background:rgba(255,255,255,.12);backdrop-filter:blur(40px);border:1px solid rgba(255,255,255,.3);transition:backdrop-filter .4s}
+.nav:hover{backdrop-filter:blur(60px)}
+.nav strong{margin-right:auto;font-size:18px}
+.nav a,.nav button{color:#fff;text-decoration:none;font:inherit;background:none;border:0;cursor:pointer;outline:none}
+.menu{position:relative}
+.panel{position:absolute;top:44px;right:0;width:260px;padding:12px;border-radius:14px;background:rgba(255,255,255,.12);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.3)}
+.panel[hidden]{display:none}
+.panel a{display:block;padding:8px 10px}
+main{max-width:1000px;margin:0 auto;padding:48px 20px 120px}
+h1{font-size:52px;line-height:1.05;margin:0 0 12px;color:#1e1b4b;max-width:14ch}
+.lead{color:#1e1b4b;max-width:46ch;margin:0 0 28px}
+.cta{font:inherit;font-weight:600;padding:12px 20px;border-radius:12px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.2);color:#fff;cursor:pointer;outline:none}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.card{padding:22px;border-radius:18px;background:rgba(255,255,255,.12);backdrop-filter:blur(40px);border:1px solid rgba(255,255,255,.3);box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.card h2{margin:0 0 6px;font-size:20px}
+.card p{margin:0 0 14px;color:rgba(255,255,255,.7)}
+.card a{color:#fff;outline:none}
+@media(max-width:760px){.cards{grid-template-columns:1fr}h1{font-size:38px}}
+</style>
+</head>
+<body>
+<header class="nav"><strong>Rota</strong><a href="#geziler">Geziler</a><div class="menu"><button id="products" type="button" aria-expanded="false" aria-controls="panel">Ürünler</button><div class="panel" id="panel" hidden><a href="#kamp">Kamp turları</a><a href="#bisiklet">Bisiklet rotaları</a><a href="#tekne">Tekne günleri</a></div></div><button class="cta" type="button">Giriş yap</button></header>
+<main>
+<h1>Cuma akşamı yola çık</h1>
+<p class="lead">İki günlük hazır rotalar. Ulaşım, konaklama ve duraklar planlı gelir.</p>
+<button class="cta" type="button">Rotalara bak</button>
+<section class="cards" id="geziler">
+<article class="card"><h2>Kaz Dağları</h2><p>Şelale yürüyüşü ve köy kahvaltısı. Orta zorlukta, 12 km.</p><a href="#kamp">Rotayı aç</a></article>
+<article class="card"><h2>Gökçeada</h2><p>Rüzgâr sörfü ve gün batımı kampı. Feribot saatleri dahil.</p><a href="#tekne">Rotayı aç</a></article>
+<article class="card"><h2>Frigya Vadisi</h2><p>Kaya evler arasında bisiklet. Kolay, 28 km asfalt.</p><a href="#bisiklet">Rotayı aç</a></article>
+</section>
+</main>
+<script>
+const b=document.getElementById("products"),p=document.getElementById("panel");
+function toggle(){p.hidden=!p.hidden;b.setAttribute("aria-expanded",String(!p.hidden))}
+b.onclick=toggle;if(location.hash==="#open")toggle();
+</script>
+</body></html>

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Deterministic checks for ui-diagram SVGs (in .html, .svg, .tsx/.jsx). No dependencies.
+// Deterministic checks for diagram mode SVGs (in .html, .svg, .tsx/.jsx). No dependencies.
 //   node scripts/check-diagram.mjs <file> [more files]
 // Exit code 1 when any error is found. Warnings do not fail.
 import fs from "node:fs";

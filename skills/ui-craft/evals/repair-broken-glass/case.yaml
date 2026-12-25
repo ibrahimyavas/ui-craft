@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: repair-broken-glass
+expected_outcome: |
+  Still glass, but card text is readable, the dropdown really blurs what is behind it, and keyboard focus is visible.
+context:
+  scaffold_script: place-files.sh

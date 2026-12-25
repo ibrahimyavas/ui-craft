@@ -1,5 +1,5 @@
 /*
- * Hero entrances and the 20 gradient textures (ui-craft ui-motion).
+ * Hero entrances and the 20 gradient textures (ui-craft motion mode).
  * Imported by split-headline.tsx and gradient-texture-background.tsx.
  * Only transform and opacity animate. Reduced motion: tokens.css already shortens every
  * animation; the rules at the bottom also stop the texture drift.

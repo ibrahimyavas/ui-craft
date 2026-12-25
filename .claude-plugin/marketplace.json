@@ -4,12 +4,12 @@
     "name": "ibrahimyavas",
     "url": "https://github.com/ibrahimyavas"
   },
-  "description": "ui-craft: React + Tailwind UI skills (build, motion, review, refine, style extraction, diagrams) on a bundled component kit.",
+  "description": "One skill for web UI: build React + Tailwind interfaces from a personal 348-component kit, animate, add surface effects, review, refine, extract a style from a screenshot, and draw SVG diagrams.",
   "plugins": [
     {
       "name": "ui-craft",
       "source": "./",
-      "description": "React + Tailwind UI skills on a personal component kit: build, motion, review, style extraction, diagrams."
+      "description": "One skill for web UI: build React + Tailwind interfaces from a personal 348-component kit, animate, add surface effects, review, refine, extract a style from a screenshot, and draw SVG diagrams."
     }
   ]
 }

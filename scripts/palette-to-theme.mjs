@@ -8,13 +8,13 @@
 //   node scripts/palette-to-theme.mjs --hex "#112233,#334455,#5577aa,#aabbcc,#f0f4f8" --name mine --default
 //
 // Output is a CSS file to import after kit tokens.css. It also defines --gradient-<slug> and
-// --texture-<slug> (a name; see ui-motion references/textures.md for the CSS of each texture).
+// --texture-<slug> (a name; see motion mode references/textures.md for the CSS of each texture).
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const PAL_DIR = path.join(ROOT, "skills", "ui-build", "palettes");
+const PAL_DIR = path.join(ROOT, "skills", "ui-craft", "build", "palettes");
 
 /* ---------- palettes ---------- */
 function loadPalettes() {

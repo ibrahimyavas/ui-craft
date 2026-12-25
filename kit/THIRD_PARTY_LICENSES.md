@@ -29,13 +29,13 @@ Component anatomy (Radix + cva + `cn`) and the combobox pattern.
 
 Copyright 2026 Vercel, Inc. https://github.com/vercel-labs/ui
 
-`@ui-sdk/react` and `@ui-sdk/core` (pinned 0.1.0-beta.24) are used as npm dependencies, not copied. The files in `src/components/sdk/` are ui-craft compositions that import them and add kit styling. Guidance adapted (rewritten) from its `ui-sdk` and `ui-sdk-unslop` skills: behaviour rules in `skills/ui-build/references/components.md` and the `tidy` verb in `skills/ui-refine`.
+`@ui-sdk/react` and `@ui-sdk/core` (pinned 0.1.0-beta.24) are used as npm dependencies, not copied. The files in `src/components/sdk/` are ui-craft compositions that import them and add kit styling. Guidance adapted (rewritten) from its `ui-sdk` and `ui-sdk-unslop` skills: behaviour rules in `skills/ui-craft/build/references/components.md` and the `tidy` verb in `skills/ui-craft/refine`.
 
 ## impeccable (Apache License 2.0)
 
 Copyright 2025 Paul Bakaus. https://github.com/pbakaus/impeccable
 
-Design guidance (not code) adapted and rewritten in ui-craft's skills: the craft floor in `skills/ui-build/references/anti-slop.md` §5, the verbs in `skills/ui-refine`, and the scoring rubric in `skills/ui-review`. No impeccable files are included. Changes: rewritten for the ui-craft kit and tokens, reconciled with per-site decisions (eyebrows only as a declared signature, textures only as the hero moment, per-site radius).
+Design guidance (not code) adapted and rewritten in ui-craft's skills: the craft floor in `skills/ui-craft/build/references/anti-slop.md` §5, the verbs in `skills/ui-craft/refine`, and the scoring rubric in `skills/ui-craft/review`. No impeccable files are included. Changes: rewritten for the ui-craft kit and tokens, reconciled with per-site decisions (eyebrows only as a declared signature, textures only as the hero moment, per-site radius).
 
 ## MIT License text (applies to the MIT entries above)
 

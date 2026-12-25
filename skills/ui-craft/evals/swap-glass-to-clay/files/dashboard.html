@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minik Kaşif</title>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<style type="text/tailwindcss">
+@theme{--color-sky:#38bdf8;--color-sun:#facc15;--color-coral:#fb7185;--color-leaf:#4ade80;--color-ink:#1e1b4b}
+</style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-sky via-indigo-400 to-coral font-sans text-white">
+<div class="mx-auto max-w-5xl p-6">
+<header class="flex items-center gap-4 rounded-2xl border border-white/30 bg-white/15 px-5 py-3 shadow-lg backdrop-blur-xl">
+<span class="text-xl font-bold">Minik Kaşif</span>
+<span class="ml-auto text-sm text-white/80">Merhaba Ada</span>
+<button type="button" class="rounded-lg border border-white/40 bg-white/20 px-4 py-2 text-sm backdrop-blur-md hover:bg-white/30">Çıkış</button>
+</header>
+<section class="mt-6 grid gap-5 md:grid-cols-3">
+<article class="rounded-2xl border border-white/30 bg-white/15 p-5 shadow-xl backdrop-blur-xl"><h2 class="text-lg font-semibold">Sayılar</h2><p class="mt-1 text-sm text-white/80">12 oyunun 8'i bitti</p><div class="mt-4 h-3 rounded-full bg-white/20"><div class="h-3 w-2/3 rounded-full bg-sun"></div></div><button type="button" class="mt-5 w-full rounded-lg border border-white/40 bg-white/25 py-2.5 font-semibold backdrop-blur-md hover:bg-white/35" data-game="numbers">Devam et</button></article>
+<article class="rounded-2xl border border-white/30 bg-white/15 p-5 shadow-xl backdrop-blur-xl"><h2 class="text-lg font-semibold">Harfler</h2><p class="mt-1 text-sm text-white/80">10 oyunun 3'ü bitti</p><div class="mt-4 h-3 rounded-full bg-white/20"><div class="h-3 w-[30%] rounded-full bg-leaf"></div></div><button type="button" class="mt-5 w-full rounded-lg border border-white/40 bg-white/25 py-2.5 font-semibold backdrop-blur-md hover:bg-white/35" data-game="letters">Devam et</button></article>
+<article class="rounded-2xl border border-white/30 bg-white/15 p-5 shadow-xl backdrop-blur-xl"><h2 class="text-lg font-semibold">Renkler</h2><p class="mt-1 text-sm text-white/80">Harfler bitince açılır</p><div class="mt-4 h-3 rounded-full bg-white/20"></div><button type="button" disabled class="mt-5 w-full rounded-lg border border-white/40 bg-white/10 py-2.5 font-semibold text-white/50 backdrop-blur-md" data-game="colors">Kilitli</button></article>
+</section>
+<section class="mt-5 rounded-2xl border border-white/30 bg-white/15 p-5 shadow-xl backdrop-blur-xl">
+<label for="friend" class="font-semibold">Arkadaş ekle</label>
+<div class="mt-3 flex gap-3"><input id="friend" placeholder="Arkadaşının kodu" class="w-full rounded-lg border border-white/40 bg-white/15 px-4 py-2.5 placeholder:text-white/60 backdrop-blur-md"><button id="add" type="button" class="rounded-lg bg-white px-6 font-semibold text-ink hover:bg-white/90">Ekle</button></div>
+<p id="msg" class="mt-2 text-sm text-white/80" role="status"></p>
+</section>
+</div>
+<script>
+document.getElementById("add").onclick=()=>{const v=document.getElementById("friend").value.trim();document.getElementById("msg").textContent=v?v+" eklendi":"Önce bir kod yaz"};
+</script>
+</body></html>

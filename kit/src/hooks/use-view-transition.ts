@@ -21,7 +21,7 @@ export interface ViewTransitionOptions {
  *   startTransition(() => navigate("/about"));            // React Router
  *
  * Shared elements: give the same `style={{ viewTransitionName: "card-42" }}` to the element on
- * both pages (unique per page). Styles for ::view-transition-* live in ui-motion
+ * both pages (unique per page). Styles for ::view-transition-* live in motion mode
  * references/page-transitions.md.
  */
 export function useViewTransition() {
