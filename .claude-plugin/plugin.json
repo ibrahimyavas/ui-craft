@@ -1,6 +1,6 @@
 {
   "name": "ui-craft",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "One skill for web UI: build React + Tailwind interfaces from a personal 348-component kit, animate, add surface effects, review, refine, extract a style from a screenshot, and draw SVG diagrams.",
   "author": {
     "name": "ibrahimyavas",

@@ -35,4 +35,4 @@ When the user names one of these, this is what they mean and how to build it. Us
 .halftone::after { content: ""; position: absolute; inset: 0; background: radial-gradient(circle, #000, #fff) 0 0 / 6px 6px; mix-blend-mode: screen; opacity: .6; }
 ```
 
-Measure the text against the scrim over the brightest photo it will carry, with `<plugin>/scripts/contrast.mjs`.
+Measure the text against the scrim over the brightest photo it will carry, with `<skill>/scripts/contrast.mjs`.

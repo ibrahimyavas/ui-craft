@@ -4,7 +4,7 @@
 
 **How to use**
 - Search this file for the part you need (Ctrl-F the noun: "pricing", "sidebar", "table", "hero", "toast"...).
-- Copy it into the project: `node <plugin>/kit/scripts/add.mjs <id> --to <project>/src` (add `--dry-run` first to see files and the npm line).
+- Copy it into the project: `node <skill>/kit/scripts/add.mjs <id> --to <project>/src` (add `--dry-run` first to see files and the npm line).
 - Tags: **motion** = has its own animation, **canvas** = draws on canvas (pauses off-screen), **chart** = uses recharts, **radix** = Radix primitive, **sdk-beta** = built on the UI SDK beta (ask in the plan before using; see build mode `references/sdk-components.md`), **demo-images** = default props hotlink stock photos that MUST be replaced with project assets.
 - Props listed are the first few of the main export; read the file for the full API.
 

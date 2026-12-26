@@ -13,9 +13,9 @@ Builds UI the way the user's kit is built: React 19, Tailwind 4, Radix, Phosphor
 
 Every site gets its own palette, fonts, radius and layout. **Run this round for each new site or project, every time.** Never carry over a previous site's choices as defaults and never store choices in the plugin; they live only in that project (`src/styles/theme.css` and its `ui-plan.md`). Within one project, reuse what that project's `ui-plan.md` already records.
 
-Ask in this order, one `AskUserQuestion` per topic, and **do not continue until each is answered**:
+Ask in this order, one question per topic (`AskUserQuestion` or your question tool; otherwise numbered options in chat), and **do not continue until each is answered**:
 
-1. **Palette.** Run `node <plugin>/scripts/palette-to-theme.mjs --list`. Open `skills/ui-craft/build/preview/preview.html` (browser pane or the user's browser) so they see every palette as light/dark UI samples. Offer 3–4 that fit the brief plus "another one / my own hex". User palettes are marked approximate: say so.
+1. **Palette.** Run `node <skill>/scripts/palette-to-theme.mjs --list`. Open `build/preview/preview.html` (your browser or the user's) so they see every palette as light/dark UI samples. Offer 3–4 that fit the brief plus "another one / my own hex". User palettes are marked approximate: say so.
 2. **Fonts.** Show the preview's font section; offer pairings that fit the chosen direction (`references/style-directions.md`), sourced from `FONT_PAIRINGS` in `kit/src/lib/theme.ts`.
 3. **Radius.** Keskin 0px / Hafif 4px / Dengeli 8px / Yumuşak 12px / Çok yumuşak 16px + pill (button/input radius; multipliers 0 / 0.667 / 1.333 / 2 / 2.667).
 4. **Dashboard layout** (only if the work includes app screens): sidebar+topbar, topbar, bento KPI, dense table.
@@ -42,7 +42,7 @@ The plan must also **ask, not assume**, two things when they apply (see `referen
 - **Agent bridge**: if the site has forms or controls an AI assistant might operate, offer the optional UI SDK agent bridge, saying that it only reaches UI SDK components.
 
 Plan tooling:
-- Preferred: enter plan mode (`EnterPlanMode`), write the plan, `ExitPlanMode` for approval.
+- Preferred: your plan mode, if you have one (in Claude: `EnterPlanMode`, write the plan, `ExitPlanMode` for approval).
 - Else, if the `writing-plans` skill is available, use it.
 - Else, write `ui-plan.md` from `references/plan-template.md` and ask for a yes.
 
@@ -50,22 +50,22 @@ Plan tooling:
 
 ## 3. Build
 
-1. **Theme.** `node <plugin>/scripts/palette-to-theme.mjs <slug> --default --radius <m> > src/styles/theme.css`; import after `tokens.css`. Set the fonts (see `references/tokens.md`).
-2. **Components, kit first.** Search `references/kit-catalog.md`; copy with `node <plugin>/kit/scripts/add.mjs <ids> --to <project>/src`; run the printed `npm i` line. Nothing fits? Check `references/external-sources.md` (licensed libraries to port from) before writing from scratch; either way follow `references/components.md`.
+1. **Theme.** `node <skill>/scripts/palette-to-theme.mjs <slug> --default --radius <m> > src/styles/theme.css`; import after `tokens.css`. Set the fonts (see `references/tokens.md`).
+2. **Components, kit first.** Search `references/kit-catalog.md`; copy with `node <skill>/kit/scripts/add.mjs <ids> --to <project>/src`; run the printed `npm i` line. Nothing fits? Check `references/external-sources.md` (licensed libraries to port from) before writing from scratch; either way follow `references/components.md`.
 3. **Content.** Real copy and real assets. Replace every `demo-images` default. Apply the nine passes in `references/anti-slop.md` §3 as you build, not only at the end.
 4. **Motion.** Use motion mode's presets and recipes; nothing ad hoc.
 5. **Dashboards.** Follow `references/dashboards.md`.
 
 ## 4. Verify (in a real browser, not by reading code)
 
-- Run the project's dev server and open it in the browser pane.
+- Run the project's dev server and open it in a browser.
 - Check light and dark (`data-theme`), 375px and 1440px, keyboard focus, `prefers-reduced-motion`, console errors, layout shift.
 - Run `npx tsc --noEmit` (or the project's typecheck).
 - Go through the final checklist in `references/anti-slop.md` §4. Fix, re-check, up to three rounds; report anything left honestly.
 
 ## 5. Give back to the kit (optional, ask first)
 
-If you wrote a reusable component, offer to add it to the kit: copy into `<plugin>/kit/src/components/<collection>/<group>/`, run `node <plugin>/kit/scripts/registry.mjs` and `node <plugin>/scripts/build-catalog.mjs`. If the user keeps a separate copy of the kit as its own repo, offer to add it there too (ask for its path).
+If you wrote a reusable component, offer to add it to the kit: copy into `<skill>/kit/src/components/<collection>/<group>/`, run `node <skill>/kit/scripts/registry.mjs` and `node <skill>/scripts/build-catalog.mjs`. If the user keeps a separate copy of the kit as its own repo, offer to add it there too (ask for its path).
 
 ## References
 - `references/kit-catalog.md` — every kit component (id, export, props, tags)

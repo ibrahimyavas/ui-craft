@@ -2,7 +2,7 @@
 
 Find what is wrong, rank it, offer to fix. Don't rewrite unasked.
 
-Standards come from `<plugin>/skills/ui-craft/build/references/` (tokens, components, anti-slop, dashboards) and `<plugin>/skills/ui-craft/motion/references/motion-presets.md`.
+Standards come from `<skill>/build/references/` (tokens, components, anti-slop, dashboards) and `<skill>/motion/references/motion-presets.md`.
 
 ## 1. Scope
 
@@ -10,7 +10,7 @@ Ask (or infer) which pages/components, and whether the project already uses the 
 
 ## 2. Look at it running
 
-Start the dev server, open the pages in the browser pane, and **take "before" screenshots** of each page at 1440px and 375px (light and dark) so the report can show before/after. For a live site with no code, review the URL in the browser pane the same way. For each page check:
+Start the dev server, open the pages in a browser, and **take "before" screenshots** of each page at 1440px and 375px (light and dark) so the report can show before/after. For a live site with no code, review the URL in a browser the same way. For each page check:
 
 - Light and dark (`data-theme="dark"` on `<html>`); 375px, 768px, 1440px; horizontal scroll.
 - Keyboard pass: tab order, visible focus, Esc closes overlays, focus returns to the trigger.
@@ -38,7 +38,7 @@ Go through every sign in `anti-slop.md` §2 (surfaces/colour, type, icons, spaci
 
 Also check the craft floor (`anti-slop.md` §5): banned structure tells, typography floor, colour on coloured surfaces, states, themed browser surfaces, copy, resilience.
 
-**Surface effects** the user chose are not faults in themselves. Check them against the "When it looks wrong" tables in `<plugin>/skills/ui-craft/effects/references/`, and measure text on translucent surfaces with `node <plugin>/scripts/contrast.mjs`.
+**Surface effects** the user chose are not faults in themselves. Check them against the "When it looks wrong" tables in `<skill>/effects/references/`, and measure text on translucent surfaces with `node <skill>/scripts/contrast.mjs`.
 
 **Going live?** Also run `references/launch.md` and add its missing items to the report.
 

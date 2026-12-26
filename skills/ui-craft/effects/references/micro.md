@@ -44,7 +44,7 @@ Ask for these by name; they rarely appear on their own.
 
 ## 3. Code
 
-`roll`, `rubber`, `holdToConfirm` and `glide` are in `<plugin>/skills/ui-craft/effects/assets/motion.js`.
+`roll`, `rubber`, `holdToConfirm` and `glide` are in `<skill>/effects/assets/motion.js`.
 
 ```css
 /* Larger tap area */

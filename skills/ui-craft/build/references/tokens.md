@@ -24,9 +24,9 @@ Dark mode is `data-theme="dark"` on `<html>`, not the OS media query. The `dark:
 ## Turning a palette into a theme
 
 ```bash
-node <plugin>/scripts/palette-to-theme.mjs --list
-node <plugin>/scripts/palette-to-theme.mjs <slug> --default > src/styles/theme.css
-node <plugin>/scripts/palette-to-theme.mjs --hex "#..,#..,#..,#..,#.." --name brand --default > src/styles/theme.css
+node <skill>/scripts/palette-to-theme.mjs --list
+node <skill>/scripts/palette-to-theme.mjs <slug> --default > src/styles/theme.css
+node <skill>/scripts/palette-to-theme.mjs --hex "#..,#..,#..,#..,#.." --name brand --default > src/styles/theme.css
 ```
 
 - Import order: `@import "tailwindcss"; @import "./styles/tokens.css"; @import "./styles/theme.css";`.

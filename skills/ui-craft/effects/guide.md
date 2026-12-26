@@ -85,7 +85,7 @@ These effects fail in predictable ways, so handle each one:
 
 - **Contrast.** Text needs 4.5:1 (3:1 when at least 24px, or 18.66px bold). On a translucent surface, measure against the lightest *and* darkest thing that can sit behind it:
   ```
-  node <plugin>/scripts/contrast.mjs --text "#fff" --layer "rgba(15,23,42,.55)" --bg "#f8fafc" --bg "#0ea5e9"
+  node <skill>/scripts/contrast.mjs --text "#fff" --layer "rgba(15,23,42,.55)" --bg "#f8fafc" --bg "#0ea5e9"
   ```
   If it fails, make the surface more opaque before touching the text colour. That keeps the brand colours intact.
 - **Focus.** Draw `:focus-visible` with `outline`. An effect's `box-shadow` silently overwrites shadow-based focus rings, and Windows high-contrast mode removes shadows altogether.
@@ -111,7 +111,7 @@ Keep it short: what changed and in which files, what was left alone and why, whi
 
 ## In a project that uses the kit
 
-- **Look for a ready part first**: `references/kit-parts.md` lists the kit components that already do an effect. Copy one with `node <plugin>/kit/scripts/add.mjs <id> --to <project>/src` instead of writing it again.
+- **Look for a ready part first**: `references/kit-parts.md` lists the kit components that already do an effect. Copy one with `node <skill>/kit/scripts/add.mjs <id> --to <project>/src` instead of writing it again.
 - **Build effect variables from the tokens** (`--surface`, `--line`, `--primary`, `--fg-muted`), and take durations and curves from `lib/motion.ts`.
 - **Record the style in `ui-plan.md`** with the surfaces it covers. The anti-slop rules remove glass, glow and coloured shadows by default; a recorded choice by the user is the exception, and without the note a later review will treat it as a mistake.
 - Heroes, route changes and pinned scroll sequences go through motion mode.

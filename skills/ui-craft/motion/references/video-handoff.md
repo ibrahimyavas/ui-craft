@@ -1,6 +1,6 @@
 # Video handoff (hero or transition → MP4)
 
-When the user wants the hero or a transition as a video too, hand it to the user's `video` skill (Remotion, `~/.claude/skills/video`). That skill runs its own brief and plan; your job is to pre-answer as much as possible so it asks little.
+When the user wants the hero or a transition as a video too, hand it to the user's `video` skill (Remotion) if it's installed; otherwise give the user the brief below as text. The skill runs its own brief and plan; your job is to pre-answer as much as possible so it asks little.
 
 ## Steps
 

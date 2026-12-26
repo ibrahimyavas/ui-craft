@@ -2,13 +2,13 @@
 
 One verb, one target, one pass. Each verb changes only what it names and leaves the rest of the site alone.
 
-Standards: `<plugin>/skills/ui-craft/build/references/anti-slop.md` (direction, passes, craft floor §5), `tokens.md`, `components.md`, and motion mode's `motion-presets.md`. Verbs adapted from pbakaus/impeccable (Apache-2.0), rewritten for the kit.
+Standards: `<skill>/build/references/anti-slop.md` (direction, passes, craft floor §5), `tokens.md`, `components.md`, and motion mode's `motion-presets.md`. Verbs adapted from pbakaus/impeccable (Apache-2.0), rewritten for the kit.
 
 ## How every verb runs
 
 1. **Name the target and the verb.** If the request is vague ("make it better"), run review mode first and offer the verbs its findings point to.
 2. **Read the site's decisions**: its `ui-plan.md` (direction, palette, fonts, radius, motion intensity) and `src/styles/theme.css`. A verb never introduces a new colour, font, radius, shadow or motion style the site does not already own; if it needs one, ask first and name what it adds and why.
-3. **Before**: screenshot the target in the browser pane (1440 and 375, light and dark).
+3. **Before**: screenshot the target in a browser (1440 and 375, light and dark).
 4. **Say the plan** in 3–6 lines (what changes, what stays) and wait for a yes unless the user already said to go ahead.
 5. **Change** using kit tokens and components only.
 6. **After**: same screenshots, side by side with before; run the verb's checks; type-check; console clean.

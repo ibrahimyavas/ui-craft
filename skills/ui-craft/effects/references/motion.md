@@ -23,7 +23,7 @@ If the project already has an animation library (Motion, GSAP), use it instead o
 
 ## 2. Shared tools
 
-Copy only the functions you need from `<plugin>/skills/ui-craft/effects/assets/motion.js`:
+Copy only the functions you need from `<skill>/effects/assets/motion.js`:
 
 | Function | Does |
 |---|---|

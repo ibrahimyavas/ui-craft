@@ -7,7 +7,7 @@ description: One skill for web UI work - build pages, sections, dashboards and c
 
 One skill, seven modes. This file picks the mode; each mode's `guide.md` holds the instructions. Read only the guide you need, then only the references it points to.
 
-`<plugin>` = two folders above this skill's base directory (it contains `kit/`, `scripts/`, `skills/`). Inside a guide or reference, relative paths such as `references/x.md` start from that mode's own folder.
+`<skill>` = the folder this file is in. Everything the skill needs is inside it: the modes, `kit/` and `scripts/` (Node 18 or later, no installation). Paths that start with `kit/` or `scripts/` are relative to `<skill>`. Inside a guide or reference, relative paths such as `references/x.md` start from that mode's own folder.
 
 ## Pick the mode
 
@@ -36,6 +36,27 @@ Look for the kit's `tokens.css`, a `theme.css` made from it, or `ui-plan.md`.
 
 - **Yes**: use its tokens, components and motion presets, and record new decisions in `ui-plan.md`.
 - **No**: effects, review, refine and diagram still work on plain HTML/CSS, Tailwind or React. Use the project's own variables and conventions in place of kit tokens, and skip steps that copy kit parts. Don't bring in the kit unless the user agrees; build and extract are the modes that need it.
+
+## No kit in this copy?
+
+The light package for chat apps leaves the component kit out. If `<skill>/kit/scripts/add.mjs` doesn't exist:
+
+- Write components yourself, following `build/references/components.md`, and skip every "copy from the kit" step, `kit-catalog.md` and "give back to the kit".
+- Token values are in `kit/src/styles/tokens.css`. The motion presets, font pairings and page-transition hook are in `kit/src/lib/motion.txt`, `kit/src/lib/theme.txt` and `kit/src/hooks/use-view-transition.txt`; save what you need with a `.ts` ending.
+- Say once that the ready components are only in the full version.
+
+## Different assistants, same steps
+
+This skill runs in Claude, Codex, ChatGPT, Gemini CLI, Antigravity and the Gemini app. Their tools differ, so read the steps like this:
+
+| A step says | With the tool | Without it |
+|---|---|---|
+| Ask | Your question tool | Ask in chat with numbered options, then stop and wait |
+| Write a plan, wait for approval | Your plan mode | Put the plan in chat (or `ui-plan.md`) and wait for a yes |
+| Look in the browser | Your built-in browser or a headless one | Give the user the file, say what to look at, and state that you haven't seen it |
+| Run a script | Your terminal or code runner | Do the check by hand using the reference, and say it wasn't run |
+| Edit project files | Edit them | Return complete files or clearly marked replacements |
+| Use another skill (`video`, `diagram-design`…) | If it's installed | Skip it, use the fallback in the guide |
 
 ## Rules every mode shares
 

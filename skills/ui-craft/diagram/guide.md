@@ -27,8 +27,8 @@ Rules adapted from cathrynlavery/diagram-design (MIT); colours and fonts come fr
 
 ## 4. Check (always, before showing)
 
-1. `node <plugin>/scripts/check-diagram.mjs <file.html|file.tsx|file.svg>`: accessible-SVG contract, ids, budget, 4px grid, banned effects, raw colours. Fix every error, rerun until clean.
-2. Open it in the browser pane, light and dark, at its real width: no clipped text, labels attached to their arrows, no crossings without a bridge, even gaps, nothing outside the viewBox.
+1. `node <skill>/scripts/check-diagram.mjs <file.html|file.tsx|file.svg>`: accessible-SVG contract, ids, budget, 4px grid, banned effects, raw colours. Fix every error, rerun until clean.
+2. Open it in a browser, light and dark, at its real width: no clipped text, labels attached to their arrows, no crossings without a bridge, even gaps, nothing outside the viewBox.
 3. Say what was checked. If the visual check could not run, say "automated checks passed; not visually reviewed."
 
 ## References

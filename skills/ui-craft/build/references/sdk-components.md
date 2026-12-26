@@ -22,7 +22,7 @@ Question format for the plan: "X needs a <component>. Option A: the UI SDK versi
 
 ## Setting it up in a project (once)
 
-1. Copy the item: `node <plugin>/kit/scripts/add.mjs sdk/<name> --to <project>/src`; run **both** printed install lines. The second one is `npm i --save-exact @ui-sdk/core@… @ui-sdk/react@…`: without `--save-exact` npm saves `^0.1.0-beta.24`, which lets a newer beta in. Check `package.json` shows the exact version.
+1. Copy the item: `node <skill>/kit/scripts/add.mjs sdk/<name> --to <project>/src`; run **both** printed install lines. The second one is `npm i --save-exact @ui-sdk/core@… @ui-sdk/react@…`: without `--save-exact` npm saves `^0.1.0-beta.24`, which lets a newer beta in. Check `package.json` shows the exact version.
 2. React 19 or newer is required (`@types/react` ≥ 19.2.10 for TypeScript).
 3. Put the SDK layer **first** in the entry stylesheet:
    ```css

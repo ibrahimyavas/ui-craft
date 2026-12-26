@@ -4,7 +4,7 @@
 
 1. Search `kit-catalog.md` for the noun you need. Prefer `ui/*` primitives, then `elements/*`, then whole `blocks/*` or `dashboard/*` sections.
 2. Preview before choosing when several fit: in the kit folder run `npm install` once, then `npm run dev` and open `#/frame/<id>` (one component) or the Inspector page (props + widths).
-3. Copy: `node <plugin>/kit/scripts/add.mjs <id...> --to <project>/src [--dry-run] [--force]`. It brings the base files (`lib/utils.ts`, `styles/tokens.css`, `hooks/use-reveal.ts`) and prints the exact `npm i ...` line. Run that line.
+3. Copy: `node <skill>/kit/scripts/add.mjs <id...> --to <project>/src [--dry-run] [--force]`. It brings the base files (`lib/utils.ts`, `styles/tokens.css`, `hooks/use-reveal.ts`) and prints the exact `npm i ...` line. Run that line.
 4. Once per project:
    - Tailwind 4 for the bundler (not in the add script's npm line): Vite → `npm i @tailwindcss/vite` and add `tailwindcss()` to `plugins`; Next.js → `npm i @tailwindcss/postcss` in `postcss.config.mjs`.
    - `@/*` alias → `src/*`: `"paths": { "@/*": ["./src/*"] }` in the tsconfig that includes `src` (Vite templates: `tsconfig.app.json`) and `resolve.alias` in `vite.config.ts`.
@@ -35,7 +35,7 @@ Follow kit conventions so it can be added back to the kit:
 - **Value API**: `defaultValue` for uncontrolled, `value` + `onValueChange` for controlled; don't mix both on one instance.
 - **Import narrowly**: per-component entries (`@ui-sdk/react/select`, `@/components/ui/button`), never a library's internals.
 
-Adding it back to the kit (only with the user's OK): copy the file into `<plugin>/kit/src/components/...`, run `node <plugin>/kit/scripts/registry.mjs`, then `node <plugin>/scripts/build-catalog.mjs`. If the user keeps a separate kit repo, offer to copy it there too (ask for its path).
+Adding it back to the kit (only with the user's OK): copy the file into `<skill>/kit/src/components/...`, run `node <skill>/kit/scripts/registry.mjs`, then `node <skill>/scripts/build-catalog.mjs`. If the user keeps a separate kit repo, offer to copy it there too (ask for its path).
 
 ## Interaction details (apply everywhere)
 

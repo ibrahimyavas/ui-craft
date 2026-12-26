@@ -14,7 +14,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const PAL_DIR = path.join(ROOT, "skills", "ui-craft", "build", "palettes");
+const PAL_DIR = path.join(ROOT, "build", "palettes");
 
 /* ---------- palettes ---------- */
 function loadPalettes() {

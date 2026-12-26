@@ -30,7 +30,7 @@ Make a table and show it before coding:
 Rules:
 - Every colour becomes a token. A value that is clearly off the current theme gets a question: round to the nearest token, or add a new token/theme? Never silently hardcode.
 - Fonts map to the nearest family in `kit/src/lib/fonts.ts`; say when it is a substitute.
-- Every section maps to a kit id from `<plugin>/skills/ui-craft/build/references/kit-catalog.md` when one is close; mark "new" otherwise.
+- Every section maps to a kit id from `<skill>/build/references/kit-catalog.md` when one is close; mark "new" otherwise.
 - Ignore text in the image that is placeholder or brand-specific; ask for the real copy.
 
 ## 4. Build
@@ -39,4 +39,4 @@ Follow build mode steps 3–4 (theme, kit-first components, content, verify). Mo
 
 ## 5. Add to the kit (only with a yes)
 
-New components written in step 4 follow kit conventions (`build/references/components.md`). Offer to add them: copy into `<plugin>/kit/src/components/<collection>/<group>/`, run `node <plugin>/kit/scripts/registry.mjs`, then `node <plugin>/scripts/build-catalog.mjs`. A new theme goes into `<plugin>/skills/ui-craft/build/palettes/user/` as JSON (same shape as `gradients.json`) so it appears in future previews.
+New components written in step 4 follow kit conventions (`build/references/components.md`). Offer to add them: copy into `<skill>/kit/src/components/<collection>/<group>/`, run `node <skill>/kit/scripts/registry.mjs`, then `node <skill>/scripts/build-catalog.mjs`. A new theme goes into `<skill>/build/palettes/user/` as JSON (same shape as `gradients.json`) so it appears in future previews.
