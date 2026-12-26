@@ -82,3 +82,61 @@ export function rope({ x = 0, y = 0, count = 14, length = 12, gravity = 0.5, fri
   };
   return { points, step };
 }
+
+// Rubber banding: how far to show when pulled `over` px past the edge. Never exceeds `limit`.
+export const rubber = (over, limit = 120) => Math.sign(over) * limit * (1 - 1 / ((Math.abs(over) * 0.55) / limit + 1));
+
+// Hold a button to confirm. A short press, or a click from assistive tech, calls onShortPress
+// instead: show an ordinary confirmation there.
+export function holdToConfirm(button, onDone, onShortPress, ms = 1200) {
+  let timer = 0, done = false;
+  button.style.setProperty("--hold", `${ms}ms`);
+  const cancel = () => { clearTimeout(timer); timer = 0; button.classList.remove("holding"); };
+  const start = () => {
+    if (timer) return;
+    done = false;
+    button.classList.add("holding");
+    timer = setTimeout(() => { cancel(); done = true; onDone(); }, ms);
+  };
+  const isKey = (e) => e.key === "Enter" || e.key === " ";
+  button.addEventListener("pointerdown", (e) => { if (e.button === 0) start(); });
+  for (const type of ["pointerup", "pointerleave", "pointercancel", "blur"]) button.addEventListener(type, cancel);
+  // Keys are handled here, because Enter would click on keydown, before any holding.
+  button.addEventListener("keydown", (e) => { if (isKey(e)) { e.preventDefault(); if (!e.repeat) start(); } });
+  button.addEventListener("keyup", (e) => { if (isKey(e)) { e.preventDefault(); if (timer) { cancel(); onShortPress(); } } });
+  button.addEventListener("click", () => { if (!done) onShortPress(); done = false; });
+}
+
+// Keeps --l and --r on a .glide list in line with its selected tab. Call the returned function after a change.
+export function glide(list) {
+  const update = () => {
+    const tab = list.querySelector('[aria-selected="true"], [aria-current]');
+    if (!tab) return;
+    list.style.setProperty("--l", `${tab.offsetLeft}px`);
+    list.style.setProperty("--r", `${list.clientWidth - tab.offsetLeft - tab.offsetWidth}px`);
+  };
+  update();
+  requestAnimationFrame(() => requestAnimationFrame(() => list.classList.add("ready"))); // no slide on first paint
+  new ResizeObserver(update).observe(list);
+  return update;
+}
+
+// Rolls the digits of el to a new value. Pass the text already formatted, e.g. "1.248,50".
+export function roll(el, text) {
+  el.classList.add("roll");
+  el.setAttribute("role", "img");
+  el.setAttribute("aria-label", text);
+  const chars = [...text], shape = chars.map((c) => (/\d/.test(c) ? "0" : c)).join("");
+  if (el.dataset.shape !== shape) { // a different length or format: rebuild
+    el.dataset.shape = shape;
+    el.replaceChildren(...chars.map((c) => {
+      const box = document.createElement("span");
+      if (!/\d/.test(c)) { box.textContent = c; box.style.whiteSpace = "pre"; return box; }
+      box.className = "d";
+      box.innerHTML = `<span>${[..."0123456789"].map((n) => `<i>${n}</i>`).join("")}</span>`;
+      return box;
+    }));
+    el.offsetWidth; // start from 0
+  }
+  chars.forEach((c, i) => { if (/\d/.test(c)) el.children[i].firstChild.style.transform = `translateY(${c * -10}%)`; });
+}

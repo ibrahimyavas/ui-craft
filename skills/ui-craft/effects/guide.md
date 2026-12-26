@@ -20,7 +20,11 @@ Reply in the user's language. Name styles by their usual names, and explain anyt
 |---|---|
 | Feels slow, loading, forms, "looks AI-made", fine visual detail, broken on phones | `references/feel.md` |
 | Animation, page or scroll effects, physics, "make it premium" | `references/motion.md` |
+| Small interactions: switches, tabs, tooltips, press, drag, numbers | `references/micro.md` |
 | A different menu, CTA section or footer | `references/sections.md` |
+| A hero, image section, portfolio, page transition or showpiece web effect by name | `references/showcase.md` |
+| A design word the user mentions or can't find (scrim, duotone, squircle…) | `references/terms.md` |
+| Final polish before release | section 4 of `references/feel.md` |
 | Going live, "is anything missing?" | `../review/references/launch.md` |
 
 The workflow below applies to them too, with two differences. They may change structure or behaviour, so the plan names exactly what. And when the user asks for "everything" or pastes a long list, don't apply it all: pick the few that suit this page, say why, and list the rest as options. A page with twenty effects is slower and looks cheaper than one with two.

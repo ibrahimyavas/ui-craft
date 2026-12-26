@@ -13,7 +13,11 @@ Names vary between sources; the descriptions here are what this skill means by t
 - **Content exists without JavaScript.** Hide things for a reveal only once a script has added `.js` to `<html>`.
 - **Loops stop** when off screen or when the tab is hidden.
 - **Animated text** stays one readable string: put it in `aria-label` on an element with a role, or as visually hidden text, and set the split letters `aria-hidden`.
-- Curves: enter `cubic-bezier(.2,.8,.2,1)`, exit `cubic-bezier(.4,0,1,1)`, playful `cubic-bezier(.34,1.56,.64,1)`.
+- Curves: enter `cubic-bezier(.2,.8,.2,1)`, exit the same curve but shorter, travel on screen `cubic-bezier(.77,0,.175,1)`, playful `cubic-bezier(.34,1.56,.64,1)`.
+
+- **Frame rate.** Aim for 60fps. Deliberately stepped motion (stop-motion look) stays at 24fps or more.
+
+Small, everyday interactions are in `micro.md`; heroes, galleries, portfolios, page transitions and web effects in `showcase.md`.
 
 If the project already has an animation library (Motion, GSAP), use it instead of the helper below. In projects on the kit, use the presets in `../motion/references/motion-presets.md`: its curves and durations replace the ones here, and its intensity gates decide whether a showpiece is allowed.
 
@@ -27,6 +31,7 @@ Copy only the functions you need from `<plugin>/skills/ui-craft/effects/assets/m
 | `reveal(selector, stagger)` | Adds `.in` when elements enter the view, with a stagger inside each group |
 | `scrollProgress(el, onUpdate)` | 0 → 1 while the element crosses the screen; listens only while visible. Something at the very end of the page can't cross fully, so it stops well before 1: rescale to the range it reaches |
 | `rope(options)` → `{ points, step }` | Hanging chain of points for ropes, tags and cables |
+| `roll`, `rubber`, `holdToConfirm`, `glide` | Small interactions, explained in `micro.md` |
 
 ```css
 .js .reveal { opacity: 0; transform: translateY(12px); transition: opacity .5s, transform .5s cubic-bezier(.2,.8,.2,1); transition-delay: var(--d, 0ms); }
@@ -43,14 +48,14 @@ Copy only the functions you need from `<plugin>/skills/ui-craft/effects/assets/m
 | **Rim glow button** | A light runs along the edge near the pointer | `.grad-ring` from `light.md` with `radial-gradient(80px at var(--x) var(--y), …)`, pointer position in variables; full even ring on focus |
 | **Magnetic slider** | The thumb snaps softly to marks | Native `input[type=range]` underneath for keyboard; `spring` moves the drawn thumb |
 | **Fast-exit modal** | Opens in 250ms, closes in 120ms | Below |
-| **Staggered fade-in** | List items arrive one after another | `reveal`, 40–60ms apart, at most ~8 steps |
+| **Staggered fade-in** | List items arrive one after another | For one list, not every section of the page. `reveal`, 40–60ms apart, at most ~8 steps |
 | **Traveling tooltip** | One tooltip glides between toolbar items instead of blinking | One shared element moved by `transform`; appears at once when already open; also on focus, closes with Escape |
 | **Dot matrix loaders** | A small grid of dots plays a pattern | Below; pair with text saying what is loading |
 | **Gap-opening reorder** | While dragging, neighbours move aside to show the drop place | `translateY(rowHeight)` on the rows after the gap; also needs up/down buttons or keys, and announces the new position |
 | **Gravity dissolve** | A deleted item breaks into pieces that fall | Canvas snapshot or ~60 pieces for 500ms; the space then closes. Keep Undo available |
 
 ```css
-dialog { opacity: 0; transform: translateY(8px) scale(.98); transition: opacity .12s ease-in, transform .12s ease-in, display .12s allow-discrete, overlay .12s allow-discrete; }
+dialog { opacity: 0; transform: translateY(8px) scale(.98); transition: opacity .12s ease-out, transform .12s cubic-bezier(.2,.8,.2,1), display .12s allow-discrete, overlay .12s allow-discrete; }
 dialog[open] { opacity: 1; transform: none; transition: opacity .25s, transform .25s cubic-bezier(.2,.8,.2,1), display .25s allow-discrete, overlay .25s allow-discrete; }
 @starting-style { dialog[open] { opacity: 0; transform: translateY(12px) scale(.97); } }
 @media (prefers-reduced-motion: reduce) { dialog, dialog[open] { transform: none; } }

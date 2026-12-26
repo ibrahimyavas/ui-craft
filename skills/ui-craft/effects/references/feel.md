@@ -1,6 +1,6 @@
 # Feel: perceived speed, fine detail, mobile
 
-Contents: 1 Perceived speed · 2 Fine detail · 3 Mobile
+Contents: 1 Perceived speed · 2 Fine detail · 3 Mobile · 4 Final polish
 
 For failure states, long text, translations and slow networks, see also **harden** and **adapt** in `../refine/references/verbs.md`.
 
@@ -50,3 +50,23 @@ Check at 360–390px wide, and with the on-screen keyboard in mind.
 4. **Banners.** Cookie, app and promo bars together stay under about a quarter of the screen, one at a time, each dismissible.
 5. **Squeezed CTAs.** Below ~420px stack them at full width, main action first, at least 44px high; let long labels wrap or shorten the padding, never the text size.
 6. **Stuck popup.** `max-height: calc(100dvh - 32px); overflow: auto;` with the close button in a `position: sticky` header. Escape and tapping outside also close it. A `<dialog>` with `showModal()` handles focus for you.
+
+## 4. Final polish
+
+Before going live, with the screen open:
+
+1. **Fewer alignment lines.** Count the different left edges down the page. Aim for two or three, and move strays onto them.
+2. **24fps or more.** Nothing visibly stutters; 60fps is the aim. Test with the CPU slowed down.
+3. **One hue for all shades.** Greys, borders and surfaces share the hue of the main neutral: `oklch(L C <same hue>)`, changing only lightness and a little chroma. Status colours are the exception.
+4. **Buttons on one line.** Shorten the label first, then `white-space: nowrap`. Check the longest translation; on a narrow phone wrapping beats overflow.
+5. **Eased gradients.** Three to five stops instead of two where a gradient fades out (`.scrim` in `terms.md`), or `linear-gradient(in oklch, …)` between colours to avoid a grey middle.
+6. **Slashed zeros in code.** `code, pre, .id { font-variant-numeric: slashed-zero tabular-nums; }`; the font must have them.
+7. **Fade overlaps as a group.** Put `opacity` on the parent of overlapping items. Fading each one shows the ones below through it.
+8. **Highlights stick out.** The highlighted item is clearly different, and its background reaches past the text (`margin-inline: -12px; padding-inline: 12px`) so the text keeps its alignment.
+9. **The project's own system.** Every colour, size, radius and shadow comes from its tokens. Search for raw values.
+10. **Focus ring stays.** No `outline: none` without a visible `:focus-visible` replacement.
+11. **No thin small text.** Under 18px, weight 400 or more; on dark backgrounds avoid 300 at any size below a title.
+12. **Urgency in words.** "Ends tonight at 23:59" rather than red banners, blinking or countdowns. Only if it's true.
+13. **`svh` for full screens.** `min-height: 100vh; min-height: 100svh;` so the button isn't under the phone's address bar.
+14. **Tinted shadows on colour.** On a coloured surface use a darker shade of it: `color-mix(in oklch, var(--surface) 40%, black)` at 25–40% opacity, not plain black.
+15. **Hang the quote marks.** `blockquote { text-indent: -.45em; }` when it starts with `“`, plus `hanging-punctuation: first` for Safari inside `@supports` (then `text-indent: 0`). Leave room on phones.

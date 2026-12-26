@@ -77,6 +77,7 @@ If you wrote a reusable component, offer to add it to the kit: copy into `<plugi
 - `references/style-directions.md` — six directions with palette/font/radius/motion budgets
 - `references/dashboards.md` — layouts and data-display rules
 - `references/anti-slop.md` — direction, audit signs, nine passes, final checklist
+- `../effects/references/showcase.md` — hero editing order and named section patterns
 - `references/plan-template.md` — fallback plan file
 - `palettes/user/gradients.json` (20 user gradients, approximate), `palettes/presets/presets.json` (5 starters)
 - `preview/preview.html` — the decision preview page

@@ -86,5 +86,6 @@ Adapted from the UI SDK `ui-sdk-unslop` skill (vercel-labs/ui, Apache-2.0). Scop
 ## polish
 - Read the site's decisions; classify each drift: missing token, one-off implementation, conceptual mismatch, local defect.
 - Triage in order: broken or blocked tasks and inaccessible paths → missing states → flow and hierarchy drift → visual and motion detail → cleanup.
+- Go through the 15 points in `../effects/references/feel.md` §4.
 - Verify the full path with mouse, keyboard and touch at 375 / 768 / 1440, light and dark. Finish with a source diff summary.
 - Must not: redesign covertly; add animation to "show" polish; create one-off tokens.

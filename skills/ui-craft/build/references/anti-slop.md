@@ -33,6 +33,13 @@ List one line per sign found, with where it is. Then choose a mode:
 - Neon or saturated borders → hairline `border-line` (6–10% of the text colour).
 - Glass cards with inner highlight and coloured shadow → plain raised `surface` + hairline.
 - Many near-identical tints of one hue for text → three text roles (`fg`, `fg-body`/`fg-muted`, `fg-subtle`).
+- Purple on black, neon accents, rainbow colouring → the palette's own accent, once or twice per screen.
+- Plain pastel tints or a cream page background picked by default → a neutral tinted by the World. Cream stays only if the palette or brand really has it.
+- Harsh two-stop gradients → eased stops in neighbouring hues, or none.
+- Blurry glow or radial orb behind the hero, dot grid backgrounds → nothing, or a real visual.
+- Random drop shadows → one shadow scale with one light direction, only on things that float.
+- Liquid glass everywhere → one or two floating controls at most.
+- The same large soft radius on everything → radius by size, from the site's choice.
 - Everything highlighted → `primary` once or twice per screen.
 
 - **Exception, chosen styles:** glass, clay, glow, neubrutalism, future medieval and similar are fine on the surfaces where the user asked for them and `ui-plan.md` (or this conversation) says so. Then judge how well they are made (effects mode), not whether they exist. Unrequested, the rules above apply.
@@ -43,11 +50,17 @@ List one line per sign found, with where it is. Then choose a mode:
 - Too many sizes/weights → the scale in `tokens.md`; weights 400 and 500.
 - Italic for emphasis → colour or weight. (A serif italic as a deliberate display style is a direction choice, not emphasis.)
 - Negative tracking under 16px → 0. Display ≥ 40px may use -0.02em, ≥ 56px -0.03em.
+- One italic (or serif italic) word in the headline → same style for the whole line.
+- Inter, Geist, Space Grotesk or Instrument Serif because they are the default → a pairing chosen for this site. Keep them if the user or brand picked them.
+- Dots between words (`Fast · Simple · Yours`) as decoration → a sentence, or a list. Fine between short metadata items.
 - Mixed number formats → one format, `tabular-nums`, locale-aware (`Intl.NumberFormat`).
 
 **Icons**
 - Emoji as icons, labels, status or counts → one line icon set (kit: Phosphor via `@/lib/icons`), or nothing.
 - Mixed icon sizes/colours → one size (16 or 18), one weight, text-role colour, fixed icon column, 8–10px gap.
+- Default Lucide icons everywhere → the project's own set (kit: Phosphor), and fewer of them. An existing project that uses Lucide keeps it.
+- An arrow on every button, animated arrows → an arrow only where it means "goes elsewhere", standing still.
+- Tick icons as bullets → a plain list; ticks only for real included/not included comparisons.
 - Sparkle for anything "AI" → remove, or a plain icon that explains.
 
 **Spacing**
@@ -62,6 +75,11 @@ List one line per sign found, with where it is. Then choose a mode:
 - Changes with no reference ("+12%") → say against what ("+12% vs last week").
 - Wordy placeholders ("Search anything…") → "Search" / "Ara".
 - Hype words (seamless, unlock, supercharge, magic, revolutionize; TR: devrim niteliğinde, sihirli, sınırsız, yeni nesil) → say what it does.
+- "It's not X, it's Y" (TR: "X değil, Y") → say what it is.
+- Long dashes in every other sentence → full stop or comma; at most one per page.
+- "quiet", "real" and similar favourite words again and again → the concrete word, or nothing.
+- Two-word fragments ("Fast setup. Zero hassle.") → one full sentence with a fact.
+- Invented testimonials, names or numbers → never write them. Leave the section out, or mark it as waiting for real content.
 - Trailing periods on labels/buttons → none.
 - Unverifiable claims ("10x faster", "Trusted by 10,000+ teams", unsourced stars/avatar rows) → ask if real; otherwise remove.
 - Fake data (`[X]`, `123,456`, `Lorem`) → plausible numbers and real copy.
@@ -72,6 +90,12 @@ List one line per sign found, with where it is. Then choose a mode:
 - Every element a full pill → radius by size (see Details).
 - Rainbow/glowing chart bars, every chart in accent shades → one or two series, muted grid, one highlight in `primary`.
 - Sparkline on every stat card → number, label, change. Sparkline only where trend is the point.
+- Everything inside a card → space and hairlines first; a card only for something that can be picked up, clicked or compared.
+- Coloured stripe on a card's left edge → remove (also a **ban** in §5).
+- Fake terminal window → only if the product really runs in one, with real output.
+- Three pricing tiers by habit → as many as there are; one or two is fine, a table when the differences matter.
+- Pulsing green dot → only for something live, without the pulse, and with a word ("Çalışıyor").
+- Missing loading states → skeletons with the final sizes for loads over ~300ms.
 - Three equal cards side by side → one main element, varied widths.
 - Logo as gradient tile, orb or sparkle → wordmark, or name + flat one-colour mark.
 
@@ -82,6 +106,7 @@ List one line per sign found, with where it is. Then choose a mode:
 - Blobs, orbs, grids or glowing lines behind the hero → plain background, the chosen texture, or one real product visual.
 - Everything centered and stacked → asymmetric split, or text on calm space over a large product view.
 - Three or more buttons, chips or avatars under the CTA → one primary, at most one secondary.
+- No product to be seen → a real screenshot, a working demo or a short clip near the top.
 - Feature cards with emoji and vague lines → fewer features, concrete copy.
 
 **Visuals**
@@ -94,6 +119,8 @@ List one line per sign found, with where it is. Then choose a mode:
 - `animate-pulse` / `animate-ping` / breathing glows on things that are not live → static.
 - `transition-all`, `hover:scale` on cards → colour or surface step on hover; press scale 0.97–0.98 on buttons only.
 - Bouncy springs, visible overshoot → ease-out (`EASE.out`) or `SPRING.*` presets (no visible overshoot).
+- Every section fading in on scroll → content is simply there; keep one reveal for one Moment.
+- Hover effects on everything → only on things that can be clicked, colour first.
 - Everything flying in from different directions → one short fade-and-rise (6–12px), stagger 40–60ms, max six items.
 - Animated width/height/top/left → transform and opacity.
 - Parallax and scroll-floating elements → static by default. **ui-craft reconciliation:** allowed only when the site's motion intensity is "İfadeli" and the user chose it; never in app/dashboard screens.
@@ -122,6 +149,8 @@ List one line per sign found, with where it is. Then choose a mode:
 - [ ] No exclamation marks, no trailing periods on short strings, no greeting headline, no unverified claims, no fake data.
 - [ ] Numbers in one format, tabular; nested radii add up; buttons share the control radius.
 - [ ] Hero has a real visual, the chosen texture, or a product preview; no labelled placeholder box, no dead empty band.
+- [ ] No default choices left: fonts, icons, radius, card rows, section fades and pricing tiers were each picked for this site.
+- [ ] No "not X, it's Y", dash-heavy text or two-word fragments; no invented testimonials or numbers.
 - [ ] No looping/bouncy motion; no animated layout properties; reduced motion handled.
 - [ ] Light and dark checked; 375px and 1440px with no horizontal scroll; keyboard focus visible; no console errors; no layout shift.
 - [ ] Every `demo-images` default replaced with real assets.

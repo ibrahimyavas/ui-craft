@@ -15,7 +15,7 @@ One skill, seven modes. This file picks the mode; each mode's `guide.md` holds t
 |---|---|---|
 | A new page, section, dashboard, component or theme | **build** | `build/guide.md` |
 | An animated hero, page or scroll transitions, choreographed motion | **motion** | `motion/guide.md` |
-| A surface look or button effect added, repaired or swapped; a named effect, menu, CTA or footer pattern; "feels slow"; broken on phones | **effects** | `effects/guide.md` |
+| A surface look or button effect added, repaired or swapped; a named effect, micro-interaction, hero, gallery, portfolio, menu, CTA or footer pattern; "feels slow"; broken on phones | **effects** | `effects/guide.md` |
 | An audit, a critique, "why does this look bad?", "does it look AI-made?" | **review** | `review/guide.md` |
 | "Is it ready to go live?", "what's missing?" | **review**, launch check | `review/references/launch.md` |
 | An existing screen bolder, calmer, simpler, sturdier, clearer or polished | **refine** | `refine/guide.md` |
@@ -24,7 +24,7 @@ One skill, seven modes. This file picks the mode; each mode's `guide.md` holds t
 
 When two fit:
 - **effects or refine?** Refine stays inside the look the site already has. Effects brings in a new material or a named effect.
-- **effects or motion?** One effect on an existing element is effects. A hero, a route change or a sequence that needs timing is motion.
+- **effects or motion?** One effect on an existing element is effects. A hero, a route change or a sequence that needs timing is motion, which takes named patterns from `effects/references/showcase.md`.
 - **effects or review?** If the user names what is wrong, fix it (effects or refine). If they ask what is wrong, review.
 - Several at once: do them in the order build → effects → motion → refine → review, with one plan covering all of them.
 

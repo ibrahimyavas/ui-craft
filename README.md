@@ -8,7 +8,7 @@ A Claude Code plugin with **one skill** for web interfaces: building, animating,
 |---|---|---|
 | **build** | Decision round with live previews (palette, fonts, radius) → short direction → plan and approval → builds from the kit → checks in a browser | "Kahve dükkânım için landing page yap" |
 | **motion** | Animated heroes, page, scroll and enter/exit transitions on named presets; optional MP4 through the `video` skill | "Hero'ya animasyon ekle" |
-| **effects** | Adds, repairs or swaps surface styles: button effects, glassmorphism, liquid glass, claymorphism, neumorphism, neubrutalism, future medieval, glow, grain. Also menu, CTA and footer patterns, about 40 motion effects, perceived speed and mobile fixes | "Fiyat kartlarını cam yap" |
+| **effects** | Adds, repairs or swaps surface styles: button effects, glassmorphism, liquid glass, claymorphism, neumorphism, neubrutalism, future medieval, glow, grain. Also micro-interactions, hero, gallery, portfolio, page-transition, menu, CTA and footer patterns, perceived speed, mobile fixes and final polish | "Fiyat kartlarını cam yap" |
 | **review** | Audit for generated-UI tells, scored UX critique (/40) and technical audit (/20), prioritised findings, launch checklist | "Bu sayfa canlıya hazır mı?" |
 | **refine** | Scoped verbs on an existing screen: bolder, quieter, distill, typeset, layout, colorize, harden, clarify, adapt, onboard, delight, extract, tidy, polish | "Bu ekranı sadeleştir" |
 | **extract** | Screenshot, photo or URL → design language → your own tokens and components | "Bu görseli sistemime uyarla" |
@@ -53,7 +53,8 @@ skills/ui-craft/
   SKILL.md               picks the mode; shared rules
   build/                 guide, references (anti-slop, tokens, components, kit catalog, …), palettes/, preview/
   motion/                guide, references, preview/motion-preview.html
-  effects/               guide, references (glass, soft, brutal, medieval, light, buttons, motion, sections, feel, kit-parts),
+  effects/               guide, references (glass, soft, brutal, medieval, light, buttons, micro, motion, showcase,
+                         sections, feel, terms, kit-parts),
                          assets/motion.js, preview/effects-demo.html
   review/                guide, references/launch.md
   refine/                guide, references/verbs.md

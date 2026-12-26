@@ -24,3 +24,5 @@ For a real site going live. Check each item in the code or the running site and 
 **Needs the user**: legal text, company details, contact address, analytics ID, domain. Ask for them in one list and leave a visible placeholder. Legal pages can be structured, but say plainly that the text needs review by someone qualified (in Turkey also KVKK information and consent text).
 
 Search the project for `lorem`, `example.com`, `TODO`, `localhost` and test keys before calling it ready. Deploying is a separate step: do it only when asked.
+
+For how it looks and feels, also go through §4 (final polish) of `../effects/references/feel.md`.

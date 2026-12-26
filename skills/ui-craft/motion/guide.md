@@ -54,5 +54,6 @@ Follow `references/video-handoff.md`: hand the approved choreography to the `vid
 - `references/page-transitions.md` — View Transitions, React Router / Next.js, Motion fallback
 - `references/scroll-transitions.md` — reveal, CSS scroll timelines, Motion sticky stories
 - `references/enter-exit.md` — presence, layout, crossfades
+- `../effects/references/showcase.md` — named hero, image, portfolio, page-transition and web-effect patterns; `../effects/references/micro.md` — small interactions
 - `references/video-handoff.md` — brief for the video skill
 - `preview/motion-preview.html` — live gallery for choosing
